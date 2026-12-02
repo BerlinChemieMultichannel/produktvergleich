@@ -1,7 +1,7 @@
 "use strict";
 
 const DATA = "data/";
-const state = { shop: null, rangeH: 720, group: null, chgType: "all", charts: {} };
+const state = { product: null, shop: null, rangeH: 720, group: null, chgType: "all", charts: {} };
 let latest, history, changes, status;
 
 const tz = "Europe/Berlin";
@@ -40,7 +40,7 @@ function renderStatus() {
     return;
   }
   const chips = el("div", { class: "chips" });
-  for (const [id, s] of Object.entries(status.shops || {})) {
+  for (const [id, s] of Object.entries(status.products?.[state.product] || status.shops || {})) {
     const name = latest?.shops_cfg?.[id]?.name || id;
     const cls = s.ok === true ? "ok" : s.ok === false ? "err" : "off";
     const label = s.ok === true ? "live" : s.ok === false ? "Fehler" : "ausstehend";
@@ -56,7 +56,7 @@ function renderKPIs() {
   const box = document.getElementById("kpis");
   box.textContent = "";
   if (!shopData()) return;
-  for (const g of latest.groups) {
+  for (const g of P().groups) {
     const own = item(g.own);
     if (!own) continue;
     const fam = family(own.family);
@@ -89,12 +89,13 @@ function renderKPIs() {
 }
 
 /* ---------------------------------------------------------------- helpers */
-const shopData = () => latest?.shops?.[state.shop];
+const P = () => latest?.products?.[state.product];
+const shopData = () => P()?.shops?.[state.shop];
 const item = (pzn) => shopData()?.items?.[pzn];
 const family = (id) => shopData()?.families?.[id];
-const shortName = (n) => (n || "").replace(/[®™]/g, "").split(/ [–-] /)[0].trim();
+const shortName = (n) => (n || "").replace(/[®™*]/g, "").split(/ [–|-] /)[0].trim();
 
-function seriesKey(kind, id) { return `${state.shop}|${kind}|${id}`; }
+function seriesKey(kind, id) { return `${state.shop}|${state.product}|${kind}|${id}`; }
 
 // Grundpreis aus "171,90 € / 1 l" → { v: 171.9, unit: "l" }
 function unitPrice(it) {
@@ -123,13 +124,13 @@ function renderGroups() {
   const wrap = document.getElementById("groups");
   wrap.textContent = "";
   const sd = shopData();
-  const cfg = latest?.shops_cfg?.[state.shop];
+  const cat = P()?.categories?.[state.shop];
   document.getElementById("catinfo").textContent = sd
-    ? `Kategorie: ${cfg?.category || ""} · ${sd.total} Produkte gelistet. Δ = Preisabstand zu Espumisan (positiv = Wettbewerber teurer); bei anderer Packungsgröße in % auf den Grundpreis.`
+    ? `Kategorie: ${cat?.name || ""} · ${sd.total} Produkte gelistet. Δ = Preisabstand zu ${P().name} (positiv = Wettbewerber teurer); bei anderer Packungsgröße in % auf den Grundpreis.`
     : "Für diese Apotheke liegen noch keine Daten vor.";
   if (!sd) return;
 
-  for (const g of latest.groups) {
+  for (const g of P().groups) {
     const own = item(g.own);
     const card = el("div", { class: "card" }, el("h3", { text: g.name }));
     const t = el("table");
@@ -164,7 +165,7 @@ function renderGroups() {
           it.available ? eur(it.price) : "n. lieferbar",
           it.strike != null ? el("div", { class: "muted small", text: "AVP " + eur(it.strike) }) : null),
         el("td", { class: "num " + dcls, text: i === 0 ? "" : delta || "–" }),
-        el("td", { class: "num", text: fam?.position ?? "–" }),
+        el("td", { class: "num" }, fam?.position ?? (fam?.ad_slots?.length ? el("span", { class: "badge ad", text: "nur Anzeige" }) : "–")),
       );
       tb.append(tr);
     });
@@ -211,13 +212,20 @@ function buildSeries(kind, ids) {
   };
 }
 
-// Serie 1 (Espumisan) durchgezogen, Wettbewerber gestrichelt = Zweitkodierung neben Farbe
+// Serie 1 (eigenes Produkt) durchgezogen, Wettbewerber gestrichelt/gepunktet/Strich-Punkt = Zweitkodierung neben Farbe
+const DASH = [[], [6, 4], [2, 3], [8, 3, 2, 3]];
+const SVGNS = "http://www.w3.org/2000/svg";
 function makeKey(i) {
-  const k = el("span", { class: "key" + (i === 1 ? " dash" : i > 1 ? " dot2" : "") });
-  const c = cssVar(`--series-${i + 1}`);
-  k.style.color = c;
-  k.style.background = i > 0 ? "transparent" : c;
-  return k;
+  const svg = document.createElementNS(SVGNS, "svg");
+  svg.setAttribute("class", "key");
+  svg.setAttribute("viewBox", "0 0 22 6");
+  svg.setAttribute("aria-hidden", "true");
+  const ln = document.createElementNS(SVGNS, "line");
+  for (const [k, v] of Object.entries({ x1: 0, y1: 3, x2: 22, y2: 3, "stroke-width": i === 0 ? 3 : 2.5 })) ln.setAttribute(k, v);
+  ln.setAttribute("stroke", cssVar(`--series-${i + 1}`));
+  if (DASH[i]?.length) ln.setAttribute("stroke-dasharray", DASH[i].join(" "));
+  svg.append(ln);
+  return svg;
 }
 
 function legendFor(id, labels) {
@@ -237,7 +245,7 @@ function drawChart(canvasId, kind, ids, labels, opts) {
     borderColor: cssVar(`--series-${i + 1}`),
     backgroundColor: cssVar(`--series-${i + 1}`),
     borderWidth: i === 0 ? 2.5 : 2,
-    borderDash: i === 0 ? [] : i === 1 ? [6, 4] : [2, 3],
+    borderDash: DASH[i] || [],
     stepped: true,
     pointRadius: 0,
     pointHoverRadius: 4,
@@ -301,7 +309,7 @@ function drawChart(canvasId, kind, ids, labels, opts) {
 function renderGroupTabs() {
   const tabs = document.getElementById("grouptabs");
   tabs.textContent = "";
-  latest.groups.forEach((g) => {
+  P().groups.forEach((g) => {
     const b = el("button", { text: g.name.split(" /")[0], class: g.id === state.group ? "on" : "" });
     b.addEventListener("click", () => { state.group = g.id; renderGroupTabs(); renderCharts(); });
     tabs.append(b);
@@ -309,7 +317,7 @@ function renderGroupTabs() {
 }
 
 function renderCharts() {
-  const g = latest.groups.find((x) => x.id === state.group);
+  const g = P().groups.find((x) => x.id === state.group);
   const pzns = [g.own, ...g.compare];
   const labels = pzns.map((p) => { const it = item(p); return it ? `${shortName(it.name)} ${it.pack || ""}` : `PZN ${p}`; });
   legendFor("legend-price", labels);
@@ -369,7 +377,7 @@ function renderChanges() {
   t.textContent = "";
   const end = status?.checked_at ? Date.parse(status.checked_at) : Date.now();
   const from = state.rangeH ? end - state.rangeH * 3600e3 : -Infinity;
-  const rows = (changes || []).filter((c) => c.shop === state.shop && Date.parse(c.ts) >= from &&
+  const rows = (changes || []).filter((c) => c.shop === state.shop && (c.product || "espumisan") === state.product && Date.parse(c.ts) >= from &&
     (state.chgType === "all" || c.type === state.chgType || (state.chgType === "price" && ["new", "gone"].includes(c.type))));
   if (!rows.length) {
     t.append(el("tbody", {}, el("tr", {}, el("td", { class: "empty", text: "Keine Änderungen im gewählten Zeitraum. Änderungen werden ab der zweiten Prüfung protokolliert." }))));
@@ -382,7 +390,7 @@ function renderChanges() {
     let cls = "";
     if (c.type === "price" && c.old != null && c.new != null) cls = c.new > c.old ? "up" : "down";
     if (c.type === "position" && c.old != null && c.new != null) cls = c.new < c.old ? "down" : "up";
-    const own = c.brand === latest.product;
+    const own = c.brand === P().name;
     tb.append(el("tr", { class: own ? "own" : "" },
       el("td", { text: fmtDT.format(new Date(c.ts)) }),
       el("td", { text: c.brand }),
@@ -396,7 +404,7 @@ function renderChanges() {
 
 /* ---------------------------------------------------------------- wiring */
 function renderAll() {
-  Chart.defaults.font.family = '"Fira Sans", system-ui, sans-serif';
+  Chart.defaults.font.family = cssVar("--font-body");
   Chart.defaults.font.size = 12;
   renderStatus();
   renderKPIs();
@@ -406,17 +414,63 @@ function renderAll() {
   renderChanges();
 }
 
-function initControls() {
+const isDark = () => {
+  const t = document.documentElement.dataset.theme;
+  return t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+};
+
+// Marke anwenden: CI (CSS-Variablen über data-brand), Logo, Texte, Shop-Auswahl
+function applyProduct() {
+  const p = P();
+  document.documentElement.dataset.brand = state.product;
+  const logo = document.getElementById("logo");
+  logo.src = (isDark() && p.logo_dark) || p.logo || "";
+  logo.alt = p.name;
+  const foot = document.getElementById("logo-foot");
+  foot.src = p.logo || "";
+  foot.alt = p.name;
+  document.title = `${p.name} · Wettbewerbs-Monitor`;
+  const comps = p.competitors || [];
+  document.getElementById("subtitle").textContent = "VK-Preise und Kategorie-Position im Vergleich zu " +
+    (comps.length > 1 ? comps.slice(0, -1).join(", ") + " und " + comps[comps.length - 1] : comps[0] || "Wettbewerb");
+  document.querySelectorAll("#prodswitch button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.p === state.product)));
+
   const sel = document.getElementById("shop");
+  sel.textContent = "";
   for (const [id, s] of Object.entries(latest.shops_cfg)) {
-    const o = el("option", { value: id, text: s.name + (latest.shops[id] ? "" : " (noch keine Daten)") });
-    if (!latest.shops[id]) o.disabled = true;
+    const has = !!p.shops?.[id];
+    const o = el("option", { value: id, text: s.name + (has ? "" : " (noch keine Daten)") });
+    if (!has) o.disabled = true;
     sel.append(o);
   }
-  state.shop = Object.keys(latest.shops)[0] || Object.keys(latest.shops_cfg)[0];
+  if (!p.shops?.[state.shop]) state.shop = Object.keys(p.shops || {})[0] || Object.keys(latest.shops_cfg)[0];
   sel.value = state.shop;
+  if (!p.groups.some((g) => g.id === state.group)) state.group = p.groups[0].id;
+}
+
+function setProduct(id) {
+  if (!latest.products[id] || id === state.product) return;
+  state.product = id;
+  window.history.replaceState(null, "", "#" + id);
+  applyProduct();
+  renderAll();
+}
+
+function initControls() {
+  const ids = Object.keys(latest.products);
+  const fromHash = location.hash.slice(1);
+  state.product = ids.includes(fromHash) ? fromHash : ids[0];
+  const sw = document.getElementById("prodswitch");
+  for (const id of ids) {
+    const b = el("button", { type: "button", "data-p": id, "aria-pressed": "false", text: latest.products[id].name });
+    b.addEventListener("click", () => setProduct(id));
+    sw.append(b);
+  }
+  window.addEventListener("hashchange", () => setProduct(location.hash.slice(1)));
+  applyProduct();
+
+  const sel = document.getElementById("shop");
   sel.addEventListener("change", () => { state.shop = sel.value; renderAll(); });
-  state.group = latest.groups[0].id;
 
   document.querySelectorAll("#range button").forEach((b) => b.addEventListener("click", () => {
     document.querySelectorAll("#range button").forEach((x) => x.classList.toggle("on", x === b));
@@ -428,7 +482,7 @@ function initControls() {
     state.chgType = b.dataset.t;
     renderChanges();
   }));
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderAll);
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { applyProduct(); renderAll(); });
 }
 
 async function load() {
@@ -440,7 +494,7 @@ async function load() {
 
 (async () => {
   await load();
-  if (!latest) {
+  if (!latest?.products) {
     document.getElementById("status").textContent = "Noch keine Daten – erster Lauf ausstehend.";
     return;
   }

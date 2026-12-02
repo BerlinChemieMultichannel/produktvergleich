@@ -2,6 +2,9 @@
 ermittelt Kategorie-Positionen (organisch) und VK-Preise aller Varianten
 der eigenen Marke und der Wettbewerber, schreibt Snapshot + Verlauf.
 
+Mehrere Produkte (config.yaml: products), je Produkt eigene Kategorie.
+History-Schlüssel: shop|produkt|price|pzn, shop|produkt|pos|familie, shop|produkt|total.
+
 Dateien (relativ zum Repo-Root):
   data/latest.json   aktueller Stand (nur bei inhaltlicher Änderung neu geschrieben)
   data/history.json  Zeitreihen, ein Punkt pro Änderung
@@ -82,8 +85,7 @@ def parse_listing(html: str):
     raise RuntimeError("Produkt-Listing im HTML nicht gefunden (Seitenstruktur geändert?)")
 
 
-def scrape_shop_apotheke(shop_cfg: dict) -> dict:
-    base = shop_cfg["category"]["url"]
+def scrape_shop_apotheke(shop_cfg: dict, base: str) -> dict:
     max_pages = int(shop_cfg.get("max_pages", 20))
     delay = float(shop_cfg.get("delay_seconds", 1.5))
     tiles = []
@@ -189,51 +191,67 @@ def fmt_eur(c):
     return "–" if c is None else f"{c / 100:.2f} €".replace(".", ",")
 
 
-def update_history(shop_id: str, snap: dict, prev: dict | None, history: dict, changes: list, ts: str):
+def update_history(shop_id: str, pid: str, snap: dict, prev: dict | None, history: dict, changes: list, ts: str):
+    pre = f"{shop_id}|{pid}"
     series = history.setdefault("series", {})
     first_run = prev is None
     prev_items = (prev or {}).get("items", {})
     prev_fams = (prev or {}).get("families", {})
 
     for pzn, it in snap["items"].items():
-        changed = append_point(series, f"{shop_id}|price|{pzn}", ts, it["price"])
+        changed = append_point(series, f"{pre}|price|{pzn}", ts, it["price"])
         if changed and not first_run:
             old = prev_items.get(pzn, {}).get("price") if pzn in prev_items else None
             kind = "price" if pzn in prev_items else "new"
             changes.insert(0, {
-                "ts": ts, "shop": shop_id, "type": kind, "brand": it["brand"],
+                "ts": ts, "shop": shop_id, "product": pid, "type": kind, "brand": it["brand"],
                 "pzn": pzn, "name": f"{it['name']} {it.get('pack') or ''}".strip(),
                 "old": old, "new": it["price"],
                 "text": f"VK {fmt_eur(old)} → {fmt_eur(it['price'])}" if kind == "price" else f"neu gelistet, VK {fmt_eur(it['price'])}",
             })
     for pzn, it in prev_items.items():
         if pzn not in snap["items"]:
-            if append_point(series, f"{shop_id}|price|{pzn}", ts, None):
+            if append_point(series, f"{pre}|price|{pzn}", ts, None):
                 changes.insert(0, {
-                    "ts": ts, "shop": shop_id, "type": "gone", "brand": it["brand"], "pzn": pzn,
+                    "ts": ts, "shop": shop_id, "product": pid, "type": "gone", "brand": it["brand"], "pzn": pzn,
                     "name": f"{it['name']} {it.get('pack') or ''}".strip(), "old": it["price"], "new": None,
                     "text": "nicht mehr in Kategorie gelistet",
                 })
 
     for fam, f in snap["families"].items():
-        changed = append_point(series, f"{shop_id}|pos|{fam}", ts, f["position"])
+        changed = append_point(series, f"{pre}|pos|{fam}", ts, f["position"])
         if changed and not first_run:
             old = prev_fams.get(fam, {}).get("position")
             changes.insert(0, {
-                "ts": ts, "shop": shop_id, "type": "position", "brand": f["brand"], "family": fam,
+                "ts": ts, "shop": shop_id, "product": pid, "type": "position", "brand": f["brand"], "family": fam,
                 "name": f["name"], "old": old, "new": f["position"],
                 "text": f"Platz {old if old is not None else '–'} → {f['position'] if f['position'] is not None else '–'}",
             })
     for fam, f in prev_fams.items():
         if fam not in snap["families"]:
-            if append_point(series, f"{shop_id}|pos|{fam}", ts, None):
+            if append_point(series, f"{pre}|pos|{fam}", ts, None):
                 changes.insert(0, {
-                    "ts": ts, "shop": shop_id, "type": "position", "brand": f["brand"], "family": fam,
+                    "ts": ts, "shop": shop_id, "product": pid, "type": "position", "brand": f["brand"], "family": fam,
                     "name": f["name"], "old": f.get("position"), "new": None,
                     "text": f"Platz {f.get('position')} → nicht gelistet",
                 })
-    append_point(series, f"{shop_id}|total", ts, snap["total"])
+    append_point(series, f"{pre}|total", ts, snap["total"])
     del changes[MAX_CHANGES:]
+
+
+def migrate(latest: dict, history: dict, changes: list, legacy: str) -> None:
+    """Altes Ein-Produkt-Format (vor Bitosen) auf Produkt-Schlüssel umstellen."""
+    series = history.get("series", {})
+    for key in list(series):
+        parts = key.split("|")
+        if (len(parts) == 3 and parts[1] in ("price", "pos")) or (len(parts) == 2 and parts[1] == "total"):
+            series[f"{parts[0]}|{legacy}|{'|'.join(parts[1:])}"] = series.pop(key)
+    for c in changes:
+        c.setdefault("product", legacy)
+    if "products" not in latest and "shops" in latest:
+        old = latest.pop("shops")
+        latest.clear()
+        latest["products"] = {legacy: {"shops": old}}
 
 
 def main() -> int:
@@ -243,43 +261,65 @@ def main() -> int:
     latest = load_json(latest_path, {})
     history = load_json(history_path, {"series": {}})
     changes = load_json(changes_path, [])
-    status = {"checked_at": ts, "shops": {}}
+    migrate(latest, history, changes, cfg["products"][0]["id"])
+    status = {"checked_at": ts, "shops": {}, "products": {}}
 
-    new_shops = {}
+    new_products = {}
     any_error = False
-    for shop_id, shop_cfg in cfg["shops"].items():
-        if not shop_cfg.get("enabled"):
-            status["shops"][shop_id] = {"ok": None, "message": "deaktiviert"}
-            continue
-        try:
-            if shop_id != "shop-apotheke":
-                raise RuntimeError("kein Scraper für diesen Shop implementiert")
-            raw = scrape_shop_apotheke(shop_cfg)
-            snap = build_snapshot(raw, cfg["product"])
-            missing = [g["own"] for g in cfg["product"]["groups"] if g["own"] not in snap["items"]]
-            if not snap["families"]:
-                raise RuntimeError("keine Zielprodukte im Listing gefunden")
-            prev = (latest.get("shops") or {}).get(shop_id)
-            update_history(shop_id, snap, prev, history, changes, ts)
-            new_shops[shop_id] = snap
-            status["shops"][shop_id] = {
-                "ok": True, "tiles": len(raw["tiles"]), "pages": raw["pages"],
-                "message": f"{len(raw['tiles'])} Kacheln, {raw['pages']} Seiten"
-                + (f"; fehlende PZN: {', '.join(missing)}" if missing else ""),
-            }
-        except Exception as e:  # noqa: BLE001
-            any_error = True
-            status["shops"][shop_id] = {"ok": False, "message": str(e)[:300]}
-            if shop_id in (latest.get("shops") or {}):
-                new_shops[shop_id] = latest["shops"][shop_id]  # alten Stand behalten
-            print(f"[{shop_id}] FEHLER: {e}", file=sys.stderr)
+    for prod in cfg["products"]:
+        pid = prod["id"]
+        old_shops = ((latest.get("products") or {}).get(pid) or {}).get("shops") or {}
+        new_shops = {}
+        pstatus = status["products"].setdefault(pid, {})
+        for shop_id, shop_cfg in cfg["shops"].items():
+            cat = (prod.get("categories") or {}).get(shop_id) or {}
+            if not shop_cfg.get("enabled") or not cat.get("url"):
+                pstatus[shop_id] = {"ok": None, "message": "deaktiviert"}
+                continue
+            try:
+                if shop_id != "shop-apotheke":
+                    raise RuntimeError("kein Scraper für diesen Shop implementiert")
+                raw = scrape_shop_apotheke(shop_cfg, cat["url"])
+                snap = build_snapshot(raw, prod)
+                missing = sorted({p for g in prod["groups"] for p in [g["own"], *g["compare"]]} - set(snap["items"]))
+                if not snap["families"]:
+                    raise RuntimeError("keine Zielprodukte im Listing gefunden")
+                update_history(shop_id, pid, snap, old_shops.get(shop_id), history, changes, ts)
+                new_shops[shop_id] = snap
+                pstatus[shop_id] = {
+                    "ok": True, "tiles": len(raw["tiles"]), "pages": raw["pages"],
+                    "message": f"{len(raw['tiles'])} Kacheln, {raw['pages']} Seiten"
+                    + (f"; fehlende PZN: {', '.join(missing)}" if missing else ""),
+                }
+            except Exception as e:  # noqa: BLE001
+                any_error = True
+                pstatus[shop_id] = {"ok": False, "message": str(e)[:300]}
+                if shop_id in old_shops:
+                    new_shops[shop_id] = old_shops[shop_id]  # alten Stand behalten
+                print(f"[{pid}/{shop_id}] FEHLER: {e}", file=sys.stderr)
+        new_products[pid] = {
+            "name": prod["name"],
+            "logo": prod.get("logo"),
+            "logo_dark": prod.get("logo_dark"),
+            "competitors": [c["name"] for c in prod["competitors"]],
+            "groups": prod["groups"],
+            "categories": {k: {"name": v.get("name", ""), "url": v.get("url", "")}
+                           for k, v in (prod.get("categories") or {}).items()},
+            "shops": new_shops,
+        }
+
+    # Gesamtstatus je Shop (für ältere Dashboard-Stände)
+    for shop_id in cfg["shops"]:
+        vals = [p[shop_id] for p in status["products"].values() if shop_id in p]
+        oks = [v["ok"] for v in vals]
+        status["shops"][shop_id] = {
+            "ok": False if False in oks else (True if True in oks else None),
+            "message": " | ".join(f"{pid}: {p[shop_id]['message']}" for pid, p in status["products"].items() if shop_id in p),
+        }
 
     new_latest = {
-        "product": cfg["product"]["name"],
-        "groups": cfg["product"]["groups"],
-        "shops_cfg": {k: {"name": v["name"], "enabled": bool(v.get("enabled")), "category": v["category"]["name"],
-                          "category_url": v["category"].get("url")} for k, v in cfg["shops"].items()},
-        "shops": new_shops,
+        "shops_cfg": {k: {"name": v["name"], "enabled": bool(v.get("enabled"))} for k, v in cfg["shops"].items()},
+        "products": new_products,
     }
     content_changed = json.dumps(new_latest, sort_keys=True) != json.dumps(
         {k: v for k, v in latest.items() if k != "updated_at"}, sort_keys=True
@@ -293,8 +333,9 @@ def main() -> int:
     status["updated_at"] = new_latest.get("updated_at") or latest.get("updated_at")
     write_json(DATA / "status.json", status)
 
-    for k, v in status["shops"].items():
-        print(f"[{k}] {v}")
+    for pid, p in status["products"].items():
+        for k, v in p.items():
+            print(f"[{pid}/{k}] {v}")
     print("Daten geändert" if content_changed else "Keine Änderung")
     return 1 if any_error else 0
 

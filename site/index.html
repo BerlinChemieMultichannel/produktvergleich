@@ -1,18 +1,24 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-brand="espumisan">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Espumisan Wettbewerbs-Monitor</title>
+<title>Wettbewerbs-Monitor</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&family=Roboto:wght@400;500;700&family=Roboto+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 </head>
 <body>
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <span class="topbar-label" id="prodlabel">Produkt</span>
+    <div class="prodswitch" role="group" aria-labelledby="prodlabel" id="prodswitch"></div>
+  </div>
+</div>
 <header class="hero">
   <div class="hero-bg" aria-hidden="true">
     <div class="bubble b1"></div>
@@ -22,10 +28,10 @@
   <div class="wrap">
     <div class="hero-top">
       <div class="brand">
-        <img src="img/espumisan-logo.svg" alt="Espumisan" class="logo">
+        <img src="img/espumisan-logo.svg" alt="Espumisan" class="logo" id="logo">
         <div class="brand-text">
           <h1>Wettbewerbs-Monitor</h1>
-          <p class="sub">VK-Preise und Kategorie-Position im Vergleich zu Lefax und Velgastin</p>
+          <p class="sub" id="subtitle">VK-Preise und Kategorie-Position im Vergleich zum Wettbewerb</p>
         </div>
       </div>
       <div class="status" id="status" aria-live="polite">Lade Daten …</div>
@@ -96,7 +102,7 @@
 
 <footer class="foot">
   <div class="wrap foot-inner">
-    <img src="img/espumisan-logo.svg" alt="Espumisan" class="logo-s">
+    <img src="img/espumisan-logo.svg" alt="Espumisan" class="logo-s" id="logo-foot">
     <span>Datenquelle: öffentliche Kategorieseiten der Online-Apotheke · Prüfung ca. alle 30 Minuten · Zeiten in MEZ/MESZ</span>
   </div>
 </footer>

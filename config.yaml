@@ -5,46 +5,85 @@ shops:
   shop-apotheke:
     name: Shop Apotheke
     enabled: true
-    category:
-      name: "Blähungen & Krämpfe (Magen & Darm)"
-      url: https://www.shop-apotheke.com/blaehungen-voellegefuehl/
     max_pages: 20          # Sicherheitsgrenze (30 Produkte pro Seite)
     delay_seconds: 1.5     # Pause zwischen Seitenaufrufen
   docmorris:
     name: DocMorris
     enabled: false         # Seite ist per Cloudflare-Bot-Schutz gesperrt, siehe README
-    category:
-      name: "Blähungen & Krämpfe"
-      url: ""
 
-product:
-  id: espumisan
-  name: Espumisan
-  # Regex auf den Produktnamen der Kategorie-Kacheln
-  own_pattern: "^Espumisan"
-  competitors:
-    - name: Lefax
-      pattern: "^Lefax"
-    - name: Velgastin
-      pattern: "^Velgastin"
+# Je Produkt: eigene Kategorie je Shop, eigene Marken-Muster, eigene Vergleichsgruppen.
+# Die erste Gruppe/das erste Produkt ist im Dashboard vorausgewählt.
+# Chart-Farben je Produkt sind für max. 1 + 3 Wettbewerber-PZNs pro Gruppe geprüft
+# (Espumisan: 1 + 2).
+products:
+  - id: espumisan
+    name: Espumisan
+    logo: img/espumisan-logo.svg
+    categories:
+      shop-apotheke:
+        name: "Blähungen & Krämpfe (Magen & Darm)"
+        url: https://www.shop-apotheke.com/blaehungen-voellegefuehl/
+      docmorris:
+        name: "Blähungen & Krämpfe"
+        url: ""
+    # Regex auf den Produktnamen der Kategorie-Kacheln
+    own_pattern: "^Espumisan"
+    competitors:
+      - name: Lefax
+        pattern: "^Lefax"
+      - name: Velgastin
+        pattern: "^Velgastin"
+    groups:
+      - id: kautabletten
+        name: Kautabletten
+        own: "06882030"        # Espumisan Kautabletten 20 St
+        compare:
+          - "02487940"         # Lefax Kautabletten 20 St
+          - "02563813"         # Lefax extra Kautabletten 20 St
+      - id: gold-perlen
+        name: Gold Perlen / Flüssigkapseln
+        own: "05703858"        # Espumisan Gold Perlen 20 St
+        compare:
+          - "10537847"         # Lefax intens Flüssigkapseln 20 St
+          - "00614943"         # Lefax extra Flüssigkapseln 20 St
+      - id: emulsion
+        name: Emulsion / flüssig
+        own: "01874681"        # Espumisan Emulsion 250 ml
+        compare:
+          - "02563865"         # Lefax Pump-Liquid 100 ml
+          - "17824142"         # Velgastin Blähungen Suspension 100 ml
 
-  # Vergleichsgruppen: eigenes Produkt (PZN) vs. Wettbewerber-PZNs
-  groups:
-    - id: kautabletten
-      name: Kautabletten
-      own: "06882030"        # Espumisan Kautabletten 20 St
-      compare:
-        - "02487940"         # Lefax Kautabletten 20 St
-        - "02563813"         # Lefax extra Kautabletten 20 St
-    - id: gold-perlen
-      name: Gold Perlen / Flüssigkapseln
-      own: "05703858"        # Espumisan Gold Perlen 20 St
-      compare:
-        - "10537847"         # Lefax intens Flüssigkapseln 20 St
-        - "00614943"         # Lefax extra Flüssigkapseln 20 St
-    - id: emulsion
-      name: Emulsion / flüssig
-      own: "01874681"        # Espumisan Emulsion 250 ml
-      compare:
-        - "02563865"         # Lefax Pump-Liquid 100 ml
-        - "17824142"         # Velgastin Blähungen Suspension 100 ml
+  - id: bitosen
+    name: Bitosen
+    logo: img/bitosen-logo.png
+    logo_dark: img/bitosen-logo-dark.png
+    categories:
+      shop-apotheke:
+        name: "Allergiemittel zum Einnehmen (Allergie & Asthma)"
+        url: https://www.shop-apotheke.com/allergiemittel/
+      docmorris:
+        name: "Allergie"
+        url: ""
+    own_pattern: "^\\s*Bitosen"
+    competitors:
+      - name: Allegra
+        pattern: "Allegra"
+      - name: ADGC
+        pattern: "ADGC"
+      - name: Stada
+        pattern: "STADA"
+    groups:
+      - id: tabletten
+        name: Tabletten 50 St
+        own: "18890514"        # Bitosen 20 mg Tabletten 50 St
+        compare:
+          - "18113578"         # Allegra Allergietabletten 50 St (Fexofenadin)
+          - "19427474"         # Bilastin ADGC 20 mg 50 St
+          - "19240072"         # Bilastin STADA 20 mg 50 St
+      - id: schmelztabletten
+        name: Schmelztabletten / Vergleich je St
+        own: "18890543"        # Bitosen 20 mg Schmelztabletten 30 St
+        compare:
+          - "18878909"         # Allegra Schmelztabletten 20 St
+          - "19427468"         # Bilastin ADGC 20 mg 20 St (keine Schmelztablette)
+          - "19240066"         # Bilastin STADA 20 mg 20 St (keine Schmelztablette)

@@ -1,6 +1,12 @@
-# Espumisan Wettbewerbs-Monitor
+# Wettbewerbs-Monitor (Espumisan, Bitosen)
 
-Dashboard für VK-Preise und Kategorie-Position von Espumisan im Vergleich zu Lefax und Velgastin.
+Dashboard für VK-Preise und Kategorie-Position im Vergleich zum Wettbewerb:
+
+- **Espumisan** vs. Lefax und Velgastin, Kategorie „Blähungen & Krämpfe“
+- **Bitosen** vs. Allegra, ADGC und Stada, Kategorie „Allergiemittel zum Einnehmen“
+
+Ganz oben im Dashboard wird zwischen den Produkten umgeschaltet; die Seite wechselt dabei in die
+jeweilige CI. Direktlinks: `…/produktvergleich/#espumisan`, `…/produktvergleich/#bitosen`.
 **Dashboard:** https://berlinchemiemultichannel.github.io/produktvergleich/
 
 Ein GitHub-Actions-Job prüft alle 30 Minuten die Kategorieseite der Online-Apotheke, speichert
@@ -50,9 +56,16 @@ python -m http.server -d _site 8000   # http://localhost:8000
 
 ## Vergleichsgruppen ändern
 
-In `config.yaml` unter `product.groups` PZNs eintragen/ändern. Alle Produkte der Marken
-(Espumisan, Lefax, Velgastin) in der Kategorie werden ohnehin erfasst; die Gruppen steuern nur die
-Vergleichskarten und Verlaufscharts.
+In `config.yaml` unter `products[].groups` PZNs eintragen/ändern. Alle Produkte der eigenen Marke und
+der Wettbewerber (`own_pattern`, `competitors`) in der Kategorie werden ohnehin erfasst; die Gruppen
+steuern nur die Vergleichskarten und Verlaufscharts. Pro Gruppe höchstens 3 Wettbewerber-PZNs
+(Chart-Farben sind für 4 Serien geprüft).
+
+## Weiteres Produkt ergänzen
+
+Neuen Eintrag unter `products:` anlegen (eigene Kategorie-URL je Shop, Muster, Gruppen, Logo). Für eine
+eigene CI in `site/style.css` einen Block `:root[data-brand="<id>"]` (hell + dunkel) ergänzen; ohne
+diesen Block wird die Espumisan-CI verwendet.
 
 ## Bekannte Einschränkungen
 
