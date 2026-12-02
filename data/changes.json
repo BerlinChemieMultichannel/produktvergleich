@@ -8,7 +8,8 @@
   "name": "Espumisan® Emulsion",
   "old": 76,
   "new": 78,
-  "text": "Platz 76 → 78"
+  "text": "Platz 76 → 78",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -19,7 +20,8 @@
   "name": "Espumisan® Gold Perlen gegen Blähungen",
   "old": 60,
   "new": 62,
-  "text": "Platz 60 → 62"
+  "text": "Platz 60 → 62",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -30,7 +32,8 @@
   "name": "Velgastin® Blähungen Suspension",
   "old": 48,
   "new": 50,
-  "text": "Platz 48 → 50"
+  "text": "Platz 48 → 50",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -41,7 +44,8 @@
   "name": "Espumisan® Perlen",
   "old": 47,
   "new": 49,
-  "text": "Platz 47 → 49"
+  "text": "Platz 47 → 49",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -52,7 +56,8 @@
   "name": "Espumisan® Kautabletten",
   "old": 46,
   "new": 48,
-  "text": "Platz 46 → 48"
+  "text": "Platz 46 → 48",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -63,7 +68,8 @@
   "name": "Lefax® extra Flüssigkapseln",
   "old": 45,
   "new": 47,
-  "text": "Platz 45 → 47"
+  "text": "Platz 45 → 47",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -74,7 +80,8 @@
   "name": "Lefax® extra Lemon Fresh",
   "old": 41,
   "new": 43,
-  "text": "Platz 41 → 43"
+  "text": "Platz 41 → 43",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -85,7 +92,8 @@
   "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
   "old": 25,
   "new": 27,
-  "text": "Platz 25 → 27"
+  "text": "Platz 25 → 27",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -96,7 +104,8 @@
   "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
   "old": 21,
   "new": 23,
-  "text": "Platz 21 → 23"
+  "text": "Platz 21 → 23",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -107,7 +116,8 @@
   "name": "Espumisan® Emulsion",
   "old": 15,
   "new": 17,
-  "text": "Platz 15 → 17"
+  "text": "Platz 15 → 17",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -118,7 +128,8 @@
   "name": "Lefax® intens Mikro Granulat",
   "old": 13,
   "new": 15,
-  "text": "Platz 13 → 15"
+  "text": "Platz 13 → 15",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -129,7 +140,8 @@
   "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
   "old": 11,
   "new": 13,
-  "text": "Platz 11 → 13"
+  "text": "Platz 11 → 13",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -140,7 +152,8 @@
   "name": "Lefax® Pump-Liquid gegen Blähungen",
   "old": 6,
   "new": 8,
-  "text": "Platz 6 → 8"
+  "text": "Platz 6 → 8",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -151,7 +164,8 @@
   "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
   "old": 5,
   "new": 7,
-  "text": "Platz 5 → 7"
+  "text": "Platz 5 → 7",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:04:13Z",
@@ -162,7 +176,8 @@
   "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
   "old": null,
   "new": 6,
-  "text": "Platz – → 6"
+  "text": "Platz – → 6",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -173,7 +188,8 @@
   "name": "Espumisan® Emulsion",
   "old": 78,
   "new": 76,
-  "text": "Platz 78 → 76"
+  "text": "Platz 78 → 76",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -184,7 +200,8 @@
   "name": "Espumisan® Gold Perlen gegen Blähungen",
   "old": 62,
   "new": 60,
-  "text": "Platz 62 → 60"
+  "text": "Platz 62 → 60",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -195,7 +212,8 @@
   "name": "Velgastin® Blähungen Suspension",
   "old": 50,
   "new": 48,
-  "text": "Platz 50 → 48"
+  "text": "Platz 50 → 48",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -206,7 +224,8 @@
   "name": "Espumisan® Perlen",
   "old": 49,
   "new": 47,
-  "text": "Platz 49 → 47"
+  "text": "Platz 49 → 47",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -217,7 +236,8 @@
   "name": "Espumisan® Kautabletten",
   "old": 48,
   "new": 46,
-  "text": "Platz 48 → 46"
+  "text": "Platz 48 → 46",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -228,7 +248,8 @@
   "name": "Lefax® extra Flüssigkapseln",
   "old": 47,
   "new": 45,
-  "text": "Platz 47 → 45"
+  "text": "Platz 47 → 45",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -239,7 +260,8 @@
   "name": "Lefax® extra Lemon Fresh",
   "old": 43,
   "new": 41,
-  "text": "Platz 43 → 41"
+  "text": "Platz 43 → 41",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -250,7 +272,8 @@
   "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
   "old": 22,
   "new": 25,
-  "text": "Platz 22 → 25"
+  "text": "Platz 22 → 25",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -261,7 +284,8 @@
   "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
   "old": 24,
   "new": 21,
-  "text": "Platz 24 → 21"
+  "text": "Platz 24 → 21",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -272,7 +296,8 @@
   "name": "Espumisan® Emulsion",
   "old": 17,
   "new": 15,
-  "text": "Platz 17 → 15"
+  "text": "Platz 17 → 15",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -283,7 +308,8 @@
   "name": "Lefax® intens Mikro Granulat",
   "old": 15,
   "new": 13,
-  "text": "Platz 15 → 13"
+  "text": "Platz 15 → 13",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -294,7 +320,8 @@
   "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
   "old": 13,
   "new": 11,
-  "text": "Platz 13 → 11"
+  "text": "Platz 13 → 11",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -305,7 +332,8 @@
   "name": "Lefax® Pump-Liquid gegen Blähungen",
   "old": 8,
   "new": 6,
-  "text": "Platz 8 → 6"
+  "text": "Platz 8 → 6",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -316,7 +344,8 @@
   "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
   "old": 7,
   "new": 5,
-  "text": "Platz 7 → 5"
+  "text": "Platz 7 → 5",
+  "product": "espumisan"
  },
  {
   "ts": "2026-12-02T09:02:35Z",
@@ -327,6 +356,7 @@
   "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
   "old": 6,
   "new": null,
-  "text": "Platz 6 → –"
+  "text": "Platz 6 → –",
+  "product": "espumisan"
  }
 ]
