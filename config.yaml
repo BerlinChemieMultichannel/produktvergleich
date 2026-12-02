@@ -7,9 +7,11 @@ shops:
     enabled: true
     max_pages: 20          # Sicherheitsgrenze (30 Produkte pro Seite)
     delay_seconds: 1.5     # Pause zwischen Seitenaufrufen
-  docmorris:
-    name: DocMorris
-    enabled: false         # Seite ist per Cloudflare-Bot-Schutz gesperrt, siehe README
+  # DocMorris bewusst nicht angebunden (Cloudflare-Bot-Schutz, HTTP 403), siehe README.
+  # Für später: Shop hier wieder eintragen und je Produkt categories.docmorris ergänzen.
+  # docmorris:
+  #   name: DocMorris
+  #   enabled: false
 
 # Je Produkt: eigene Kategorie je Shop, eigene Marken-Muster, eigene Vergleichsgruppen.
 # Die erste Gruppe/das erste Produkt ist im Dashboard vorausgewählt.
@@ -23,9 +25,6 @@ products:
       shop-apotheke:
         name: "Blähungen & Krämpfe (Magen & Darm)"
         url: https://www.shop-apotheke.com/blaehungen-voellegefuehl/
-      docmorris:
-        name: "Blähungen & Krämpfe"
-        url: ""
     # Regex auf den Produktnamen der Kategorie-Kacheln
     own_pattern: "^Espumisan"
     competitors:
@@ -61,9 +60,6 @@ products:
       shop-apotheke:
         name: "Allergiemittel zum Einnehmen (Allergie & Asthma)"
         url: https://www.shop-apotheke.com/allergiemittel/
-      docmorris:
-        name: "Allergie"
-        url: ""
     own_pattern: "^\\s*Bitosen"
     competitors:
       - name: Allegra

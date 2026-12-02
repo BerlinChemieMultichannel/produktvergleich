@@ -264,6 +264,8 @@ def main() -> int:
     migrate(latest, history, changes, cfg["products"][0]["id"])
     status = {"checked_at": ts, "shops": {}, "products": {}}
 
+    # Deaktivierte Shops tauchen weder im Status noch im Dashboard auf
+    shops = {k: v for k, v in cfg["shops"].items() if v.get("enabled")}
     new_products = {}
     any_error = False
     for prod in cfg["products"]:
@@ -271,10 +273,10 @@ def main() -> int:
         old_shops = ((latest.get("products") or {}).get(pid) or {}).get("shops") or {}
         new_shops = {}
         pstatus = status["products"].setdefault(pid, {})
-        for shop_id, shop_cfg in cfg["shops"].items():
+        for shop_id, shop_cfg in shops.items():
             cat = (prod.get("categories") or {}).get(shop_id) or {}
-            if not shop_cfg.get("enabled") or not cat.get("url"):
-                pstatus[shop_id] = {"ok": None, "message": "deaktiviert"}
+            if not cat.get("url"):
+                pstatus[shop_id] = {"ok": None, "message": "keine Kategorie hinterlegt"}
                 continue
             try:
                 if shop_id != "shop-apotheke":
@@ -304,12 +306,12 @@ def main() -> int:
             "competitors": [c["name"] for c in prod["competitors"]],
             "groups": prod["groups"],
             "categories": {k: {"name": v.get("name", ""), "url": v.get("url", "")}
-                           for k, v in (prod.get("categories") or {}).items()},
+                           for k, v in (prod.get("categories") or {}).items() if k in shops},
             "shops": new_shops,
         }
 
     # Gesamtstatus je Shop (für ältere Dashboard-Stände)
-    for shop_id in cfg["shops"]:
+    for shop_id in shops:
         vals = [p[shop_id] for p in status["products"].values() if shop_id in p]
         oks = [v["ok"] for v in vals]
         status["shops"][shop_id] = {
@@ -318,7 +320,7 @@ def main() -> int:
         }
 
     new_latest = {
-        "shops_cfg": {k: {"name": v["name"], "enabled": bool(v.get("enabled"))} for k, v in cfg["shops"].items()},
+        "shops_cfg": {k: {"name": v["name"], "enabled": True} for k, v in shops.items()},
         "products": new_products,
     }
     content_changed = json.dumps(new_latest, sort_keys=True) != json.dumps(

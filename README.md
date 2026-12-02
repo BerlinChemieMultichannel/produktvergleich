@@ -69,9 +69,10 @@ diesen Block wird die Espumisan-CI verwendet.
 
 ## Bekannte Einschränkungen
 
-- **DocMorris:** blockiert automatische Abrufe per Cloudflare-Bot-Schutz (HTTP 403). Ist deaktiviert;
-  eine Umgehung des Schutzes ist bewusst nicht eingebaut. Möglich wären z. B. eine offizielle Datenfreigabe
-  durch DocMorris oder ein Marktdaten-Dienstleister.
+- **DocMorris:** bewusst nicht angebunden. Die Seite blockiert automatische Abrufe per Cloudflare-Bot-Schutz
+  (HTTP 403); eine Umgehung des Schutzes wird nicht eingebaut. Der Shop ist in `config.yaml` auskommentiert und
+  erscheint daher nicht im Dashboard. Möglich wären z. B. eine offizielle Datenfreigabe durch DocMorris oder ein
+  Marktdaten-Dienstleister.
 - **Zeitplan:** GitHub startet geplante Läufe oft einige Minuten verspätet, bei hoher Last fallen einzelne aus.
 - **Inaktivität:** Bei öffentlichen Repos deaktiviert GitHub geplante Workflows nach 60 Tagen ohne Repo-Aktivität.
   Die Daten-Commits zählen als Aktivität, solange sich Werte ändern.
