@@ -26,10 +26,16 @@ Ein GitHub-Actions-Job prüft alle 30 Minuten die Kategorieseite der Online-Apot
 
 ### Wie gemessen wird
 
-- **Quelle:** Kategorie „Blähungen & Krämpfe“ (Magen & Darm) bei Shop Apotheke, Standard-Sortierung „Relevanz“, alle Seiten.
-- **Position:** organischer Platz der Produktfamilie im Listing. Gesponserte Kacheln (Anzeigen) zählen nicht mit und werden separat als „Anzeige Platz N“ ausgewiesen.
-  Shop Apotheke listet je Produktfamilie eine Kachel (z. B. Espumisan Kautabletten 20/50/100 St = eine Kachel), daher gilt die Position je Familie.
-- **VK:** aktueller Verkaufspreis je PZN (bester Anbieter), dazu Streichpreis (AVP/UVP) und Grundpreis.
+- **Quelle:** je Produkt und Apotheke eine Kategorie (siehe `config.yaml`), Standard-Sortierung des Shops, alle Seiten.
+- **Shop Apotheke:** organischer Platz der Produktfamilie im Listing. Shop Apotheke listet je Produktfamilie eine Kachel
+  (z. B. Espumisan Kautabletten 20/50/100 St = eine Kachel), daher gilt die Position je Familie. Gesponserte Kacheln
+  (Anzeigen) zählen nicht mit und werden separat als „Anzeige Platz N“ ausgewiesen.
+- **aponeo:** jede Packungsgröße ist eine eigene Kachel, daher gilt die Position je Packung (`position_basis: packung`).
+  Anzeigen lädt aponeo erst im Browser nach; sie sind im abgerufenen HTML nicht enthalten und werden nicht erfasst.
+- **VK:** aktueller Verkaufspreis je PZN, dazu Streichpreis (AVP/UVP) und Grundpreis.
+
+Neue Apotheke: Scrape-Funktion in `scraper/scrape.py` schreiben (liefert Kacheln im gemeinsamen Format), in `SCRAPERS`
+eintragen, Shop unter `shops:` und je Produkt `categories.<shop>` in `config.yaml` ergänzen.
 
 ## Einrichtung auf GitHub
 
@@ -69,6 +75,8 @@ diesen Block wird die Espumisan-CI verwendet.
 
 ## Bekannte Einschränkungen
 
+- **Medikamente-per-Klick, apo.com:** blockieren automatische Abrufe (Akamai bzw. Cloudflare-Bot-Schutz), daher
+  nicht angebunden. **medpex** zeigte bei der Prüfung am 02.12.2026 nur eine Wartungsseite (HTTP 403).
 - **DocMorris:** bewusst nicht angebunden. Die Seite blockiert automatische Abrufe per Cloudflare-Bot-Schutz
   (HTTP 403); eine Umgehung des Schutzes wird nicht eingebaut. Der Shop ist in `config.yaml` auskommentiert und
   erscheint daher nicht im Dashboard. Möglich wären z. B. eine offizielle Datenfreigabe durch DocMorris oder ein

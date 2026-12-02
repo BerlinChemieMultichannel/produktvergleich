@@ -126,7 +126,8 @@ function renderGroups() {
   const sd = shopData();
   const cat = P()?.categories?.[state.shop];
   document.getElementById("catinfo").textContent = sd
-    ? `Kategorie: ${cat?.name || ""} · ${sd.total} Produkte gelistet. Δ = Preisabstand zu ${P().name} (positiv = Wettbewerber teurer); bei anderer Packungsgröße in % auf den Grundpreis.`
+    ? `Kategorie: ${cat?.name || ""} · ${sd.total} Produkte gelistet. Δ = Preisabstand zu ${P().name} (positiv = Wettbewerber teurer); bei anderer Packungsgröße in % auf den Grundpreis.` +
+      (latest.shops_cfg?.[state.shop]?.note ? " " + latest.shops_cfg[state.shop].note : "")
     : "Für diese Apotheke liegen noch keine Daten vor.";
   if (!sd) return;
 
@@ -335,10 +336,16 @@ function renderFamilies() {
   t.textContent = "";
   const sd = shopData();
   if (!sd) return;
+  // Shops mit einer Kachel je Packung (z. B. aponeo): Tabelle zeigt Packungen statt Familien, ohne Anzeigen-Spalte
+  const perPack = latest.shops_cfg?.[state.shop]?.position_basis === "packung";
+  document.getElementById("fam-title").textContent = perPack ? "Alle Packungen in der Kategorie" : "Alle Produktfamilien in der Kategorie";
+  document.getElementById("fam-hint").textContent = perPack
+    ? "Organische Position je Packung (jede Packungsgröße ist bei dieser Apotheke eine eigene Kachel). Anzeigenplätze werden hier nicht erfasst."
+    : "Organische Position; Anzeigenplätze (gesponsert) separat ausgewiesen. Preis = günstigste Packung.";
   t.append(el("thead", {}, el("tr", {},
-    el("th", { class: "num", text: "Platz" }), el("th", { text: "Produktfamilie" }), el("th", { text: "Marke" }),
-    el("th", { class: "num", text: "Packungen" }), el("th", { class: "num", text: "ab VK" }),
-    el("th", { class: "num", text: "Veränderung (Zeitraum)" }), el("th", { text: "Anzeige" }))));
+    el("th", { class: "num", text: "Platz" }), el("th", { text: perPack ? "Packung" : "Produktfamilie" }), el("th", { text: "Marke" }),
+    ...(perPack ? [] : [el("th", { class: "num", text: "Packungen" })]), el("th", { class: "num", text: perPack ? "VK" : "ab VK" }),
+    el("th", { class: "num", text: "Veränderung (Zeitraum)" }), ...(perPack ? [] : [el("th", { text: "Anzeige" })]))));
   const tb = el("tbody");
   const end = status?.checked_at ? Date.parse(status.checked_at) : Date.now();
   const from = state.rangeH ? end - state.rangeH * 3600e3 : -Infinity;
@@ -362,10 +369,10 @@ function renderFamilies() {
       el("td", { class: "num", text: f.position ?? "–" }),
       name,
       el("td", { text: f.brand }),
-      el("td", { class: "num", text: f.pzns.length }),
+      ...(perPack ? [] : [el("td", { class: "num", text: f.pzns.length })]),
       el("td", { class: "num", text: prices.length ? eur(Math.min(...prices)) : "–" }),
       el("td", { class: "num " + cls, text: chg }),
-      el("td", {}, f.ad_slots?.length ? el("span", { class: "badge ad", text: "Anzeige Platz " + f.ad_slots.join(", ") }) : ""),
+      ...(perPack ? [] : [el("td", {}, f.ad_slots?.length ? el("span", { class: "badge ad", text: "Anzeige Platz " + f.ad_slots.join(", ") }) : "")]),
     ));
   }
   t.append(tb);

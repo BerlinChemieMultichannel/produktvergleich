@@ -213,6 +213,9 @@ tr.own td { background: var(--brand-wash); font-weight: 600; }
 tr.own:hover td { background: var(--brand-wash); }
 tr.own td:first-child { box-shadow: inset 3px 0 0 var(--brand); }
 td.name { white-space: normal; min-width: 170px; }
+/* Vergleichskarten: Name darf schmaler werden, damit VK/Δ/Platz bei langen Produktnamen in die Karte passen */
+.cards td.name { min-width: 110px; }
+.cards > .card { overflow-x: auto; }
 .small { font-size: 12px; font-weight: 400; color: var(--text-secondary); }
 td .small { margin-top: 2px; }
 .up { color: var(--signal); }

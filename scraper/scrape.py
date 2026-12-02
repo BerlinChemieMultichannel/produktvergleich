@@ -15,7 +15,9 @@ Dateien (relativ zum Repo-Root):
 from __future__ import annotations
 
 import json
+import html as htmllib
 import re
+import ssl
 import sys
 import time
 import urllib.request
@@ -31,6 +33,11 @@ UA = (
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 )
 MAX_CHANGES = 1000
+
+# Normale Zertifikatsprüfung; nur die ab Python 3.13 zusätzliche Strenge-Prüfung (VERIFY_X509_STRICT)
+# ist aus, weil manche Shops (z. B. aponeo) eine Zertifikatskette nutzen, die daran scheitert.
+_SSL = ssl.create_default_context()
+_SSL.verify_flags &= ~getattr(ssl, "VERIFY_X509_STRICT", 0)
 
 
 def now_iso() -> str:
@@ -56,7 +63,7 @@ def fetch(url: str, retries: int = 3) -> str:
                 url,
                 headers={"User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9"},
             )
-            with urllib.request.urlopen(req, timeout=40) as r:
+            with urllib.request.urlopen(req, timeout=40, context=_SSL) as r:
                 return r.read().decode("utf-8", "replace")
         except Exception as e:  # noqa: BLE001
             last = e
@@ -97,12 +104,133 @@ def scrape_shop_apotheke(shop_cfg: dict, base: str) -> dict:
         if meta["page"] != page - 1:
             raise RuntimeError(f"Seite {page} lieferte Algolia-Seite {meta['page']}")
         total = meta["nbHits"]
-        tiles.extend(hits)
+        tiles.extend(_sa_tile(h) for h in hits)
         if page >= meta["nbPages"]:
             break
         page += 1
         time.sleep(delay)
     return {"total": total, "pages": page, "tiles": tiles}
+
+
+def _sa_tile(h: dict) -> dict:
+    """Algolia-Treffer -> gemeinsames Kachel-Format (eine Kachel = eine Produktfamilie)."""
+    name = h.get("productName", "")
+    variants = []
+    for v in h.get("variants") or []:
+        pzn = v.get("pzn") or v.get("id")
+        if not pzn:
+            continue
+        bo = v.get("best_offer") or {}
+        price = (bo.get("price") or {}).get("amount")
+        variants.append({
+            "pzn": pzn,
+            "name": v.get("productName") or name,
+            "pack": v.get("packSize"),
+            "form": v.get("pharmaForm"),
+            "price": price,
+            "strike": (bo.get("strike_price") or {}).get("amount"),
+            "base_price": (bo.get("base_price") or {}).get("formatted"),
+            "seller": (bo.get("seller") or {}).get("name"),
+            "available": price is not None,
+        })
+    vd = h.get("variantDetails")
+    parts = vd.split("|") if isinstance(vd, str) else []
+    url = "https://www.shop-apotheke.com" + parts[5] if len(parts) > 5 and parts[5].startswith("/") else None
+    return {
+        "family": h["masterID"], "name": name, "sponsored": h.get("adServerMetadata") is not None,
+        "url": url, "variants": variants,
+    }
+
+
+# ---------------------------------------------------------------- aponeo
+# Serverseitig gerendertes HTML, 30 Kacheln je Seite, Folgeseiten /seiteN.html.
+# Jede Packungsgröße ist eine eigene Kachel; Preis/AVP/PZN stehen im versteckten Warenkorb-Feld.
+# Anzeigen (Kairion) werden erst im Browser per JavaScript nachgeladen und sind im HTML nicht enthalten.
+
+_APO_TILE = '<div class="productlist-combi w-100">'
+
+
+def _cents(x):
+    try:
+        return round(float(x) * 100) if x not in (None, "") else None
+    except ValueError:
+        return None
+
+
+def parse_aponeo(html: str) -> tuple[list[dict], int]:
+    end = html.find('class="apn-pagination"')
+    chunks = html[: end if end > 0 else len(html)].split(_APO_TILE)[1:]
+    if not chunks:
+        raise RuntimeError("Produkt-Listing im HTML nicht gefunden (Seitenstruktur geändert?)")
+    tiles = []
+    for c in chunks:
+        # erste (aktive) Registerkarte = die gelistete Packung
+        panes = re.split(r'<div class="productlist-combi_element tab-pane', c)
+        pane = panes[1] if len(panes) > 1 else c
+        head = re.search(r'class="apn-product-list-product-name[^"]*" data-pzn="(\d{8})">([^<]*)</a>', pane)
+        if not head:
+            raise RuntimeError("Kachel ohne Produktdaten (Seitenstruktur geändert?)")
+        pzn = head.group(1)
+        name = htmllib.unescape(head.group(2)).strip()
+        # Warenkorb-Feld fehlt bei nicht bestellbaren Artikeln -> sichtbare Preise als Rückfall
+        inp = re.search(r'<input type="hidden" name="abskt"[^>]*>', pane)
+        attrs = dict(re.findall(r'data-([a-z-]+)="([^"]*)"', inp.group(0))) if inp else {}
+        if not inp:
+            vis = re.search(r'apn-product-list-price">\s*([\d.]+,\d{2})', pane)
+            avp = re.search(r'apn-price-label-amount">([\d.]+,\d{2})', pane)
+            attrs = {
+                "gross-price": vis.group(1).replace(".", "").replace(",", ".") if vis else None,
+                "base-price": avp.group(1).replace(".", "").replace(",", ".") if avp else None,
+            }
+        info = re.search(r'<div class="apn-copy-bold apn-mb-10"><span>([^<]*)', pane)
+        pack, _, form = htmllib.unescape(info.group(1)).partition(",") if info else ("", "", "")
+        unit = re.search(r'apn-product-list-price-info">\s*\(([^)]*)\)', pane)
+        base = None
+        if unit:
+            base = re.sub(r"\s*/\s*", " / ", htmllib.unescape(unit.group(1)).strip())
+        link = re.search(r'href="(https://www\.aponeo\.de/[^"]+\.html)"[^>]*class="apn-product-list-product-name', pane)
+        avail = re.search(r'data-availability="([^"]*)"', pane)
+        price = _cents(attrs.get("gross-price"))
+        strike = _cents(attrs.get("base-price"))  # "base-price" ist bei aponeo der AVP
+        sponsored = re.search(r"Sponsored_position:(\d+)", pane)
+        tiles.append({
+            "family": pzn,
+            "name": f"{name} {pack.strip()}".strip(),
+            "sponsored": bool(sponsored and sponsored.group(1) != "0"),
+            "url": link.group(1) if link else None,
+            "variants": [{
+                "pzn": pzn, "name": name, "pack": pack.strip() or None, "form": form.strip() or None,
+                "price": price, "strike": strike if strike and strike != price else None,
+                "base_price": base, "seller": "aponeo",
+                "available": price is not None and (avail is None or avail.group(1) == "available"),
+            }],
+        })
+    pages = max([int(x) for x in re.findall(r"/seite(\d+)\.html", html)] or [1])
+    return tiles, pages
+
+
+def scrape_aponeo(shop_cfg: dict, base: str) -> dict:
+    max_pages = int(shop_cfg.get("max_pages", 20))
+    delay = float(shop_cfg.get("delay_seconds", 1.5))
+    base = base if base.endswith("/") else base + "/"
+    tiles, page, last = [], 1, 1
+    while True:
+        t, pages = parse_aponeo(fetch(base if page == 1 else f"{base}seite{page}.html"))
+        last = max(last, pages)
+        tiles.extend(t)
+        if page >= last or page >= max_pages:
+            break
+        page += 1
+        time.sleep(delay)
+    if page < last:
+        raise RuntimeError(f"nur {page} von {last} Seiten gelesen (max_pages erhöhen)")
+    return {"total": len(tiles), "pages": page, "tiles": tiles}
+
+
+SCRAPERS = {
+    "shop-apotheke": scrape_shop_apotheke,
+    "aponeo": scrape_aponeo,
+}
 
 
 def build_snapshot(raw: dict, prod_cfg: dict) -> dict:
@@ -121,13 +249,13 @@ def build_snapshot(raw: dict, prod_cfg: dict) -> dict:
     items: dict[str, dict] = {}
     organic = 0
     slot = 0
-    for h in raw["tiles"]:
+    for t in raw["tiles"]:
         slot += 1
-        sponsored = h.get("adServerMetadata") is not None
-        fam = h["masterID"]
+        sponsored = t["sponsored"]
+        fam = t["family"]
         if not sponsored:
             organic += 1
-        name = h.get("productName", "")
+        name = t["name"]
         brand = brand_of(name)
         if brand is None:
             continue
@@ -147,31 +275,14 @@ def build_snapshot(raw: dict, prod_cfg: dict) -> dict:
             f["ad_slots"].append(slot)
         elif f["position"] is None:
             f["position"] = organic
-        for v in h.get("variants") or []:
-            pzn = v.get("pzn") or v.get("id")
-            if not pzn or pzn in items:
+        for v in t["variants"]:
+            if v["pzn"] in items:
                 continue
-            bo = v.get("best_offer") or {}
-            price = (bo.get("price") or {}).get("amount")
-            strike = (bo.get("strike_price") or {}).get("amount")
-            items[pzn] = {
-                "pzn": pzn,
-                "family": fam,
-                "brand": brand,
-                "name": v.get("productName") or name,
-                "pack": v.get("packSize"),
-                "form": v.get("pharmaForm"),
-                "price": price,
-                "strike": strike,
-                "base_price": (bo.get("base_price") or {}).get("formatted"),
-                "seller": ((bo.get("seller") or {}).get("name")),
-                "available": price is not None,
-            }
-            f["pzns"].append(pzn)
-        vd = h.get("variantDetails")
-        parts = vd.split("|") if isinstance(vd, str) else []
-        if not f["url"] and len(parts) > 5 and parts[5].startswith("/"):
-            f["url"] = "https://www.shop-apotheke.com" + parts[5]
+            items[v["pzn"]] = {"pzn": v["pzn"], "family": fam, "brand": brand,
+                               **{k: x for k, x in v.items() if k != "pzn"}}
+            f["pzns"].append(v["pzn"])
+        if not f["url"]:
+            f["url"] = t.get("url")
 
     return {"total": raw["total"], "families": families, "items": items}
 
@@ -279,9 +390,10 @@ def main() -> int:
                 pstatus[shop_id] = {"ok": None, "message": "keine Kategorie hinterlegt"}
                 continue
             try:
-                if shop_id != "shop-apotheke":
+                scraper = SCRAPERS.get(shop_id)
+                if scraper is None:
                     raise RuntimeError("kein Scraper für diesen Shop implementiert")
-                raw = scrape_shop_apotheke(shop_cfg, cat["url"])
+                raw = scraper(shop_cfg, cat["url"])
                 snap = build_snapshot(raw, prod)
                 missing = sorted({p for g in prod["groups"] for p in [g["own"], *g["compare"]]} - set(snap["items"]))
                 if not snap["families"]:
@@ -320,7 +432,11 @@ def main() -> int:
         }
 
     new_latest = {
-        "shops_cfg": {k: {"name": v["name"], "enabled": True} for k, v in shops.items()},
+        "shops_cfg": {
+            k: {"name": v["name"], "enabled": True, "position_basis": v.get("position_basis", "familie"),
+                "note": v.get("note", "")}
+            for k, v in shops.items()
+        },
         "products": new_products,
     }
     content_changed = json.dumps(new_latest, sort_keys=True) != json.dumps(

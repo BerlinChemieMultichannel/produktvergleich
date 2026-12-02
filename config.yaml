@@ -7,6 +7,13 @@ shops:
     enabled: true
     max_pages: 20          # Sicherheitsgrenze (30 Produkte pro Seite)
     delay_seconds: 1.5     # Pause zwischen Seitenaufrufen
+  aponeo:
+    name: aponeo
+    enabled: true
+    max_pages: 20          # 30 Produkte pro Seite
+    delay_seconds: 1.5
+    position_basis: packung  # jede Packungsgröße ist eine eigene Kachel
+    note: "Bei aponeo hat jede Packungsgröße eine eigene Kachel – „Platz“ ist hier die Position genau dieser Packung. Anzeigenplätze werden bei aponeo nicht erfasst."
   # DocMorris bewusst nicht angebunden (Cloudflare-Bot-Schutz, HTTP 403), siehe README.
   # Für später: Shop hier wieder eintragen und je Produkt categories.docmorris ergänzen.
   # docmorris:
@@ -25,6 +32,9 @@ products:
       shop-apotheke:
         name: "Blähungen & Krämpfe (Magen & Darm)"
         url: https://www.shop-apotheke.com/blaehungen-voellegefuehl/
+      aponeo:
+        name: "Medikamente gegen Blähungen (Magen-Darm)"
+        url: https://www.aponeo.de/arzneimittel/magen-darm/blaehungen-kraempfe/
     # Regex auf den Produktnamen der Kategorie-Kacheln
     own_pattern: "^Espumisan"
     competitors:
@@ -60,6 +70,9 @@ products:
       shop-apotheke:
         name: "Allergiemittel zum Einnehmen (Allergie & Asthma)"
         url: https://www.shop-apotheke.com/allergiemittel/
+      aponeo:
+        name: "Allergie Tabletten (Antiallergikum)"
+        url: https://www.aponeo.de/arzneimittel/antiallergikum/allergie-tabletten/
     own_pattern: "^\\s*Bitosen"
     competitors:
       - name: Allegra
