@@ -1,0 +1,50 @@
+# Konfiguration Wettbewerbs-Monitor
+# PZNs immer 8-stellig mit führenden Nullen angeben.
+
+shops:
+  shop-apotheke:
+    name: Shop Apotheke
+    enabled: true
+    category:
+      name: "Blähungen & Krämpfe (Magen & Darm)"
+      url: https://www.shop-apotheke.com/blaehungen-voellegefuehl/
+    max_pages: 20          # Sicherheitsgrenze (30 Produkte pro Seite)
+    delay_seconds: 1.5     # Pause zwischen Seitenaufrufen
+  docmorris:
+    name: DocMorris
+    enabled: false         # Seite ist per Cloudflare-Bot-Schutz gesperrt, siehe README
+    category:
+      name: "Blähungen & Krämpfe"
+      url: ""
+
+product:
+  id: espumisan
+  name: Espumisan
+  # Regex auf den Produktnamen der Kategorie-Kacheln
+  own_pattern: "^Espumisan"
+  competitors:
+    - name: Lefax
+      pattern: "^Lefax"
+    - name: Velgastin
+      pattern: "^Velgastin"
+
+  # Vergleichsgruppen: eigenes Produkt (PZN) vs. Wettbewerber-PZNs
+  groups:
+    - id: kautabletten
+      name: Kautabletten
+      own: "06882030"        # Espumisan Kautabletten 20 St
+      compare:
+        - "02487940"         # Lefax Kautabletten 20 St
+        - "02563813"         # Lefax extra Kautabletten 20 St
+    - id: gold-perlen
+      name: Gold Perlen / Flüssigkapseln
+      own: "05703858"        # Espumisan Gold Perlen 20 St
+      compare:
+        - "10537847"         # Lefax intens Flüssigkapseln 20 St
+        - "00614943"         # Lefax extra Flüssigkapseln 20 St
+    - id: emulsion
+      name: Emulsion / flüssig
+      own: "01874681"        # Espumisan Emulsion 250 ml
+      compare:
+        - "02563865"         # Lefax Pump-Liquid 100 ml
+        - "17824142"         # Velgastin Blähungen Suspension 100 ml

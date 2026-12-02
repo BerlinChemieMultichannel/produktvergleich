@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espumisan Wettbewerbs-Monitor</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="viz-root">
+<header class="top">
+  <div>
+    <h1>Espumisan <span class="muted">· Wettbewerbs-Monitor</span></h1>
+    <p class="sub">VK-Preise und Position in der Kategorie „Darm“ im Vergleich zu Lefax und Velgastin</p>
+  </div>
+  <div class="status" id="status" aria-live="polite">Lade Daten …</div>
+</header>
+
+<nav class="filters" aria-label="Filter">
+  <label>Apotheke
+    <select id="shop"></select>
+  </label>
+  <div class="seg" role="group" aria-label="Zeitraum" id="range">
+    <button data-h="24">24 Std</button>
+    <button data-h="168">7 Tage</button>
+    <button data-h="720" class="on">30 Tage</button>
+    <button data-h="0">Alle</button>
+  </div>
+</nav>
+
+<main>
+  <section>
+    <h2>Preis- und Positionsvergleich</h2>
+    <p class="hint" id="catinfo"></p>
+    <div class="cards" id="groups"></div>
+  </section>
+
+  <section>
+    <div class="sechead">
+      <h2>Verlauf</h2>
+      <div class="seg" role="group" aria-label="Vergleichsgruppe" id="grouptabs"></div>
+    </div>
+    <div class="charts">
+      <figure class="card">
+        <figcaption>VK-Preis (€)</figcaption>
+        <div class="legend" id="legend-price"></div>
+        <div class="chartbox"><canvas id="c-price" role="img" aria-label="Preisverlauf"></canvas></div>
+      </figure>
+      <figure class="card">
+        <figcaption>Platz in Kategorie <span class="muted">(1 = oben)</span></figcaption>
+        <div class="legend" id="legend-pos"></div>
+        <div class="chartbox"><canvas id="c-pos" role="img" aria-label="Positionsverlauf"></canvas></div>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Alle Produktfamilien in der Kategorie</h2>
+    <p class="hint">Organische Position; Anzeigenplätze (gesponsert) separat ausgewiesen. Preis = günstigste Packung.</p>
+    <div class="card tablewrap"><table id="families"></table></div>
+  </section>
+
+  <section>
+    <div class="sechead">
+      <h2>Änderungsprotokoll</h2>
+      <div class="seg" role="group" aria-label="Änderungstyp" id="chgfilter">
+        <button data-t="all" class="on">Alle</button>
+        <button data-t="price">Preis</button>
+        <button data-t="position">Position</button>
+      </div>
+    </div>
+    <div class="card tablewrap"><table id="changes"></table></div>
+  </section>
+</main>
+<footer class="foot">Datenquelle: öffentliche Kategorieseiten der Online-Apotheke · Prüfung ca. alle 30 Minuten · Zeiten in MEZ/MESZ</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

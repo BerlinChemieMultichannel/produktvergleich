@@ -1,0 +1,906 @@
+{
+ "product": "Espumisan",
+ "groups": [
+  {
+   "id": "kautabletten",
+   "name": "Kautabletten",
+   "own": "06882030",
+   "compare": [
+    "02487940",
+    "02563813"
+   ]
+  },
+  {
+   "id": "gold-perlen",
+   "name": "Gold Perlen / Flüssigkapseln",
+   "own": "05703858",
+   "compare": [
+    "10537847",
+    "00614943"
+   ]
+  },
+  {
+   "id": "emulsion",
+   "name": "Emulsion / flüssig",
+   "own": "01874681",
+   "compare": [
+    "02563865",
+    "17824142"
+   ]
+  }
+ ],
+ "shops_cfg": {
+  "shop-apotheke": {
+   "name": "Shop Apotheke",
+   "enabled": true,
+   "category": "Blähungen & Krämpfe (Magen & Darm)",
+   "category_url": "https://www.shop-apotheke.com/blaehungen-voellegefuehl/"
+  },
+  "docmorris": {
+   "name": "DocMorris",
+   "enabled": false,
+   "category": "Blähungen & Krämpfe",
+   "category_url": ""
+  }
+ },
+ "shops": {
+  "shop-apotheke": {
+   "total": 159,
+   "families": {
+    "02563813": {
+     "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+     "brand": "Lefax",
+     "own": false,
+     "position": 6,
+     "ad_slots": [],
+     "pzns": [
+      "02563813",
+      "02563836",
+      "08111771",
+      "08114221"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/2563836/lefax-extra-kautabletten.htm"
+    },
+    "10537847": {
+     "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+     "brand": "Lefax",
+     "own": false,
+     "position": 7,
+     "ad_slots": [],
+     "pzns": [
+      "08106427",
+      "08113000",
+      "10537847",
+      "10537853"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
+    },
+    "02563842": {
+     "name": "Lefax® Pump-Liquid gegen Blähungen",
+     "brand": "Lefax",
+     "own": false,
+     "position": 8,
+     "ad_slots": [],
+     "pzns": [
+      "02563842",
+      "02563865",
+      "08109605"
+     ],
+     "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
+    },
+    "02487940": {
+     "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+     "brand": "Lefax",
+     "own": false,
+     "position": 13,
+     "ad_slots": [],
+     "pzns": [
+      "00622109",
+      "02487928",
+      "02487940",
+      "08111772"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/2487940/lefax-kautabletten-gegen-blaehungen.htm"
+    },
+    "10537876": {
+     "name": "Lefax® intens Mikro Granulat",
+     "brand": "Lefax",
+     "own": false,
+     "position": 15,
+     "ad_slots": [],
+     "pzns": [
+      "08112990",
+      "08112991",
+      "10537876",
+      "13248486"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/13248486/lefax-intens-mikro-granulat.htm"
+    },
+    "06890466": {
+     "name": "Espumisan® Emulsion",
+     "brand": "Espumisan",
+     "own": true,
+     "position": 17,
+     "ad_slots": [],
+     "pzns": [
+      "06890466",
+      "09706718"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/9706718/espumisan-emulsion.htm"
+    },
+    "18823245": {
+     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
+     "brand": "Lefax",
+     "own": false,
+     "position": 22,
+     "ad_slots": [],
+     "pzns": [
+      "08116186",
+      "18823245",
+      "18823251"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/18823251/lefaxan-protect-bei-wiederkehrenden-funktionellen-blaehungen-und-blaehbauch.htm"
+    },
+    "14329979": {
+     "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
+     "brand": "Lefax",
+     "own": false,
+     "position": 24,
+     "ad_slots": [],
+     "pzns": [
+      "08112994",
+      "08112995",
+      "14329979",
+      "14329991"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/14329991/enzym-lefax-kautabletten.htm"
+    },
+    "09013180": {
+     "name": "Lefax® extra Lemon Fresh",
+     "brand": "Lefax",
+     "own": false,
+     "position": 43,
+     "ad_slots": [],
+     "pzns": [
+      "08116697",
+      "09013180"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/9013180/lefax-extra-lemon-fresh.htm"
+    },
+    "00614943": {
+     "name": "Lefax® extra Flüssigkapseln",
+     "brand": "Lefax",
+     "own": false,
+     "position": 47,
+     "ad_slots": [],
+     "pzns": [
+      "00614943",
+      "00620843",
+      "08116391"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/620843/lefax-extra-fluessigkapseln.htm"
+    },
+    "06882030": {
+     "name": "Espumisan® Kautabletten",
+     "brand": "Espumisan",
+     "own": true,
+     "position": 48,
+     "ad_slots": [],
+     "pzns": [
+      "06882030",
+      "06882047",
+      "06882053",
+      "07108924"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/6882047/espumisan.htm"
+    },
+    "01320451": {
+     "name": "Espumisan® Perlen",
+     "brand": "Espumisan",
+     "own": true,
+     "position": 49,
+     "ad_slots": [],
+     "pzns": [
+      "01320439",
+      "01320445",
+      "01320451"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/1320439/espumisan-perlen.htm"
+    },
+    "16261257": {
+     "name": "Velgastin® Blähungen Suspension",
+     "brand": "Velgastin",
+     "own": false,
+     "position": 50,
+     "ad_slots": [],
+     "pzns": [
+      "08109619",
+      "08111793",
+      "16261257",
+      "17824136",
+      "17824142"
+     ],
+     "url": "https://www.shop-apotheke.com/baby/16261257/velgastin-blaehungen-suspension.htm"
+    },
+    "05703858": {
+     "name": "Espumisan® Gold Perlen gegen Blähungen",
+     "brand": "Espumisan",
+     "own": true,
+     "position": 62,
+     "ad_slots": [],
+     "pzns": [
+      "05703858",
+      "05703864",
+      "08116349"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/5703864/espumisan-gold.htm"
+    },
+    "01874681": {
+     "name": "Espumisan® Emulsion",
+     "brand": "Espumisan",
+     "own": true,
+     "position": 78,
+     "ad_slots": [],
+     "pzns": [
+      "01874681",
+      "08140820"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/1874681/espumisan-emulsion.htm"
+    }
+   },
+   "items": {
+    "02563813": {
+     "pzn": "02563813",
+     "family": "02563813",
+     "brand": "Lefax",
+     "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+     "pack": "20 St",
+     "form": "Kautabletten",
+     "price": 639,
+     "strike": 819,
+     "base_price": "0,32 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "02563836": {
+     "pzn": "02563836",
+     "family": "02563813",
+     "brand": "Lefax",
+     "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+     "pack": "50 St",
+     "form": "Kautabletten",
+     "price": 1389,
+     "strike": 1648,
+     "base_price": "0,28 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08111771": {
+     "pzn": "08111771",
+     "family": "02563813",
+     "brand": "Lefax",
+     "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+     "pack": "2x50 St",
+     "form": "Kautabletten",
+     "price": 2689,
+     "strike": 3296,
+     "base_price": "0,27 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08114221": {
+     "pzn": "08114221",
+     "family": "02563813",
+     "brand": "Lefax",
+     "name": "Lefax® extra Kautabletten",
+     "pack": "3x50 St",
+     "form": "Kautabletten",
+     "price": 3949,
+     "strike": 4944,
+     "base_price": "0,26 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08106427": {
+     "pzn": "08106427",
+     "family": "10537847",
+     "brand": "Lefax",
+     "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+     "pack": "2x50 St",
+     "form": "Weichkapseln",
+     "price": 3229,
+     "strike": 3698,
+     "base_price": "0,32 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08113000": {
+     "pzn": "08113000",
+     "family": "10537847",
+     "brand": "Lefax",
+     "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+     "pack": "3x50 St",
+     "form": "Weichkapseln",
+     "price": 4749,
+     "strike": 5547,
+     "base_price": "0,32 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "10537847": {
+     "pzn": "10537847",
+     "family": "10537847",
+     "brand": "Lefax",
+     "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+     "pack": "20 St",
+     "form": "Weichkapseln",
+     "price": 769,
+     "strike": 919,
+     "base_price": "0,38 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "10537853": {
+     "pzn": "10537853",
+     "family": "10537847",
+     "brand": "Lefax",
+     "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+     "pack": "50 St",
+     "form": "Weichkapseln",
+     "price": 1669,
+     "strike": 1849,
+     "base_price": "0,33 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "02563842": {
+     "pzn": "02563842",
+     "family": "02563842",
+     "brand": "Lefax",
+     "name": "Lefax® Pump-Liquid gegen Blähungen",
+     "pack": "50 ml",
+     "form": "Pumplösung",
+     "price": 889,
+     "strike": 1098,
+     "base_price": "177,80 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "02563865": {
+     "pzn": "02563865",
+     "family": "02563842",
+     "brand": "Lefax",
+     "name": "Lefax® Pump-Liquid gegen Blähungen",
+     "pack": "100 ml",
+     "form": "Pumplösung",
+     "price": 1719,
+     "strike": 1999,
+     "base_price": "171,90 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08109605": {
+     "pzn": "08109605",
+     "family": "02563842",
+     "brand": "Lefax",
+     "name": "Lefax® Pump-Liquid gegen Blähungen",
+     "pack": "2x100 ml",
+     "form": "Pumplösung",
+     "price": 3319,
+     "strike": 3998,
+     "base_price": "165,95 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "00622109": {
+     "pzn": "00622109",
+     "family": "02487940",
+     "brand": "Lefax",
+     "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+     "pack": "100 St",
+     "form": "Kautabletten",
+     "price": 2199,
+     "strike": 2599,
+     "base_price": "0,22 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "02487928": {
+     "pzn": "02487928",
+     "family": "02487940",
+     "brand": "Lefax",
+     "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+     "pack": "50 St",
+     "form": "Kautabletten",
+     "price": 1219,
+     "strike": 1549,
+     "base_price": "0,24 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "02487940": {
+     "pzn": "02487940",
+     "family": "02487940",
+     "brand": "Lefax",
+     "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+     "pack": "20 St",
+     "form": "Kautabletten",
+     "price": 499,
+     "strike": 769,
+     "base_price": "0,25 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08111772": {
+     "pzn": "08111772",
+     "family": "02487940",
+     "brand": "Lefax",
+     "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+     "pack": "2x100 St",
+     "form": "Kautabletten",
+     "price": 4249,
+     "strike": 5198,
+     "base_price": "0,21 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08112990": {
+     "pzn": "08112990",
+     "family": "10537876",
+     "brand": "Lefax",
+     "name": "Lefax® intens Mikro Granulat",
+     "pack": "2x50 St",
+     "form": "Granulat",
+     "price": 3189,
+     "strike": 3998,
+     "base_price": "0,32 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08112991": {
+     "pzn": "08112991",
+     "family": "10537876",
+     "brand": "Lefax",
+     "name": "Lefax® intens Mikro Granulat",
+     "pack": "3x50 St",
+     "form": "Granulat",
+     "price": 4689,
+     "strike": 5997,
+     "base_price": "0,31 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "10537876": {
+     "pzn": "10537876",
+     "family": "10537876",
+     "brand": "Lefax",
+     "name": "Lefax® intens Mikro Granulat",
+     "pack": "20 St",
+     "form": "Granulat",
+     "price": 759,
+     "strike": 999,
+     "base_price": "0,38 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "13248486": {
+     "pzn": "13248486",
+     "family": "10537876",
+     "brand": "Lefax",
+     "name": "Lefax® intens Mikro Granulat",
+     "pack": "50 St",
+     "form": "Granulat",
+     "price": 1649,
+     "strike": 1999,
+     "base_price": "0,33 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "06890466": {
+     "pzn": "06890466",
+     "family": "06890466",
+     "brand": "Espumisan",
+     "name": "Espumisan® Emulsion",
+     "pack": "30 ml",
+     "form": "Emulsion",
+     "price": 529,
+     "strike": 590,
+     "base_price": "176,33 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "09706718": {
+     "pzn": "09706718",
+     "family": "06890466",
+     "brand": "Espumisan",
+     "name": "Espumisan® Emulsion",
+     "pack": "3x32 ml",
+     "form": "Emulsion",
+     "price": 1429,
+     "strike": 1699,
+     "base_price": "148,85 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08116186": {
+     "pzn": "08116186",
+     "family": "18823245",
+     "brand": "Lefax",
+     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
+     "pack": "2x30 St",
+     "form": "Hartkapseln",
+     "price": 4099,
+     "strike": 4498,
+     "base_price": "0,68 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "18823245": {
+     "pzn": "18823245",
+     "family": "18823245",
+     "brand": "Lefax",
+     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
+     "pack": "15 St",
+     "form": "Hartkapseln",
+     "price": 1189,
+     "strike": 1399,
+     "base_price": "0,79 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "18823251": {
+     "pzn": "18823251",
+     "family": "18823245",
+     "brand": "Lefax",
+     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
+     "pack": "30 St",
+     "form": "Hartkapseln",
+     "price": 2119,
+     "strike": 2249,
+     "base_price": "0,71 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08112994": {
+     "pzn": "08112994",
+     "family": "14329979",
+     "brand": "Lefax",
+     "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
+     "pack": "2x100 St",
+     "form": "Kautabletten",
+     "price": 8749,
+     "strike": 9518,
+     "base_price": "0,44 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08112995": {
+     "pzn": "08112995",
+     "family": "14329979",
+     "brand": "Lefax",
+     "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
+     "pack": "3x100 St",
+     "form": "Kautabletten",
+     "price": 13129,
+     "strike": 14277,
+     "base_price": "0,44 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "14329979": {
+     "pzn": "14329979",
+     "family": "14329979",
+     "brand": "Lefax",
+     "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
+     "pack": "20 St",
+     "form": "Kautabletten",
+     "price": 1019,
+     "strike": 1269,
+     "base_price": "0,51 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "14329991": {
+     "pzn": "14329991",
+     "family": "14329979",
+     "brand": "Lefax",
+     "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
+     "pack": "100 St",
+     "form": "Kautabletten",
+     "price": 4519,
+     "strike": 4759,
+     "base_price": "0,45 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08116697": {
+     "pzn": "08116697",
+     "family": "09013180",
+     "brand": "Lefax",
+     "name": "Lefax® extra Lemon Fresh",
+     "pack": "2x16 St",
+     "form": "Granulat",
+     "price": 1429,
+     "strike": 1558,
+     "base_price": "0,45 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "09013180": {
+     "pzn": "09013180",
+     "family": "09013180",
+     "brand": "Lefax",
+     "name": "Lefax® extra Lemon Fresh",
+     "pack": "16 St",
+     "form": "Granulat",
+     "price": 769,
+     "strike": 779,
+     "base_price": "0,48 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "00614943": {
+     "pzn": "00614943",
+     "family": "00614943",
+     "brand": "Lefax",
+     "name": "Lefax® extra Flüssigkapseln",
+     "pack": "20 St",
+     "form": "Kapseln",
+     "price": 759,
+     "strike": 849,
+     "base_price": "0,38 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "00620843": {
+     "pzn": "00620843",
+     "family": "00614943",
+     "brand": "Lefax",
+     "name": "Lefax® extra Flüssigkapseln",
+     "pack": "50 St",
+     "form": "Kapseln",
+     "price": 1639,
+     "strike": 1739,
+     "base_price": "0,33 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08116391": {
+     "pzn": "08116391",
+     "family": "00614943",
+     "brand": "Lefax",
+     "name": "Lefax® extra Flüssigkapseln",
+     "pack": "2x50 St",
+     "form": "Kapseln",
+     "price": 3169,
+     "strike": 3478,
+     "base_price": "0,32 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "06882030": {
+     "pzn": "06882030",
+     "family": "06882030",
+     "brand": "Espumisan",
+     "name": "Espumisan® Kautabletten",
+     "pack": "20 St",
+     "form": "Kautabletten",
+     "price": 419,
+     "strike": 597,
+     "base_price": "0,21 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "06882047": {
+     "pzn": "06882047",
+     "family": "06882030",
+     "brand": "Espumisan",
+     "name": "Espumisan® Kautabletten",
+     "pack": "50 St",
+     "form": "Kautabletten",
+     "price": 899,
+     "strike": 1150,
+     "base_price": "0,18 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "06882053": {
+     "pzn": "06882053",
+     "family": "06882030",
+     "brand": "Espumisan",
+     "name": "Espumisan® Kautabletten",
+     "pack": "100 St",
+     "form": "Kautabletten",
+     "price": null,
+     "strike": null,
+     "base_price": null,
+     "seller": null,
+     "available": false
+    },
+    "07108924": {
+     "pzn": "07108924",
+     "family": "06882030",
+     "brand": "Espumisan",
+     "name": "Espumisan® Kautabletten",
+     "pack": "50x10 St",
+     "form": "Kautabletten",
+     "price": 6589,
+     "strike": 6590,
+     "base_price": "0,13 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "01320439": {
+     "pzn": "01320439",
+     "family": "01320451",
+     "brand": "Espumisan",
+     "name": "Espumisan® Perlen",
+     "pack": "50 St",
+     "form": "Weichkapseln",
+     "price": 899,
+     "strike": 1150,
+     "base_price": "0,18 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "01320445": {
+     "pzn": "01320445",
+     "family": "01320451",
+     "brand": "Espumisan",
+     "name": "Espumisan® Perlen",
+     "pack": "100 St",
+     "form": "Weichkapseln",
+     "price": null,
+     "strike": null,
+     "base_price": null,
+     "seller": null,
+     "available": false
+    },
+    "01320451": {
+     "pzn": "01320451",
+     "family": "01320451",
+     "brand": "Espumisan",
+     "name": "Espumisan® Perlen",
+     "pack": "25 St",
+     "form": "Weichkapseln",
+     "price": 499,
+     "strike": 690,
+     "base_price": "0,20 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08109619": {
+     "pzn": "08109619",
+     "family": "16261257",
+     "brand": "Velgastin",
+     "name": "Velgastin® Blähungen Suspension",
+     "pack": "2x30 ml",
+     "form": "Suspension zum Einnehmen",
+     "price": 859,
+     "strike": 1022,
+     "base_price": "143,17 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08111793": {
+     "pzn": "08111793",
+     "family": "16261257",
+     "brand": "Velgastin",
+     "name": "Velgastin® Blähungen Suspension",
+     "pack": "2x100 ml",
+     "form": "Suspension zum Einnehmen",
+     "price": 2679,
+     "strike": 3160,
+     "base_price": "133,95 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "16261257": {
+     "pzn": "16261257",
+     "family": "16261257",
+     "brand": "Velgastin",
+     "name": "Velgastin® Blähungen Suspension",
+     "pack": "30 ml",
+     "form": "Suspension zum Einnehmen",
+     "price": 469,
+     "strike": 511,
+     "base_price": "156,33 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "17824136": {
+     "pzn": "17824136",
+     "family": "16261257",
+     "brand": "Velgastin",
+     "name": "Velgastin® Blähungen Suspension",
+     "pack": "50 ml",
+     "form": "Suspension zum Einnehmen",
+     "price": 719,
+     "strike": 826,
+     "base_price": "143,80 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "17824142": {
+     "pzn": "17824142",
+     "family": "16261257",
+     "brand": "Velgastin",
+     "name": "Velgastin® Blähungen Suspension",
+     "pack": "100 ml",
+     "form": "Suspension zum Einnehmen",
+     "price": 1389,
+     "strike": 1580,
+     "base_price": "138,90 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "05703858": {
+     "pzn": "05703858",
+     "family": "05703858",
+     "brand": "Espumisan",
+     "name": "Espumisan® Gold Perlen gegen Blähungen",
+     "pack": "20 St",
+     "form": "Weichkapseln",
+     "price": 559,
+     "strike": 697,
+     "base_price": "0,28 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "05703864": {
+     "pzn": "05703864",
+     "family": "05703858",
+     "brand": "Espumisan",
+     "name": "Espumisan® Gold Perlen gegen Blähungen",
+     "pack": "40 St",
+     "form": "Weichkapseln",
+     "price": 999,
+     "strike": 1197,
+     "base_price": "0,25 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08116349": {
+     "pzn": "08116349",
+     "family": "05703858",
+     "brand": "Espumisan",
+     "name": "Espumisan® Gold Perlen gegen Blähungen",
+     "pack": "2x40 St",
+     "form": "Weichkapseln",
+     "price": 1929,
+     "strike": 2394,
+     "base_price": "0,24 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "01874681": {
+     "pzn": "01874681",
+     "family": "01874681",
+     "brand": "Espumisan",
+     "name": "Espumisan® Emulsion",
+     "pack": "250 ml",
+     "form": "Emulsion",
+     "price": 3619,
+     "strike": 4295,
+     "base_price": "144,76 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08140820": {
+     "pzn": "08140820",
+     "family": "01874681",
+     "brand": "Espumisan",
+     "name": "Espumisan® Emulsion",
+     "pack": "2x250 ml",
+     "form": "Emulsion",
+     "price": 6989,
+     "strike": 8590,
+     "base_price": "139,78 € / 1 l",
+     "seller": "Shop Apotheke",
+     "available": true
+    }
+   }
+  }
+ },
+ "updated_at": "2026-12-02T08:45:52Z"
+}

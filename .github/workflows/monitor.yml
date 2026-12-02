@@ -1,0 +1,76 @@
+name: Monitor
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # alle 30 Minuten (UTC); GitHub startet oft einige Minuten später
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "scraper/**"
+      - "config.yaml"
+      - ".github/workflows/monitor.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Preise und Positionen abrufen
+        id: scrape
+        continue-on-error: true
+        run: python scraper/scrape.py
+
+      - name: Daten committen (nur bei Änderung)
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/history.json data/changes.json
+          if git diff --cached --quiet; then
+            echo "Keine Datenänderung"
+          else
+            git commit -m "data: Update $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - name: Seite bauen
+        run: |
+          mkdir -p _site/data
+          cp -r site/. _site/
+          cp data/*.json _site/data/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Fehlschlag des Abrufs melden
+        if: steps.scrape.outcome == 'failure'
+        run: |
+          echo "::warning::Abruf mindestens eines Shops fehlgeschlagen – siehe Schritt 'Preise und Positionen abrufen'"
+          exit 1
