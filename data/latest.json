@@ -51,8 +51,10 @@
      "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
      "brand": "Lefax",
      "own": false,
-     "position": 6,
-     "ad_slots": [],
+     "position": null,
+     "ad_slots": [
+      5
+     ],
      "pzns": [
       "02563813",
       "02563836",
@@ -65,7 +67,7 @@
      "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
      "brand": "Lefax",
      "own": false,
-     "position": 7,
+     "position": 5,
      "ad_slots": [],
      "pzns": [
       "08106427",
@@ -79,7 +81,7 @@
      "name": "Lefax® Pump-Liquid gegen Blähungen",
      "brand": "Lefax",
      "own": false,
-     "position": 8,
+     "position": 6,
      "ad_slots": [],
      "pzns": [
       "02563842",
@@ -92,7 +94,7 @@
      "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
      "brand": "Lefax",
      "own": false,
-     "position": 13,
+     "position": 11,
      "ad_slots": [],
      "pzns": [
       "00622109",
@@ -106,7 +108,7 @@
      "name": "Lefax® intens Mikro Granulat",
      "brand": "Lefax",
      "own": false,
-     "position": 15,
+     "position": 13,
      "ad_slots": [],
      "pzns": [
       "08112990",
@@ -120,7 +122,7 @@
      "name": "Espumisan® Emulsion",
      "brand": "Espumisan",
      "own": true,
-     "position": 17,
+     "position": 15,
      "ad_slots": [],
      "pzns": [
       "06890466",
@@ -128,24 +130,11 @@
      ],
      "url": "https://www.shop-apotheke.com/arzneimittel/9706718/espumisan-emulsion.htm"
     },
-    "18823245": {
-     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
-     "brand": "Lefax",
-     "own": false,
-     "position": 22,
-     "ad_slots": [],
-     "pzns": [
-      "08116186",
-      "18823245",
-      "18823251"
-     ],
-     "url": "https://www.shop-apotheke.com/arzneimittel/18823251/lefaxan-protect-bei-wiederkehrenden-funktionellen-blaehungen-und-blaehbauch.htm"
-    },
     "14329979": {
      "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
      "brand": "Lefax",
      "own": false,
-     "position": 24,
+     "position": 21,
      "ad_slots": [],
      "pzns": [
       "08112994",
@@ -155,11 +144,24 @@
      ],
      "url": "https://www.shop-apotheke.com/arzneimittel/14329991/enzym-lefax-kautabletten.htm"
     },
+    "18823245": {
+     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
+     "brand": "Lefax",
+     "own": false,
+     "position": 25,
+     "ad_slots": [],
+     "pzns": [
+      "08116186",
+      "18823245",
+      "18823251"
+     ],
+     "url": "https://www.shop-apotheke.com/arzneimittel/18823251/lefaxan-protect-bei-wiederkehrenden-funktionellen-blaehungen-und-blaehbauch.htm"
+    },
     "09013180": {
      "name": "Lefax® extra Lemon Fresh",
      "brand": "Lefax",
      "own": false,
-     "position": 43,
+     "position": 41,
      "ad_slots": [],
      "pzns": [
       "08116697",
@@ -171,7 +173,7 @@
      "name": "Lefax® extra Flüssigkapseln",
      "brand": "Lefax",
      "own": false,
-     "position": 47,
+     "position": 45,
      "ad_slots": [],
      "pzns": [
       "00614943",
@@ -184,7 +186,7 @@
      "name": "Espumisan® Kautabletten",
      "brand": "Espumisan",
      "own": true,
-     "position": 48,
+     "position": 46,
      "ad_slots": [],
      "pzns": [
       "06882030",
@@ -198,7 +200,7 @@
      "name": "Espumisan® Perlen",
      "brand": "Espumisan",
      "own": true,
-     "position": 49,
+     "position": 47,
      "ad_slots": [],
      "pzns": [
       "01320439",
@@ -211,7 +213,7 @@
      "name": "Velgastin® Blähungen Suspension",
      "brand": "Velgastin",
      "own": false,
-     "position": 50,
+     "position": 48,
      "ad_slots": [],
      "pzns": [
       "08109619",
@@ -226,7 +228,7 @@
      "name": "Espumisan® Gold Perlen gegen Blähungen",
      "brand": "Espumisan",
      "own": true,
-     "position": 62,
+     "position": 60,
      "ad_slots": [],
      "pzns": [
       "05703858",
@@ -239,7 +241,7 @@
      "name": "Espumisan® Emulsion",
      "brand": "Espumisan",
      "own": true,
-     "position": 78,
+     "position": 76,
      "ad_slots": [],
      "pzns": [
       "01874681",
@@ -522,45 +524,6 @@
      "seller": "Shop Apotheke",
      "available": true
     },
-    "08116186": {
-     "pzn": "08116186",
-     "family": "18823245",
-     "brand": "Lefax",
-     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
-     "pack": "2x30 St",
-     "form": "Hartkapseln",
-     "price": 4099,
-     "strike": 4498,
-     "base_price": "0,68 € / 1 St",
-     "seller": "Shop Apotheke",
-     "available": true
-    },
-    "18823245": {
-     "pzn": "18823245",
-     "family": "18823245",
-     "brand": "Lefax",
-     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
-     "pack": "15 St",
-     "form": "Hartkapseln",
-     "price": 1189,
-     "strike": 1399,
-     "base_price": "0,79 € / 1 St",
-     "seller": "Shop Apotheke",
-     "available": true
-    },
-    "18823251": {
-     "pzn": "18823251",
-     "family": "18823245",
-     "brand": "Lefax",
-     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
-     "pack": "30 St",
-     "form": "Hartkapseln",
-     "price": 2119,
-     "strike": 2249,
-     "base_price": "0,71 € / 1 St",
-     "seller": "Shop Apotheke",
-     "available": true
-    },
     "08112994": {
      "pzn": "08112994",
      "family": "14329979",
@@ -610,6 +573,45 @@
      "price": 4519,
      "strike": 4759,
      "base_price": "0,45 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "08116186": {
+     "pzn": "08116186",
+     "family": "18823245",
+     "brand": "Lefax",
+     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
+     "pack": "2x30 St",
+     "form": "Hartkapseln",
+     "price": 4099,
+     "strike": 4498,
+     "base_price": "0,68 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "18823245": {
+     "pzn": "18823245",
+     "family": "18823245",
+     "brand": "Lefax",
+     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
+     "pack": "15 St",
+     "form": "Hartkapseln",
+     "price": 1189,
+     "strike": 1399,
+     "base_price": "0,79 € / 1 St",
+     "seller": "Shop Apotheke",
+     "available": true
+    },
+    "18823251": {
+     "pzn": "18823251",
+     "family": "18823245",
+     "brand": "Lefax",
+     "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
+     "pack": "30 St",
+     "form": "Hartkapseln",
+     "price": 2119,
+     "strike": 2249,
+     "base_price": "0,71 € / 1 St",
      "seller": "Shop Apotheke",
      "available": true
     },
@@ -902,5 +904,5 @@
    }
   }
  },
- "updated_at": "2026-12-02T08:45:52Z"
+ "updated_at": "2026-12-02T09:02:35Z"
 }
