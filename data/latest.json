@@ -2,7 +2,15 @@
  "shops_cfg": {
   "shop-apotheke": {
    "name": "Shop Apotheke",
-   "enabled": true
+   "enabled": true,
+   "position_basis": "familie",
+   "note": ""
+  },
+  "aponeo": {
+   "name": "aponeo",
+   "enabled": true,
+   "position_basis": "packung",
+   "note": "Bei aponeo hat jede Packungsgröße eine eigene Kachel – „Platz“ ist hier die Position genau dieser Packung. Anzeigenplätze werden bei aponeo nicht erfasst."
   }
  },
  "products": {
@@ -47,28 +55,16 @@
     "shop-apotheke": {
      "name": "Blähungen & Krämpfe (Magen & Darm)",
      "url": "https://www.shop-apotheke.com/blaehungen-voellegefuehl/"
+    },
+    "aponeo": {
+     "name": "Medikamente gegen Blähungen (Magen-Darm)",
+     "url": "https://www.aponeo.de/arzneimittel/magen-darm/blaehungen-kraempfe/"
     }
    },
    "shops": {
     "shop-apotheke": {
      "total": 159,
      "families": {
-      "10537847": {
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "brand": "Lefax",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        5
-       ],
-       "pzns": [
-        "08106427",
-        "08113000",
-        "10537847",
-        "10537853"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
-      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
@@ -83,11 +79,25 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2563836/lefax-extra-kautabletten.htm"
       },
+      "10537847": {
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "brand": "Lefax",
+       "own": false,
+       "position": 7,
+       "ad_slots": [],
+       "pzns": [
+        "08106427",
+        "08113000",
+        "10537847",
+        "10537853"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
+      },
       "02563842": {
        "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
-       "position": 7,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "02563842",
@@ -100,7 +110,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 12,
+       "position": 13,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -114,7 +124,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 14,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -128,7 +138,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 16,
+       "position": 17,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -140,7 +150,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 22,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -154,7 +164,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 26,
+       "position": 27,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -167,7 +177,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 42,
+       "position": 43,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -179,7 +189,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 46,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -192,7 +202,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 47,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -206,7 +216,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -219,7 +229,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 49,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -234,7 +244,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 61,
+       "position": 62,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -247,7 +257,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 77,
+       "position": 78,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -257,58 +267,6 @@
       }
      },
      "items": {
-      "08106427": {
-       "pzn": "08106427",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "2x50 St",
-       "form": "Weichkapseln",
-       "price": 3229,
-       "strike": 3698,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08113000": {
-       "pzn": "08113000",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "3x50 St",
-       "form": "Weichkapseln",
-       "price": 4749,
-       "strike": 5547,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537847": {
-       "pzn": "10537847",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "20 St",
-       "form": "Weichkapseln",
-       "price": 769,
-       "strike": 919,
-       "base_price": "0,38 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537853": {
-       "pzn": "10537853",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "50 St",
-       "form": "Weichkapseln",
-       "price": 1669,
-       "strike": 1849,
-       "base_price": "0,33 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -358,6 +316,58 @@
        "price": 3949,
        "strike": 4944,
        "base_price": "0,26 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08106427": {
+       "pzn": "08106427",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "2x50 St",
+       "form": "Weichkapseln",
+       "price": 3229,
+       "strike": 3698,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08113000": {
+       "pzn": "08113000",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "3x50 St",
+       "form": "Weichkapseln",
+       "price": 4749,
+       "strike": 5547,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537847": {
+       "pzn": "10537847",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 769,
+       "strike": 919,
+       "base_price": "0,38 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537853": {
+       "pzn": "10537853",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "50 St",
+       "form": "Weichkapseln",
+       "price": 1669,
+       "strike": 1849,
+       "base_price": "0,33 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -908,6 +918,781 @@
        "available": true
       }
      }
+    },
+    "aponeo": {
+     "total": 160,
+     "families": {
+      "00622109": {
+       "name": "Lefax Kautabletten 100 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 7,
+       "ad_slots": [],
+       "pzns": [
+        "00622109"
+       ],
+       "url": "https://www.aponeo.de/00622109-lefax-kautabletten.html"
+      },
+      "02563836": {
+       "name": "Lefax extra Kautabletten 50 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 8,
+       "ad_slots": [],
+       "pzns": [
+        "02563836"
+       ],
+       "url": "https://www.aponeo.de/02563836-lefax-extra-kautabletten.html"
+      },
+      "10537853": {
+       "name": "Lefax intens Flüssigkapseln 250 mg Simeticon 50 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 9,
+       "ad_slots": [],
+       "pzns": [
+        "10537853"
+       ],
+       "url": "https://www.aponeo.de/10537853-lefax-intens-fluessigkapseln-250-mg-simeticon.html"
+      },
+      "13248486": {
+       "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon 50 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 11,
+       "ad_slots": [],
+       "pzns": [
+        "13248486"
+       ],
+       "url": "https://www.aponeo.de/13248486-lefax-intens-lemon-fresh-mikro-granul-250-mg-sim.html"
+      },
+      "02487928": {
+       "name": "Lefax Kautabletten 50 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 21,
+       "ad_slots": [],
+       "pzns": [
+        "02487928"
+       ],
+       "url": "https://www.aponeo.de/02487928-lefax-kautabletten.html"
+      },
+      "05703864": {
+       "name": "Espumisan Gold Perlen gegen Blähungen 40 St",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 25,
+       "ad_slots": [],
+       "pzns": [
+        "05703864"
+       ],
+       "url": "https://www.aponeo.de/05703864-espumisan-gold-perlen-gegen-blaehungen.html"
+      },
+      "02563865": {
+       "name": "Lefax Pump Liquid 100 ml",
+       "brand": "Lefax",
+       "own": false,
+       "position": 26,
+       "ad_slots": [],
+       "pzns": [
+        "02563865"
+       ],
+       "url": "https://www.aponeo.de/02563865-lefax-pump-liquid.html"
+      },
+      "10537847": {
+       "name": "Lefax intens Flüssigkapseln 250 mg Simeticon 20 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 28,
+       "ad_slots": [],
+       "pzns": [
+        "10537847"
+       ],
+       "url": "https://www.aponeo.de/10537847-lefax-intens-fluessigkapseln-250-mg-simeticon.html"
+      },
+      "01320445": {
+       "name": "Espumisan Perlen Weichkapseln 100 St",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 35,
+       "ad_slots": [],
+       "pzns": [
+        "01320445"
+       ],
+       "url": "https://www.aponeo.de/01320445-espumisan-perlen-40-mg-weichkapseln.html"
+      },
+      "10537876": {
+       "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon 20 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 38,
+       "ad_slots": [],
+       "pzns": [
+        "10537876"
+       ],
+       "url": "https://www.aponeo.de/10537876-lefax-intens-lemon-fresh-mikro-granul-250-mg-sim.html"
+      },
+      "00620843": {
+       "name": "Lefax extra Flüssig Kapseln 50 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 40,
+       "ad_slots": [],
+       "pzns": [
+        "00620843"
+       ],
+       "url": "https://www.aponeo.de/00620843-lefax-extra-fluessigkapseln.html"
+      },
+      "02563813": {
+       "name": "Lefax extra Kautabletten 20 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 44,
+       "ad_slots": [],
+       "pzns": [
+        "02563813"
+       ],
+       "url": "https://www.aponeo.de/02563813-lefax-extra-kautabletten.html"
+      },
+      "09706718": {
+       "name": "Espumisan Emulsion 3X32 ml",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 46,
+       "ad_slots": [],
+       "pzns": [
+        "09706718"
+       ],
+       "url": "https://www.aponeo.de/09706718-espumisan-emulsion.html"
+      },
+      "06882053": {
+       "name": "Espumisan Kautabletten 100 St",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 48,
+       "ad_slots": [],
+       "pzns": [
+        "06882053"
+       ],
+       "url": "https://www.aponeo.de/06882053-espumisan-kautabletten.html"
+      },
+      "02563842": {
+       "name": "Lefax Pump Liquid 50 ml",
+       "brand": "Lefax",
+       "own": false,
+       "position": 49,
+       "ad_slots": [],
+       "pzns": [
+        "02563842"
+       ],
+       "url": "https://www.aponeo.de/02563842-lefax-pump-liquid.html"
+      },
+      "02487940": {
+       "name": "Lefax Kautabletten 20 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 54,
+       "ad_slots": [],
+       "pzns": [
+        "02487940"
+       ],
+       "url": "https://www.aponeo.de/02487940-lefax-kautabletten.html"
+      },
+      "18823251": {
+       "name": "Lefaxan protect Hartkapseln 30 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 59,
+       "ad_slots": [],
+       "pzns": [
+        "18823251"
+       ],
+       "url": "https://www.aponeo.de/18823251-lefaxan-protect-hartkapseln.html"
+      },
+      "06890466": {
+       "name": "Espumisan Emulsion 30 ml",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 62,
+       "ad_slots": [],
+       "pzns": [
+        "06890466"
+       ],
+       "url": "https://www.aponeo.de/06890466-espumisan-emulsion.html"
+      },
+      "08032847": {
+       "name": "Lefaxan protect Hartkapseln 2x30 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 88,
+       "ad_slots": [],
+       "pzns": [
+        "08032847"
+       ],
+       "url": "https://www.aponeo.de/08032847-lefaxan-protect-hartkapseln.html"
+      },
+      "16261257": {
+       "name": "Velgastin® Suspension zum Einnehmen bei Blähungen 30 ml",
+       "brand": "Velgastin",
+       "own": false,
+       "position": 89,
+       "ad_slots": [],
+       "pzns": [
+        "16261257"
+       ],
+       "url": "https://www.aponeo.de/16261257-velgastin-blaehungen-suspension-zum-einnehmen.html"
+      },
+      "09013180": {
+       "name": "Lefax extra Lemon Fresh Granulat 16 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 90,
+       "ad_slots": [],
+       "pzns": [
+        "09013180"
+       ],
+       "url": "https://www.aponeo.de/09013180-lefax-extra-lemon-fresh-mikro-granulat.html"
+      },
+      "01320439": {
+       "name": "Espumisan Perlen Weichkapseln 50 St",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 94,
+       "ad_slots": [],
+       "pzns": [
+        "01320439"
+       ],
+       "url": "https://www.aponeo.de/01320439-espumisan-perlen-40-mg-weichkapseln.html"
+      },
+      "06882030": {
+       "name": "Espumisan Kautabletten 20 St",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 100,
+       "ad_slots": [],
+       "pzns": [
+        "06882030"
+       ],
+       "url": "https://www.aponeo.de/06882030-espumisan-kautabletten.html"
+      },
+      "07108924": {
+       "name": "Espumisan Kautabletten für bildgebende Diagnostik 50X10 St",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 108,
+       "ad_slots": [],
+       "pzns": [
+        "07108924"
+       ],
+       "url": "https://www.aponeo.de/07108924-espumisan-kautabletten-f-bildgebende-diagnostik.html"
+      },
+      "18823245": {
+       "name": "Lefaxan protect Hartkapseln 15 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 110,
+       "ad_slots": [],
+       "pzns": [
+        "18823245"
+       ],
+       "url": "https://www.aponeo.de/18823245-lefaxan-protect-hartkapseln.html"
+      },
+      "06882047": {
+       "name": "Espumisan Kautabletten 50 St",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 114,
+       "ad_slots": [],
+       "pzns": [
+        "06882047"
+       ],
+       "url": "https://www.aponeo.de/06882047-espumisan-kautabletten.html"
+      },
+      "00614943": {
+       "name": "Lefax extra Flüssig Kapseln 20 St",
+       "brand": "Lefax",
+       "own": false,
+       "position": 115,
+       "ad_slots": [],
+       "pzns": [
+        "00614943"
+       ],
+       "url": "https://www.aponeo.de/00614943-lefax-extra-fluessigkapseln.html"
+      },
+      "01320451": {
+       "name": "Espumisan Perlen Weichkapseln 25 St",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 121,
+       "ad_slots": [],
+       "pzns": [
+        "01320451"
+       ],
+       "url": "https://www.aponeo.de/01320451-espumisan-perlen-40-mg-weichkapseln.html"
+      },
+      "01874681": {
+       "name": "Espumisan Emulsion für bildgebende Diagnostik 250 ml",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 122,
+       "ad_slots": [],
+       "pzns": [
+        "01874681"
+       ],
+       "url": "https://www.aponeo.de/01874681-espumisan-emulsion-f-bildge.html"
+      },
+      "05703858": {
+       "name": "Espumisan Gold Perlen gegen Blähungen 20 St",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 127,
+       "ad_slots": [],
+       "pzns": [
+        "05703858"
+       ],
+       "url": "https://www.aponeo.de/05703858-espumisan-gold-perlen-gegen-blaehungen.html"
+      },
+      "17824142": {
+       "name": "Velgastin® Suspension zum Einnehmen bei Blähungen 100 ml",
+       "brand": "Velgastin",
+       "own": false,
+       "position": 155,
+       "ad_slots": [],
+       "pzns": [
+        "17824142"
+       ],
+       "url": "https://www.aponeo.de/17824142-velgastin-blaehungen-suspension-zum-einnehmen.html"
+      },
+      "17824136": {
+       "name": "Velgastin® Suspension zum Einnehmen bei Blähungen 50 ml",
+       "brand": "Velgastin",
+       "own": false,
+       "position": 158,
+       "ad_slots": [],
+       "pzns": [
+        "17824136"
+       ],
+       "url": "https://www.aponeo.de/17824136-velgastin-blaehungen-suspension-zum-einnehmen.html"
+      }
+     },
+     "items": {
+      "00622109": {
+       "pzn": "00622109",
+       "family": "00622109",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten",
+       "pack": "100 St",
+       "form": "Kautabletten",
+       "price": 2138,
+       "strike": 2700,
+       "base_price": "0,21 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02563836": {
+       "pzn": "02563836",
+       "family": "02563836",
+       "brand": "Lefax",
+       "name": "Lefax extra Kautabletten",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": 1339,
+       "strike": 1566,
+       "base_price": "0,27 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "10537853": {
+       "pzn": "10537853",
+       "family": "10537853",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln 250 mg Simeticon",
+       "pack": "50 St",
+       "form": "Weichkapseln",
+       "price": 1589,
+       "strike": 1849,
+       "base_price": "0,32 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "13248486": {
+       "pzn": "13248486",
+       "family": "13248486",
+       "brand": "Lefax",
+       "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon",
+       "pack": "50 St",
+       "form": "Granulat",
+       "price": 1581,
+       "strike": 1999,
+       "base_price": "0,32 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02487928": {
+       "pzn": "02487928",
+       "family": "02487928",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": 1163,
+       "strike": 1630,
+       "base_price": "0,23 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "05703864": {
+       "pzn": "05703864",
+       "family": "05703864",
+       "brand": "Espumisan",
+       "name": "Espumisan Gold Perlen gegen Blähungen",
+       "pack": "40 St",
+       "form": "Weichkapseln",
+       "price": 954,
+       "strike": 1197,
+       "base_price": "0,24 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02563865": {
+       "pzn": "02563865",
+       "family": "02563865",
+       "brand": "Lefax",
+       "name": "Lefax Pump Liquid",
+       "pack": "100 ml",
+       "form": "Pumplösung",
+       "price": 1591,
+       "strike": 2100,
+       "base_price": "159,10 € / 1 l",
+       "seller": "aponeo",
+       "available": true
+      },
+      "10537847": {
+       "pzn": "10537847",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln 250 mg Simeticon",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 769,
+       "strike": 919,
+       "base_price": "0,38 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "01320445": {
+       "pzn": "01320445",
+       "family": "01320445",
+       "brand": "Espumisan",
+       "name": "Espumisan Perlen Weichkapseln",
+       "pack": "100 St",
+       "form": "Weichkapseln",
+       "price": 1387,
+       "strike": 1738,
+       "base_price": "0,14 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "10537876": {
+       "pzn": "10537876",
+       "family": "10537876",
+       "brand": "Lefax",
+       "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon",
+       "pack": "20 St",
+       "form": "Granulat",
+       "price": 805,
+       "strike": 999,
+       "base_price": "0,40 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "00620843": {
+       "pzn": "00620843",
+       "family": "00620843",
+       "brand": "Lefax",
+       "name": "Lefax extra Flüssig Kapseln",
+       "pack": "50 St",
+       "form": "Kapseln",
+       "price": 1571,
+       "strike": 1739,
+       "base_price": "0,31 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02563813": {
+       "pzn": "02563813",
+       "family": "02563813",
+       "brand": "Lefax",
+       "name": "Lefax extra Kautabletten",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": 639,
+       "strike": 880,
+       "base_price": "0,32 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "09706718": {
+       "pzn": "09706718",
+       "family": "09706718",
+       "brand": "Espumisan",
+       "name": "Espumisan Emulsion",
+       "pack": "3X32 ml",
+       "form": "Emulsion",
+       "price": 1399,
+       "strike": 1699,
+       "base_price": "145,73 € / 1 l",
+       "seller": "aponeo",
+       "available": true
+      },
+      "06882053": {
+       "pzn": "06882053",
+       "family": "06882053",
+       "brand": "Espumisan",
+       "name": "Espumisan Kautabletten",
+       "pack": "100 St",
+       "form": "Kautabletten",
+       "price": 1699,
+       "strike": null,
+       "base_price": "0,17 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02563842": {
+       "pzn": "02563842",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax Pump Liquid",
+       "pack": "50 ml",
+       "form": "Pumplösung",
+       "price": 875,
+       "strike": 1150,
+       "base_price": "175,00 € / 1 l",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02487940": {
+       "pzn": "02487940",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": 497,
+       "strike": 830,
+       "base_price": "0,25 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18823251": {
+       "pzn": "18823251",
+       "family": "18823251",
+       "brand": "Lefax",
+       "name": "Lefaxan protect Hartkapseln",
+       "pack": "30 St",
+       "form": "Hartkapseln",
+       "price": 1989,
+       "strike": 2249,
+       "base_price": "0,66 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "06890466": {
+       "pzn": "06890466",
+       "family": "06890466",
+       "brand": "Espumisan",
+       "name": "Espumisan Emulsion",
+       "pack": "30 ml",
+       "form": "Emulsion",
+       "price": 449,
+       "strike": 585,
+       "base_price": "149,67 € / 1 l",
+       "seller": "aponeo",
+       "available": true
+      },
+      "08032847": {
+       "pzn": "08032847",
+       "family": "08032847",
+       "brand": "Lefax",
+       "name": "Lefaxan protect Hartkapseln",
+       "pack": "2x30 St",
+       "form": "Hartkapseln",
+       "price": 3660,
+       "strike": 4498,
+       "base_price": "0,61 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "16261257": {
+       "pzn": "16261257",
+       "family": "16261257",
+       "brand": "Velgastin",
+       "name": "Velgastin® Suspension zum Einnehmen bei Blähungen",
+       "pack": "30 ml",
+       "form": "Suspension zum Einnehmen",
+       "price": 499,
+       "strike": 533,
+       "base_price": "166,33 € / 1 l",
+       "seller": "aponeo",
+       "available": true
+      },
+      "09013180": {
+       "pzn": "09013180",
+       "family": "09013180",
+       "brand": "Lefax",
+       "name": "Lefax extra Lemon Fresh Granulat",
+       "pack": "16 St",
+       "form": "Granulat",
+       "price": 749,
+       "strike": null,
+       "base_price": "0,47 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "01320439": {
+       "pzn": "01320439",
+       "family": "01320439",
+       "brand": "Espumisan",
+       "name": "Espumisan Perlen Weichkapseln",
+       "pack": "50 St",
+       "form": "Weichkapseln",
+       "price": 885,
+       "strike": 1012,
+       "base_price": "0,18 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "06882030": {
+       "pzn": "06882030",
+       "family": "06882030",
+       "brand": "Espumisan",
+       "name": "Espumisan Kautabletten",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": 406,
+       "strike": 520,
+       "base_price": "0,20 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "07108924": {
+       "pzn": "07108924",
+       "family": "07108924",
+       "brand": "Espumisan",
+       "name": "Espumisan Kautabletten für bildgebende Diagnostik",
+       "pack": "50X10 St",
+       "form": "Kautabletten",
+       "price": 6349,
+       "strike": 6844,
+       "base_price": "0,13 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18823245": {
+       "pzn": "18823245",
+       "family": "18823245",
+       "brand": "Lefax",
+       "name": "Lefaxan protect Hartkapseln",
+       "pack": "15 St",
+       "form": "Hartkapseln",
+       "price": 1153,
+       "strike": 1399,
+       "base_price": "0,77 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "06882047": {
+       "pzn": "06882047",
+       "family": "06882047",
+       "brand": "Espumisan",
+       "name": "Espumisan Kautabletten",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": 869,
+       "strike": 1012,
+       "base_price": "0,17 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "00614943": {
+       "pzn": "00614943",
+       "family": "00614943",
+       "brand": "Lefax",
+       "name": "Lefax extra Flüssig Kapseln",
+       "pack": "20 St",
+       "form": "Kapseln",
+       "price": 725,
+       "strike": 849,
+       "base_price": "0,36 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "01320451": {
+       "pzn": "01320451",
+       "family": "01320451",
+       "brand": "Espumisan",
+       "name": "Espumisan Perlen Weichkapseln",
+       "pack": "25 St",
+       "form": "Weichkapseln",
+       "price": 487,
+       "strike": 650,
+       "base_price": "0,19 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "01874681": {
+       "pzn": "01874681",
+       "family": "01874681",
+       "brand": "Espumisan",
+       "name": "Espumisan Emulsion für bildgebende Diagnostik",
+       "pack": "250 ml",
+       "form": "Emulsion",
+       "price": 3552,
+       "strike": 4409,
+       "base_price": "142,08 € / 1 l",
+       "seller": "aponeo",
+       "available": true
+      },
+      "05703858": {
+       "pzn": "05703858",
+       "family": "05703858",
+       "brand": "Espumisan",
+       "name": "Espumisan Gold Perlen gegen Blähungen",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 507,
+       "strike": 697,
+       "base_price": "0,25 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "17824142": {
+       "pzn": "17824142",
+       "family": "17824142",
+       "brand": "Velgastin",
+       "name": "Velgastin® Suspension zum Einnehmen bei Blähungen",
+       "pack": "100 ml",
+       "form": "Suspension zum Einnehmen",
+       "price": 1199,
+       "strike": 1349,
+       "base_price": "119,90 € / 1 l",
+       "seller": "aponeo",
+       "available": false
+      },
+      "17824136": {
+       "pzn": "17824136",
+       "family": "17824136",
+       "brand": "Velgastin",
+       "name": "Velgastin® Suspension zum Einnehmen bei Blähungen",
+       "pack": "50 ml",
+       "form": "Suspension zum Einnehmen",
+       "price": 649,
+       "strike": 699,
+       "base_price": "129,80 € / 1 l",
+       "seller": "aponeo",
+       "available": false
+      }
+     }
     }
    }
   },
@@ -946,6 +1731,10 @@
     "shop-apotheke": {
      "name": "Allergiemittel zum Einnehmen (Allergie & Asthma)",
      "url": "https://www.shop-apotheke.com/allergiemittel/"
+    },
+    "aponeo": {
+     "name": "Allergie Tabletten (Antiallergikum)",
+     "url": "https://www.aponeo.de/arzneimittel/antiallergikum/allergie-tabletten/"
     }
    },
    "shops": {
@@ -1004,7 +1793,7 @@
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "03897166",
@@ -1018,7 +1807,7 @@
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 9,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -1032,7 +1821,7 @@
        "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
        "brand": "ADGC",
        "own": false,
-       "position": 15,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "08111187",
@@ -1046,7 +1835,7 @@
        "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
        "brand": "ADGC",
        "own": false,
-       "position": 16,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "19427468",
@@ -1060,7 +1849,7 @@
        "name": "Bitosen®* 20 mg Tabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 32,
+       "position": 31,
        "ad_slots": [],
        "pzns": [
         "18890483",
@@ -1073,7 +1862,7 @@
        "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 35,
+       "position": 34,
        "ad_slots": [],
        "pzns": [
         "01592439",
@@ -1087,7 +1876,7 @@
        "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
        "brand": "Allegra",
        "own": false,
-       "position": 37,
+       "position": 36,
        "ad_slots": [],
        "pzns": [
         "08111563",
@@ -1103,7 +1892,7 @@
        "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
        "own": false,
-       "position": 38,
+       "position": 37,
        "ad_slots": [],
        "pzns": [
         "19240043",
@@ -1116,7 +1905,7 @@
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 41,
+       "position": 40,
        "ad_slots": [],
        "pzns": [
         "18890520",
@@ -1129,7 +1918,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 44,
+       "position": 43,
        "ad_slots": [],
        "pzns": [
         "02246596",
@@ -1144,7 +1933,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
        "brand": "Stada",
        "own": false,
-       "position": 48,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "08108729",
@@ -1158,7 +1947,7 @@
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 55,
+       "position": 54,
        "ad_slots": [],
        "pzns": [
         "15745622",
@@ -1171,7 +1960,7 @@
        "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 59,
+       "position": 58,
        "ad_slots": [],
        "pzns": [
         "02418212",
@@ -1183,7 +1972,7 @@
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
        "own": false,
-       "position": 91,
+       "position": 90,
        "ad_slots": [],
        "pzns": [
         "08115973"
@@ -1194,7 +1983,7 @@
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
        "brand": "Allegra",
        "own": false,
-       "position": 98,
+       "position": 97,
        "ad_slots": [],
        "pzns": [
         "08115974"
@@ -1205,7 +1994,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 100,
+       "position": 99,
        "ad_slots": [],
        "pzns": [
         "08106942"
@@ -1216,7 +2005,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
        "brand": "Stada",
        "own": false,
-       "position": 101,
+       "position": 100,
        "ad_slots": [],
        "pzns": [
         "08106937"
@@ -1227,7 +2016,7 @@
        "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
        "brand": "Allegra",
        "own": false,
-       "position": 104,
+       "position": 103,
        "ad_slots": [],
        "pzns": [
         "08109597"
@@ -1238,7 +2027,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 106,
+       "position": 105,
        "ad_slots": [],
        "pzns": [
         "08106943"
@@ -2171,9 +2960,1168 @@
        "available": true
       }
      }
+    },
+    "aponeo": {
+     "total": 212,
+     "families": {
+      "02663704": {
+       "name": "CETIRIZIN ADGC Filmtabletten 100 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 2,
+       "ad_slots": [],
+       "pzns": [
+        "02663704"
+       ],
+       "url": "https://www.aponeo.de/02663704-cetirizin-adgc-filmtabletten.html"
+      },
+      "03897189": {
+       "name": "LORA-ADGC Tabletten 100 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 6,
+       "ad_slots": [],
+       "pzns": [
+        "03897189"
+       ],
+       "url": "https://www.aponeo.de/03897189-lora-adgc-tabletten.html"
+      },
+      "17145955": {
+       "name": "Desloratadin-ADGC 5 mg Filmtabletten 100 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 10,
+       "ad_slots": [],
+       "pzns": [
+        "17145955"
+       ],
+       "url": "https://www.aponeo.de/17145955-desloratadin-adgc-5-mg-filmtabletten.html"
+      },
+      "18113578": {
+       "name": "Allegra Allergietabletten 20 mg Tabletten 50 St",
+       "brand": "Allegra",
+       "own": false,
+       "position": 16,
+       "ad_slots": [],
+       "pzns": [
+        "18113578"
+       ],
+       "url": "https://www.aponeo.de/18113578-allegra-allergietabletten-20-mg-tabletten.html"
+      },
+      "18082955": {
+       "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 100 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 21,
+       "ad_slots": [],
+       "pzns": [
+        "18082955"
+       ],
+       "url": "https://www.aponeo.de/18082955-levocetirizin-adgc-5-mg-filmtabletten.html"
+      },
+      "02662780": {
+       "name": "CETIRIZIN ADGC Filmtabletten 50 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 22,
+       "ad_slots": [],
+       "pzns": [
+        "02662780"
+       ],
+       "url": "https://www.aponeo.de/02662780-cetirizin-adgc-filmtabletten.html"
+      },
+      "18113489": {
+       "name": "Allegra Allergietabletten 20 mg Tabletten 20 St",
+       "brand": "Allegra",
+       "own": false,
+       "position": 26,
+       "ad_slots": [],
+       "pzns": [
+        "18113489"
+       ],
+       "url": "https://www.aponeo.de/18113489-allegra-allergietabletten-20-mg-tabletten.html"
+      },
+      "02246627": {
+       "name": "Cetirizin STADA 10 mg Filmtabletten 100 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 30,
+       "ad_slots": [],
+       "pzns": [
+        "02246627"
+       ],
+       "url": "https://www.aponeo.de/02246627-cetirizin-stada-10-mg-filmtabletten.html"
+      },
+      "03897172": {
+       "name": "LORA-ADGC Tabletten 50 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 33,
+       "ad_slots": [],
+       "pzns": [
+        "03897172"
+       ],
+       "url": "https://www.aponeo.de/03897172-lora-adgc-tabletten.html"
+      },
+      "19240072": {
+       "name": "Bilastin STADA 20 mg Tabletten 50 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 37,
+       "ad_slots": [],
+       "pzns": [
+        "19240072"
+       ],
+       "url": "https://www.aponeo.de/19240072-bilastin-stada-20-mg-tabletten.html"
+      },
+      "18878909": {
+       "name": "Allegra Allergietabletten 20 mg Schmelztabletten 20 St",
+       "brand": "Allegra",
+       "own": false,
+       "position": 43,
+       "ad_slots": [],
+       "pzns": [
+        "18878909"
+       ],
+       "url": "https://www.aponeo.de/18878909-allegra-allergietabletten-20-mg-schmelztabletten.html"
+      },
+      "19904247": {
+       "name": "Allegra Allergietabletten 20 mg Tabletten 100 St",
+       "brand": "Allegra",
+       "own": false,
+       "position": 44,
+       "ad_slots": [],
+       "pzns": [
+        "19904247"
+       ],
+       "url": "https://www.aponeo.de/19904247-allegra-allergietabletten-20-mg-tabletten-dose.html"
+      },
+      "18878884": {
+       "name": "Allegra Allergietabletten Kinder 10 mg Schmelztabletten 20 St",
+       "brand": "Allegra",
+       "own": false,
+       "position": 47,
+       "ad_slots": [],
+       "pzns": [
+        "18878884"
+       ],
+       "url": "https://www.aponeo.de/18878884-allegra-allergietabletten-kinder-10-mg-schmelztab.html"
+      },
+      "19520104": {
+       "name": "Bilastin ADGC 20 mg Tabletten bei Allergie 100 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 50,
+       "ad_slots": [],
+       "pzns": [
+        "19520104"
+       ],
+       "url": "https://www.aponeo.de/19520104-bilastin-adgc-20-mg-tabletten-bei-allergie.html"
+      },
+      "19427474": {
+       "name": "Bilastin ADGC 20 mg Tabletten bei Allergie 50 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 52,
+       "ad_slots": [],
+       "pzns": [
+        "19427474"
+       ],
+       "url": "https://www.aponeo.de/19427474-bilastin-adgc-20-mg-tabletten-bei-allergie.html"
+      },
+      "08032827": {
+       "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 2x100 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 53,
+       "ad_slots": [],
+       "pzns": [
+        "08032827"
+       ],
+       "url": "https://www.aponeo.de/08032827-levocetirizin-adgc-5-mg-filmtabletten-100-st.html"
+      },
+      "02662745": {
+       "name": "CETIRIZIN ADGC Filmtabletten 20 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 55,
+       "ad_slots": [],
+       "pzns": [
+        "02662745"
+       ],
+       "url": "https://www.aponeo.de/02662745-cetirizin-adgc-filmtabletten.html"
+      },
+      "18890514": {
+       "name": "Bitosen 20 mg Tabletten 50 St",
+       "brand": "Bitosen",
+       "own": true,
+       "position": 61,
+       "ad_slots": [],
+       "pzns": [
+        "18890514"
+       ],
+       "url": "https://www.aponeo.de/18890514-bitosen-20-mg-tabletten.html"
+      },
+      "17145949": {
+       "name": "Desloratadin-ADGC 5 mg Filmtabletten 50 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 66,
+       "ad_slots": [],
+       "pzns": [
+        "17145949"
+       ],
+       "url": "https://www.aponeo.de/17145949-desloratadin-adgc-5-mg-filmtabletten.html"
+      },
+      "19427468": {
+       "name": "Bilastin ADGC 20 mg Tabletten bei Allergie 20 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 72,
+       "ad_slots": [],
+       "pzns": [
+        "19427468"
+       ],
+       "url": "https://www.aponeo.de/19427468-bilastin-adgc-20-mg-tabletten-bei-allergie.html"
+      },
+      "01592474": {
+       "name": "Loratadin STADA 10 mg Tabletten 100 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 73,
+       "ad_slots": [],
+       "pzns": [
+        "01592474"
+       ],
+       "url": "https://www.aponeo.de/01592474-loratadin-stada-10-mg-tabletten.html"
+      },
+      "08032804": {
+       "name": "Bilastin STADA 20 mg Tabletten 2x50 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 81,
+       "ad_slots": [],
+       "pzns": [
+        "08032804"
+       ],
+       "url": "https://www.aponeo.de/08032804-bilastin-stada-20-mg-tabletten.html"
+      },
+      "16610031": {
+       "name": "Desloratadin STADA® 5 mg Filmtabletten 50 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 83,
+       "ad_slots": [],
+       "pzns": [
+        "16610031"
+       ],
+       "url": "https://www.aponeo.de/16610031-desloratadin-stada-5-mg-filmtabletten.html"
+      },
+      "02246610": {
+       "name": "Cetirizin STADA 10 mg Filmtabletten 50 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 88,
+       "ad_slots": [],
+       "pzns": [
+        "02246610"
+       ],
+       "url": "https://www.aponeo.de/02246610-cetirizin-stada-10-mg-filmtabletten.html"
+      },
+      "01592439": {
+       "name": "Loratadin STADA 10 mg Tabletten 20 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 92,
+       "ad_slots": [],
+       "pzns": [
+        "01592439"
+       ],
+       "url": "https://www.aponeo.de/01592439-loratadin-stada-10-mg-tabletten.html"
+      },
+      "18890537": {
+       "name": "Bitosen 20 mg Schmelztabletten 20 St",
+       "brand": "Bitosen",
+       "own": true,
+       "position": 94,
+       "ad_slots": [],
+       "pzns": [
+        "18890537"
+       ],
+       "url": "https://www.aponeo.de/18890537-bitosen-20-mg-schmelztabletten.html"
+      },
+      "17145932": {
+       "name": "Desloratadin-ADGC 5 mg Filmtabletten 20 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 95,
+       "ad_slots": [],
+       "pzns": [
+        "17145932"
+       ],
+       "url": "https://www.aponeo.de/17145932-desloratadin-adgc-5-mg-filmtabletten.html"
+      },
+      "15745639": {
+       "name": "Levocetirizin STADA 5 mg Filmtabletten 50 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 97,
+       "ad_slots": [],
+       "pzns": [
+        "15745639"
+       ],
+       "url": "https://www.aponeo.de/15745639-levocetirizin-stada-5-mg-filmtabletten.html"
+      },
+      "18181918": {
+       "name": "Allegra Allergietabletten 20 mg Tabletten 6 St",
+       "brand": "Allegra",
+       "own": false,
+       "position": 100,
+       "ad_slots": [],
+       "pzns": [
+        "18181918"
+       ],
+       "url": "https://www.aponeo.de/18181918-allegra-allergietabletten-20-mg-tabletten.html"
+      },
+      "03897166": {
+       "name": "LORA-ADGC Tabletten 20 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 107,
+       "ad_slots": [],
+       "pzns": [
+        "03897166"
+       ],
+       "url": "https://www.aponeo.de/03897166-lora-adgc-tabletten.html"
+      },
+      "01592451": {
+       "name": "Loratadin STADA 10 mg Tabletten 50 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 108,
+       "ad_slots": [],
+       "pzns": [
+        "01592451"
+       ],
+       "url": "https://www.aponeo.de/01592451-loratadin-stada-10-mg-tabletten.html"
+      },
+      "02246604": {
+       "name": "Cetirizin STADA 10 mg Filmtabletten 20 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 121,
+       "ad_slots": [],
+       "pzns": [
+        "02246604"
+       ],
+       "url": "https://www.aponeo.de/02246604-cetirizin-stada-10-mg-filmtabletten.html"
+      },
+      "16610048": {
+       "name": "Desloratadin STADA® 5 mg Filmtabletten 100 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 124,
+       "ad_slots": [],
+       "pzns": [
+        "16610048"
+       ],
+       "url": "https://www.aponeo.de/16610048-desloratadin-stada-5-mg-filmtabletten.html"
+      },
+      "16610025": {
+       "name": "Desloratadin STADA® 5 mg Filmtabletten 20 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 130,
+       "ad_slots": [],
+       "pzns": [
+        "16610025"
+       ],
+       "url": "https://www.aponeo.de/16610025-desloratadin-stada-5-mg-filmtabletten.html"
+      },
+      "19240043": {
+       "name": "Bilastin STADA 20 mg Tabletten 10 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 132,
+       "ad_slots": [],
+       "pzns": [
+        "19240043"
+       ],
+       "url": "https://www.aponeo.de/19240043-bilastin-stada-20-mg-tabletten.html"
+      },
+      "18082949": {
+       "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 50 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 135,
+       "ad_slots": [],
+       "pzns": [
+        "18082949"
+       ],
+       "url": "https://www.aponeo.de/18082949-levocetirizin-adgc-5-mg-filmtabletten.html"
+      },
+      "18082932": {
+       "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 20 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 140,
+       "ad_slots": [],
+       "pzns": [
+        "18082932"
+       ],
+       "url": "https://www.aponeo.de/18082932-levocetirizin-adgc-5-mg-filmtabletten.html"
+      },
+      "18890543": {
+       "name": "Bitosen 20 mg Schmelztabletten 30 St",
+       "brand": "Bitosen",
+       "own": true,
+       "position": 141,
+       "ad_slots": [],
+       "pzns": [
+        "18890543"
+       ],
+       "url": "https://www.aponeo.de/18890543-bitosen-20-mg-schmelztabletten.html"
+      },
+      "18890508": {
+       "name": "Bitosen 20 mg Tabletten 20 St",
+       "brand": "Bitosen",
+       "own": true,
+       "position": 148,
+       "ad_slots": [],
+       "pzns": [
+        "18890508"
+       ],
+       "url": "https://www.aponeo.de/18890508-bitosen-20-mg-tabletten.html"
+      },
+      "15745645": {
+       "name": "Levocetirizin STADA 5 mg Filmtabletten 100 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 156,
+       "ad_slots": [],
+       "pzns": [
+        "15745645"
+       ],
+       "url": "https://www.aponeo.de/15745645-levocetirizin-stada-5-mg-filmtabletten.html"
+      },
+      "19240066": {
+       "name": "Bilastin STADA 20 mg Tabletten 20 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 184,
+       "ad_slots": [],
+       "pzns": [
+        "19240066"
+       ],
+       "url": "https://www.aponeo.de/19240066-bilastin-stada-20-mg-tabletten.html"
+      },
+      "18890520": {
+       "name": "Bitosen 20 mg Schmelztabletten 10 St",
+       "brand": "Bitosen",
+       "own": true,
+       "position": 187,
+       "ad_slots": [],
+       "pzns": [
+        "18890520"
+       ],
+       "url": "https://www.aponeo.de/18890520-bitosen-20-mg-schmelztabletten.html"
+      },
+      "15745622": {
+       "name": "Levocetirizin STADA 5 mg Filmtabletten 20 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 190,
+       "ad_slots": [],
+       "pzns": [
+        "15745622"
+       ],
+       "url": "https://www.aponeo.de/15745622-levocetirizin-stada-5-mg-filmtabletten.html"
+      },
+      "18878878": {
+       "name": "Allegra Allergietabletten Kinder 10 mg Schmelztabletten 6 St",
+       "brand": "Allegra",
+       "own": false,
+       "position": 191,
+       "ad_slots": [],
+       "pzns": [
+        "18878878"
+       ],
+       "url": "https://www.aponeo.de/18878878-allegra-allergietabletten-kinder-10-mg-schmelztab.html"
+      },
+      "18878890": {
+       "name": "Allegra Allergietabletten 20 mg Schmelztabletten 6 St",
+       "brand": "Allegra",
+       "own": false,
+       "position": 192,
+       "ad_slots": [],
+       "pzns": [
+        "18878890"
+       ],
+       "url": "https://www.aponeo.de/18878890-allegra-allergietabletten-20-mg-schmelztabletten.html"
+      },
+      "18890483": {
+       "name": "Bitosen 20 mg Tabletten 10 St",
+       "brand": "Bitosen",
+       "own": true,
+       "position": 195,
+       "ad_slots": [],
+       "pzns": [
+        "18890483"
+       ],
+       "url": "https://www.aponeo.de/18890483-bitosen-20-mg-tabletten.html"
+      },
+      "19427451": {
+       "name": "Bilastin ADGC 20 mg Tabletten bei Allergie 6 St",
+       "brand": "ADGC",
+       "own": false,
+       "position": 196,
+       "ad_slots": [],
+       "pzns": [
+        "19427451"
+       ],
+       "url": "https://www.aponeo.de/19427451-bilastin-adgc-20-mg-tabletten-bei-allergie.html"
+      },
+      "02246596": {
+       "name": "Cetirizin STADA 10 mg Filmtabletten 7 St",
+       "brand": "Stada",
+       "own": false,
+       "position": 198,
+       "ad_slots": [],
+       "pzns": [
+        "02246596"
+       ],
+       "url": "https://www.aponeo.de/02246596-cetirizin-stada-10-mg-filmtabletten.html"
+      }
+     },
+     "items": {
+      "02663704": {
+       "pzn": "02663704",
+       "family": "02663704",
+       "brand": "ADGC",
+       "name": "CETIRIZIN ADGC Filmtabletten",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 1074,
+       "strike": 1499,
+       "base_price": "0,11 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "03897189": {
+       "pzn": "03897189",
+       "family": "03897189",
+       "brand": "ADGC",
+       "name": "LORA-ADGC Tabletten",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 1581,
+       "strike": 2166,
+       "base_price": "0,16 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "17145955": {
+       "pzn": "17145955",
+       "family": "17145955",
+       "brand": "ADGC",
+       "name": "Desloratadin-ADGC 5 mg Filmtabletten",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 1979,
+       "strike": 2698,
+       "base_price": "0,20 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18113578": {
+       "pzn": "18113578",
+       "family": "18113578",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten 20 mg Tabletten",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 2326,
+       "strike": 2992,
+       "base_price": "0,47 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18082955": {
+       "pzn": "18082955",
+       "family": "18082955",
+       "brand": "ADGC",
+       "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 1641,
+       "strike": 2198,
+       "base_price": "0,16 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02662780": {
+       "pzn": "02662780",
+       "family": "02662780",
+       "brand": "ADGC",
+       "name": "CETIRIZIN ADGC Filmtabletten",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 596,
+       "strike": 799,
+       "base_price": "0,12 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18113489": {
+       "pzn": "18113489",
+       "family": "18113489",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten 20 mg Tabletten",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 974,
+       "strike": 1400,
+       "base_price": "0,49 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02246627": {
+       "pzn": "02246627",
+       "family": "02246627",
+       "brand": "Stada",
+       "name": "Cetirizin STADA 10 mg Filmtabletten",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 1999,
+       "strike": 3862,
+       "base_price": "0,20 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "03897172": {
+       "pzn": "03897172",
+       "family": "03897172",
+       "brand": "ADGC",
+       "name": "LORA-ADGC Tabletten",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 954,
+       "strike": 1398,
+       "base_price": "0,19 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "19240072": {
+       "pzn": "19240072",
+       "family": "19240072",
+       "brand": "Stada",
+       "name": "Bilastin STADA 20 mg Tabletten",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1599,
+       "strike": 2193,
+       "base_price": "0,32 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18878909": {
+       "pzn": "18878909",
+       "family": "18878909",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten 20 mg Schmelztabletten",
+       "pack": "20 St",
+       "form": "Schmelztabletten",
+       "price": 1199,
+       "strike": 1472,
+       "base_price": "0,60 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "19904247": {
+       "pzn": "19904247",
+       "family": "19904247",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten 20 mg Tabletten",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 4419,
+       "strike": 5371,
+       "base_price": "0,44 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18878884": {
+       "pzn": "18878884",
+       "family": "18878884",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten Kinder 10 mg Schmelztabletten",
+       "pack": "20 St",
+       "form": "Schmelztabletten",
+       "price": 1199,
+       "strike": 1424,
+       "base_price": "0,60 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "19520104": {
+       "pzn": "19520104",
+       "family": "19520104",
+       "brand": "ADGC",
+       "name": "Bilastin ADGC 20 mg Tabletten bei Allergie",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 2299,
+       "strike": 3389,
+       "base_price": "0,23 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "19427474": {
+       "pzn": "19427474",
+       "family": "19427474",
+       "brand": "ADGC",
+       "name": "Bilastin ADGC 20 mg Tabletten bei Allergie",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1199,
+       "strike": 1798,
+       "base_price": "0,24 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "08032827": {
+       "pzn": "08032827",
+       "family": "08032827",
+       "brand": "ADGC",
+       "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": 3184,
+       "strike": 3914,
+       "base_price": "0,16 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02662745": {
+       "pzn": "02662745",
+       "family": "02662745",
+       "brand": "ADGC",
+       "name": "CETIRIZIN ADGC Filmtabletten",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 228,
+       "strike": 499,
+       "base_price": "0,11 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18890514": {
+       "pzn": "18890514",
+       "family": "18890514",
+       "brand": "Bitosen",
+       "name": "Bitosen 20 mg Tabletten",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1699,
+       "strike": 2247,
+       "base_price": "0,34 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "17145949": {
+       "pzn": "17145949",
+       "family": "17145949",
+       "brand": "ADGC",
+       "name": "Desloratadin-ADGC 5 mg Filmtabletten",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1229,
+       "strike": 1766,
+       "base_price": "0,25 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "19427468": {
+       "pzn": "19427468",
+       "family": "19427468",
+       "brand": "ADGC",
+       "name": "Bilastin ADGC 20 mg Tabletten bei Allergie",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 499,
+       "strike": 797,
+       "base_price": "0,25 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "01592474": {
+       "pzn": "01592474",
+       "family": "01592474",
+       "brand": "Stada",
+       "name": "Loratadin STADA 10 mg Tabletten",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 2299,
+       "strike": 3584,
+       "base_price": "0,23 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "08032804": {
+       "pzn": "08032804",
+       "family": "08032804",
+       "brand": "Stada",
+       "name": "Bilastin STADA 20 mg Tabletten",
+       "pack": "2x50 St",
+       "form": "Tabletten",
+       "price": 2942,
+       "strike": 5248,
+       "base_price": "0,29 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "16610031": {
+       "pzn": "16610031",
+       "family": "16610031",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1626,
+       "strike": 2430,
+       "base_price": "0,33 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02246610": {
+       "pzn": "02246610",
+       "family": "02246610",
+       "brand": "Stada",
+       "name": "Cetirizin STADA 10 mg Filmtabletten",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1099,
+       "strike": 1949,
+       "base_price": "0,22 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "01592439": {
+       "pzn": "01592439",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA 10 mg Tabletten",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 605,
+       "strike": 868,
+       "base_price": "0,30 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18890537": {
+       "pzn": "18890537",
+       "family": "18890537",
+       "brand": "Bitosen",
+       "name": "Bitosen 20 mg Schmelztabletten",
+       "pack": "20 St",
+       "form": "Schmelztabletten",
+       "price": 999,
+       "strike": 1166,
+       "base_price": "0,50 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "17145932": {
+       "pzn": "17145932",
+       "family": "17145932",
+       "brand": "ADGC",
+       "name": "Desloratadin-ADGC 5 mg Filmtabletten",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 497,
+       "strike": 797,
+       "base_price": "0,25 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "15745639": {
+       "pzn": "15745639",
+       "family": "15745639",
+       "brand": "Stada",
+       "name": "Levocetirizin STADA 5 mg Filmtabletten",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1599,
+       "strike": 2438,
+       "base_price": "0,32 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18181918": {
+       "pzn": "18181918",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten 20 mg Tabletten",
+       "pack": "6 St",
+       "form": "Tabletten",
+       "price": 357,
+       "strike": 630,
+       "base_price": "0,59 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "03897166": {
+       "pzn": "03897166",
+       "family": "03897166",
+       "brand": "ADGC",
+       "name": "LORA-ADGC Tabletten",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 477,
+       "strike": 797,
+       "base_price": "0,24 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "01592451": {
+       "pzn": "01592451",
+       "family": "01592451",
+       "brand": "Stada",
+       "name": "Loratadin STADA 10 mg Tabletten",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1399,
+       "strike": 2015,
+       "base_price": "0,28 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02246604": {
+       "pzn": "02246604",
+       "family": "02246604",
+       "brand": "Stada",
+       "name": "Cetirizin STADA 10 mg Filmtabletten",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 617,
+       "strike": 883,
+       "base_price": "0,31 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "16610048": {
+       "pzn": "16610048",
+       "family": "16610048",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 3503,
+       "strike": 4667,
+       "base_price": "0,35 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "16610025": {
+       "pzn": "16610025",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 699,
+       "strike": 1015,
+       "base_price": "0,35 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "19240043": {
+       "pzn": "19240043",
+       "family": "19240043",
+       "brand": "Stada",
+       "name": "Bilastin STADA 20 mg Tabletten",
+       "pack": "10 St",
+       "form": "Tabletten",
+       "price": 499,
+       "strike": 587,
+       "base_price": "0,50 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18082949": {
+       "pzn": "18082949",
+       "family": "18082949",
+       "brand": "ADGC",
+       "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 795,
+       "strike": 1070,
+       "base_price": "0,16 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18082932": {
+       "pzn": "18082932",
+       "family": "18082932",
+       "brand": "ADGC",
+       "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 457,
+       "strike": 528,
+       "base_price": "0,23 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18890543": {
+       "pzn": "18890543",
+       "family": "18890543",
+       "brand": "Bitosen",
+       "name": "Bitosen 20 mg Schmelztabletten",
+       "pack": "30 St",
+       "form": "Schmelztabletten",
+       "price": 1404,
+       "strike": 1575,
+       "base_price": "0,47 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18890508": {
+       "pzn": "18890508",
+       "family": "18890508",
+       "brand": "Bitosen",
+       "name": "Bitosen 20 mg Tabletten",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 799,
+       "strike": 1042,
+       "base_price": "0,40 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "15745645": {
+       "pzn": "15745645",
+       "family": "15745645",
+       "brand": "Stada",
+       "name": "Levocetirizin STADA 5 mg Filmtabletten",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 3299,
+       "strike": 4507,
+       "base_price": "0,33 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "19240066": {
+       "pzn": "19240066",
+       "family": "19240066",
+       "brand": "Stada",
+       "name": "Bilastin STADA 20 mg Tabletten",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 667,
+       "strike": 962,
+       "base_price": "0,33 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18890520": {
+       "pzn": "18890520",
+       "family": "18890520",
+       "brand": "Bitosen",
+       "name": "Bitosen 20 mg Schmelztabletten",
+       "pack": "10 St",
+       "form": "Schmelztabletten",
+       "price": 549,
+       "strike": 699,
+       "base_price": "0,55 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "15745622": {
+       "pzn": "15745622",
+       "family": "15745622",
+       "brand": "Stada",
+       "name": "Levocetirizin STADA 5 mg Filmtabletten",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 599,
+       "strike": 942,
+       "base_price": "0,30 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18878878": {
+       "pzn": "18878878",
+       "family": "18878878",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten Kinder 10 mg Schmelztabletten",
+       "pack": "6 St",
+       "form": "Schmelztabletten",
+       "price": 449,
+       "strike": 600,
+       "base_price": "0,75 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18878890": {
+       "pzn": "18878890",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten 20 mg Schmelztabletten",
+       "pack": "6 St",
+       "form": "Schmelztabletten",
+       "price": 449,
+       "strike": 631,
+       "base_price": "0,75 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "18890483": {
+       "pzn": "18890483",
+       "family": "18890483",
+       "brand": "Bitosen",
+       "name": "Bitosen 20 mg Tabletten",
+       "pack": "10 St",
+       "form": "Tabletten",
+       "price": 449,
+       "strike": 585,
+       "base_price": "0,45 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "19427451": {
+       "pzn": "19427451",
+       "family": "19427451",
+       "brand": "ADGC",
+       "name": "Bilastin ADGC 20 mg Tabletten bei Allergie",
+       "pack": "6 St",
+       "form": "Tabletten",
+       "price": 249,
+       "strike": 299,
+       "base_price": "0,42 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02246596": {
+       "pzn": "02246596",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA 10 mg Filmtabletten",
+       "pack": "7 St",
+       "form": "Filmtabletten",
+       "price": 249,
+       "strike": 469,
+       "base_price": "0,36 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      }
+     }
     }
    }
   }
  },
- "updated_at": "2026-12-02T12:26:07Z"
+ "updated_at": "2026-12-02T12:36:41Z"
 }
