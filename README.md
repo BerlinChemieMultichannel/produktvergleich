@@ -75,8 +75,9 @@ diesen Block wird die Espumisan-CI verwendet.
 
 ## Bekannte Einschränkungen
 
-- **Medikamente-per-Klick, apo.com:** blockieren automatische Abrufe (Akamai bzw. Cloudflare-Bot-Schutz), daher
-  nicht angebunden. **medpex** zeigte bei der Prüfung am 02.12.2026 nur eine Wartungsseite (HTTP 403).
+- **Medikamente-per-Klick, apo.com, medpex:** blockieren automatische Abrufe (Akamai- bzw. Cloudflare-Bot-Schutz;
+  medpex liefert automatischen Abrufen eine Wartungsseite mit HTTP 403, im Browser lädt die Seite normal), daher
+  nicht angebunden.
 - **DocMorris:** bewusst nicht angebunden. Die Seite blockiert automatische Abrufe per Cloudflare-Bot-Schutz
   (HTTP 403); eine Umgehung des Schutzes wird nicht eingebaut. Der Shop ist in `config.yaml` auskommentiert und
   erscheint daher nicht im Dashboard. Möglich wären z. B. eine offizielle Datenfreigabe durch DocMorris oder ein
