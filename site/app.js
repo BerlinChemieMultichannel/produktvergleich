@@ -39,18 +39,53 @@ function renderStatus() {
     box.append("Kein Prüfstatus vorhanden");
     return;
   }
-  box.append(el("div", { text: "Letzte Prüfung: " + fmtDT.format(new Date(status.checked_at)) }));
-  if (latest?.updated_at) box.append(el("div", { text: "Letzte Datenänderung: " + fmtDT.format(new Date(latest.updated_at)) }));
-  const line = el("div");
+  const chips = el("div", { class: "chips" });
   for (const [id, s] of Object.entries(status.shops || {})) {
     const name = latest?.shops_cfg?.[id]?.name || id;
-    const cls = s.ok === true ? "ok" : s.ok === false ? "err" : "";
-    const mark = s.ok === true ? "✓" : s.ok === false ? "✕" : "–";
-    const span = el("span", { class: cls, title: s.message || "", text: `${name} ${mark}` });
-    if (line.childNodes.length) line.append(" · ");
-    line.append(span);
+    const cls = s.ok === true ? "ok" : s.ok === false ? "err" : "off";
+    const label = s.ok === true ? "live" : s.ok === false ? "Fehler" : "ausstehend";
+    chips.append(el("span", { class: "chip " + cls, title: s.message || "" }, el("span", { class: "dot" }), `${name} · ${label}`));
   }
-  box.append(line);
+  box.append(chips);
+  box.append(el("div", { text: "Letzte Prüfung: " + fmtDT.format(new Date(status.checked_at)) }));
+  if (latest?.updated_at) box.append(el("div", { text: "Letzte Datenänderung: " + fmtDT.format(new Date(latest.updated_at)) }));
+}
+
+/* ---------------------------------------------------------------- KPI-Kacheln */
+function renderKPIs() {
+  const box = document.getElementById("kpis");
+  box.textContent = "";
+  if (!shopData()) return;
+  for (const g of latest.groups) {
+    const own = item(g.own);
+    if (!own) continue;
+    const fam = family(own.family);
+    const comps = g.compare.map(item).filter((x) => x && x.price != null);
+    const mixed = comps.some((c) => !sameSize(own, c));
+    const val = (x) => (mixed ? unitPrice(x)?.v : x.price);
+    const all = [own, ...comps].filter((x) => val(x) != null).sort((a, b) => val(a) - val(b));
+    const rank = all.indexOf(own) + 1;
+    const basis = mixed ? ` · je ${unitPrice(own)?.unit || "Einheit"}` : "";
+    const compPos = comps.map((c) => family(c.family)?.position).filter((x) => x != null);
+    const bestComp = compPos.length ? Math.min(...compPos) : null;
+
+    const foot = el("div", { class: "kpi-foot" });
+    if (rank === 1) foot.append(el("span", { class: "pill good", text: `günstigster von ${all.length}${basis}` }));
+    else if (rank > 1) foot.append(el("span", { class: "pill bad", text: `Preis-Rang ${rank} von ${all.length}${basis}` }));
+    if (fam?.position != null && bestComp != null) {
+      const ahead = fam.position < bestComp;
+      foot.append(el("span", { class: "pill " + (ahead ? "good" : "neutral"),
+        text: ahead ? "vor allen Wettbewerbern gelistet" : `bester Wettbewerber auf Platz ${bestComp}` }));
+    }
+    box.append(el("div", { class: "kpi" },
+      el("div", { class: "kpi-label", text: g.name.split(" /")[0] }),
+      el("div", { class: "kpi-sub", text: `${shortName(own.name)} · ${own.pack || ""}` }),
+      el("div", { class: "kpi-row" },
+        el("span", { class: "kpi-value", text: own.available ? eur(own.price) : "n. lieferbar" }),
+        el("span", { class: "kpi-pos" }, "Platz ", el("b", { text: fam?.position ?? "–" }))),
+      foot,
+    ));
+  }
 }
 
 /* ---------------------------------------------------------------- helpers */
@@ -61,6 +96,28 @@ const shortName = (n) => (n || "").replace(/[®™]/g, "").split(/ [–-] /)[0].
 
 function seriesKey(kind, id) { return `${state.shop}|${kind}|${id}`; }
 
+// Grundpreis aus "171,90 € / 1 l" → { v: 171.9, unit: "l" }
+function unitPrice(it) {
+  const m = /([\d.]+,\d+)\s*€\s*\/\s*([\d,]*)\s*(\S+)/.exec(it?.base_price || "");
+  if (!m) return null;
+  const per = parseFloat((m[2] || "1").replace(",", ".")) || 1;
+  return { v: parseFloat(m[1].replace(/\./g, "").replace(",", ".")) / per, unit: m[3] };
+}
+// Vergleich: gleiche Packung → VK, sonst Grundpreis
+function sameSize(a, b) { return (a?.pack || "") === (b?.pack || ""); }
+function compareDelta(own, it) {
+  if (own?.price == null || it?.price == null) return null;
+  if (sameSize(own, it)) return { kind: "eur", d: it.price - own.price };
+  const uo = unitPrice(own), ui = unitPrice(it);
+  if (!uo || !ui || uo.unit !== ui.unit) return null;
+  return { kind: "pct", d: (ui.v / uo.v - 1) * 100, unit: ui.unit };
+}
+function fmtDelta(x) {
+  if (!x) return "–";
+  if (x.kind === "eur") return (x.d > 0 ? "+" : "") + eur(x.d);
+  return (x.d > 0 ? "+" : "") + x.d.toLocaleString("de-DE", { maximumFractionDigits: 0 }) + ` % je ${x.unit}`;
+}
+
 /* ---------------------------------------------------------------- group cards */
 function renderGroups() {
   const wrap = document.getElementById("groups");
@@ -68,7 +125,7 @@ function renderGroups() {
   const sd = shopData();
   const cfg = latest?.shops_cfg?.[state.shop];
   document.getElementById("catinfo").textContent = sd
-    ? `Kategorie: ${cfg?.category || ""} · ${sd.total} Produkte gelistet. Δ = Preisabstand zu Espumisan (positiv = Wettbewerber teurer).`
+    ? `Kategorie: ${cfg?.category || ""} · ${sd.total} Produkte gelistet. Δ = Preisabstand zu Espumisan (positiv = Wettbewerber teurer); bei anderer Packungsgröße in % auf den Grundpreis.`
     : "Für diese Apotheke liegen noch keine Daten vor.";
   if (!sd) return;
 
@@ -83,8 +140,7 @@ function renderGroups() {
     [g.own, ...g.compare].forEach((pzn, i) => {
       const it = item(pzn);
       const tr = el("tr", { class: i === 0 ? "own" : "" });
-      const key = el("span", { class: "key" });
-      key.style.background = cssVar(`--series-${i + 1}`);
+      const key = makeKey(i);
       if (!it) {
         tr.append(el("td", { class: "name" }, key, `PZN ${pzn}`), el("td", { colspan: "3", class: "muted", text: "nicht in Kategorie gefunden" }));
         tb.append(tr);
@@ -93,10 +149,10 @@ function renderGroups() {
       const fam = family(it.family);
       let delta = "";
       let dcls = "";
-      if (i > 0 && own?.price != null && it.price != null) {
-        const d = it.price - own.price;
-        delta = (d > 0 ? "+" : "") + eur(d);
-        dcls = d > 0 ? "down" : d < 0 ? "up" : "";
+      if (i > 0) {
+        const x = compareDelta(own, it);
+        delta = fmtDelta(x);
+        dcls = !x ? "" : x.d > 0 ? "down" : x.d < 0 ? "up" : "";
       }
       const nameCell = el("td", { class: "name" }, key);
       if (fam?.url) nameCell.append(el("a", { href: fam.url, target: "_blank", rel: "noopener", text: shortName(it.name) }));
@@ -155,14 +211,19 @@ function buildSeries(kind, ids) {
   };
 }
 
+// Serie 1 (Espumisan) durchgezogen, Wettbewerber gestrichelt = Zweitkodierung neben Farbe
+function makeKey(i) {
+  const k = el("span", { class: "key" + (i === 1 ? " dash" : i > 1 ? " dot2" : "") });
+  const c = cssVar(`--series-${i + 1}`);
+  k.style.color = c;
+  k.style.background = i > 0 ? "transparent" : c;
+  return k;
+}
+
 function legendFor(id, labels) {
   const box = document.getElementById(id);
   box.textContent = "";
-  labels.forEach((l, i) => {
-    const k = el("span", { class: "key" });
-    k.style.background = cssVar(`--series-${i + 1}`);
-    box.append(el("span", {}, k, l));
-  });
+  labels.forEach((l, i) => box.append(el("span", {}, makeKey(i), l)));
 }
 
 function drawChart(canvasId, kind, ids, labels, opts) {
@@ -175,7 +236,8 @@ function drawChart(canvasId, kind, ids, labels, opts) {
     data: X.map((x, j) => ({ x, y: ys[j] == null ? null : opts.map(ys[j]) })),
     borderColor: cssVar(`--series-${i + 1}`),
     backgroundColor: cssVar(`--series-${i + 1}`),
-    borderWidth: 2,
+    borderWidth: i === 0 ? 2.5 : 2,
+    borderDash: i === 0 ? [] : i === 1 ? [6, 4] : [2, 3],
     stepped: true,
     pointRadius: 0,
     pointHoverRadius: 4,
@@ -334,7 +396,10 @@ function renderChanges() {
 
 /* ---------------------------------------------------------------- wiring */
 function renderAll() {
+  Chart.defaults.font.family = '"Fira Sans", system-ui, sans-serif';
+  Chart.defaults.font.size = 12;
   renderStatus();
+  renderKPIs();
   renderGroups();
   if (shopData()) { renderGroupTabs(); renderCharts(); }
   renderFamilies();

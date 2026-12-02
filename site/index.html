@@ -5,77 +5,101 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Espumisan Wettbewerbs-Monitor</title>
 <meta name="robots" content="noindex">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 </head>
 <body>
-<div class="viz-root">
-<header class="top">
-  <div>
-    <h1>Espumisan <span class="muted">· Wettbewerbs-Monitor</span></h1>
-    <p class="sub">VK-Preise und Position in der Kategorie „Darm“ im Vergleich zu Lefax und Velgastin</p>
+<header class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="bubble b1"></div>
+    <div class="bubble b2"></div>
+    <div class="bubble b3"></div>
   </div>
-  <div class="status" id="status" aria-live="polite">Lade Daten …</div>
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="brand">
+        <img src="img/espumisan-logo.svg" alt="Espumisan" class="logo">
+        <div class="brand-text">
+          <h1>Wettbewerbs-Monitor</h1>
+          <p class="sub">VK-Preise und Kategorie-Position im Vergleich zu Lefax und Velgastin</p>
+        </div>
+      </div>
+      <div class="status" id="status" aria-live="polite">Lade Daten …</div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
 </header>
 
-<nav class="filters" aria-label="Filter">
-  <label>Apotheke
-    <select id="shop"></select>
-  </label>
-  <div class="seg" role="group" aria-label="Zeitraum" id="range">
-    <button data-h="24">24 Std</button>
-    <button data-h="168">7 Tage</button>
-    <button data-h="720" class="on">30 Tage</button>
-    <button data-h="0">Alle</button>
-  </div>
-</nav>
-
-<main>
-  <section>
-    <h2>Preis- und Positionsvergleich</h2>
-    <p class="hint" id="catinfo"></p>
-    <div class="cards" id="groups"></div>
-  </section>
-
-  <section>
-    <div class="sechead">
-      <h2>Verlauf</h2>
-      <div class="seg" role="group" aria-label="Vergleichsgruppe" id="grouptabs"></div>
+<div class="wrap">
+  <nav class="filters" aria-label="Filter">
+    <label class="select">
+      <span>Apotheke</span>
+      <select id="shop"></select>
+    </label>
+    <div class="seg" role="group" aria-label="Zeitraum" id="range">
+      <button data-h="24">24 Std</button>
+      <button data-h="168">7 Tage</button>
+      <button data-h="720" class="on">30 Tage</button>
+      <button data-h="0">Alle</button>
     </div>
-    <div class="charts">
-      <figure class="card">
-        <figcaption>VK-Preis (€)</figcaption>
-        <div class="legend" id="legend-price"></div>
-        <div class="chartbox"><canvas id="c-price" role="img" aria-label="Preisverlauf"></canvas></div>
-      </figure>
-      <figure class="card">
-        <figcaption>Platz in Kategorie <span class="muted">(1 = oben)</span></figcaption>
-        <div class="legend" id="legend-pos"></div>
-        <div class="chartbox"><canvas id="c-pos" role="img" aria-label="Positionsverlauf"></canvas></div>
-      </figure>
-    </div>
-  </section>
+  </nav>
 
-  <section>
-    <h2>Alle Produktfamilien in der Kategorie</h2>
-    <p class="hint">Organische Position; Anzeigenplätze (gesponsert) separat ausgewiesen. Preis = günstigste Packung.</p>
-    <div class="card tablewrap"><table id="families"></table></div>
-  </section>
+  <main>
+    <section>
+      <h2 class="eyebrow">Preis- und Positionsvergleich</h2>
+      <p class="hint" id="catinfo"></p>
+      <div class="cards" id="groups"></div>
+    </section>
 
-  <section>
-    <div class="sechead">
-      <h2>Änderungsprotokoll</h2>
-      <div class="seg" role="group" aria-label="Änderungstyp" id="chgfilter">
-        <button data-t="all" class="on">Alle</button>
-        <button data-t="price">Preis</button>
-        <button data-t="position">Position</button>
+    <section>
+      <div class="sechead">
+        <h2 class="eyebrow">Verlauf</h2>
+        <div class="seg" role="group" aria-label="Vergleichsgruppe" id="grouptabs"></div>
       </div>
-    </div>
-    <div class="card tablewrap"><table id="changes"></table></div>
-  </section>
-</main>
-<footer class="foot">Datenquelle: öffentliche Kategorieseiten der Online-Apotheke · Prüfung ca. alle 30 Minuten · Zeiten in MEZ/MESZ</footer>
+      <div class="charts">
+        <figure class="card">
+          <figcaption>VK-Preis</figcaption>
+          <div class="legend" id="legend-price"></div>
+          <div class="chartbox"><canvas id="c-price" role="img" aria-label="Preisverlauf"></canvas></div>
+        </figure>
+        <figure class="card">
+          <figcaption>Platz in Kategorie <span class="muted">· 1 = ganz oben</span></figcaption>
+          <div class="legend" id="legend-pos"></div>
+          <div class="chartbox"><canvas id="c-pos" role="img" aria-label="Positionsverlauf"></canvas></div>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="eyebrow">Alle Produktfamilien in der Kategorie</h2>
+      <p class="hint">Organische Position; Anzeigenplätze (gesponsert) separat ausgewiesen. Preis = günstigste Packung.</p>
+      <div class="card tablewrap"><table id="families"></table></div>
+    </section>
+
+    <section>
+      <div class="sechead">
+        <h2 class="eyebrow">Änderungsprotokoll</h2>
+        <div class="seg" role="group" aria-label="Änderungstyp" id="chgfilter">
+          <button data-t="all" class="on">Alle</button>
+          <button data-t="price">Preis</button>
+          <button data-t="position">Position</button>
+        </div>
+      </div>
+      <div class="card tablewrap"><table id="changes"></table></div>
+    </section>
+  </main>
 </div>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <img src="img/espumisan-logo.svg" alt="Espumisan" class="logo-s">
+    <span>Datenquelle: öffentliche Kategorieseiten der Online-Apotheke · Prüfung ca. alle 30 Minuten · Zeiten in MEZ/MESZ</span>
+  </div>
+</footer>
 <script src="app.js"></script>
 </body>
 </html>
