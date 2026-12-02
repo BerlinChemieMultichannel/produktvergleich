@@ -2,7 +2,7 @@ name: Monitor
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # alle 30 Minuten (UTC); GitHub startet oft einige Minuten später
+    - cron: "7,37 * * * *"   # alle 30 Min (UTC), bewusst nicht zur vollen/halben Stunde (dort verwirft GitHub bei Last Läufe)
   workflow_dispatch: {}
   push:
     branches: [main]
