@@ -20,7 +20,8 @@
    "logo_dark": null,
    "competitors": [
     "Lefax",
-    "Velgastin"
+    "Velgastin",
+    "Sab simplex"
    ],
    "groups": [
     {
@@ -29,21 +30,39 @@
      "own": "06882030",
      "compare": [
       "02487940",
-      "02563813"
+      "02563813",
+      "03519458"
      ]
     },
     {
      "id": "gold-perlen",
-     "name": "Gold Perlen / Flüssigkapseln",
+     "name": "Gold Perlen (Medizinprodukte)",
      "own": "05703858",
      "compare": [
       "10537847",
-      "00614943"
+      "00614943",
+      "09422553"
+     ]
+    },
+    {
+     "id": "perlen",
+     "name": "Perlen",
+     "own": "01320439",
+     "compare": []
+    },
+    {
+     "id": "emulsion-30",
+     "name": "Emulsion 30 ml",
+     "own": "06890466",
+     "compare": [
+      "02563842",
+      "16261257",
+      "00893334"
      ]
     },
     {
      "id": "emulsion",
-     "name": "Emulsion / flüssig",
+     "name": "Emulsion 250 ml",
      "own": "01874681",
      "compare": [
       "02563865",
@@ -63,14 +82,16 @@
    },
    "shops": {
     "shop-apotheke": {
-     "total": 159,
+     "total": 158,
      "families": {
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
-       "ad_slots": [],
+       "position": null,
+       "ad_slots": [
+        1
+       ],
        "pzns": [
         "02563813",
         "02563836",
@@ -83,7 +104,7 @@
        "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
        "own": false,
-       "position": 7,
+       "position": 6,
        "ad_slots": [],
        "pzns": [
         "08106427",
@@ -97,7 +118,7 @@
        "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "02563842",
@@ -106,11 +127,25 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
       },
+      "00893334": {
+       "name": "Sab simplex®",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 8,
+       "ad_slots": [],
+       "pzns": [
+        "00893334",
+        "02702054",
+        "08110777",
+        "09684052"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/893334/sab-simplex.htm"
+      },
       "02487940": {
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 13,
+       "position": 12,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -124,7 +159,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 15,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -138,7 +173,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 17,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -150,7 +185,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -160,11 +195,23 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/14329991/enzym-lefax-kautabletten.htm"
       },
+      "09422553": {
+       "name": "sab simplex® 240mg",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 23,
+       "ad_slots": [],
+       "pzns": [
+        "09422553",
+        "09422576"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/9422576/sab-simplex-240mg.htm"
+      },
       "18823245": {
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -177,7 +224,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 43,
+       "position": 42,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -189,7 +236,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -202,7 +249,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -216,7 +263,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -229,7 +276,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 50,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -244,7 +291,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -257,13 +304,26 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 78,
+       "position": 77,
        "ad_slots": [],
        "pzns": [
         "01874681",
         "08140820"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/1874681/espumisan-emulsion.htm"
+      },
+      "03519458": {
+       "name": "Sab simplex®",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 149,
+       "ad_slots": [],
+       "pzns": [
+        "03519458",
+        "03519464",
+        "03519470"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/3519470/sab-simplex.htm"
       }
      },
      "items": {
@@ -407,6 +467,58 @@
        "price": 3319,
        "strike": 3998,
        "base_price": "165,95 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "00893334": {
+       "pzn": "00893334",
+       "family": "00893334",
+       "brand": "Sab simplex",
+       "name": "Sab simplex®",
+       "pack": "30 ml",
+       "form": "Suspension",
+       "price": 889,
+       "strike": 895,
+       "base_price": "296,33 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02702054": {
+       "pzn": "02702054",
+       "family": "00893334",
+       "brand": "Sab simplex",
+       "name": "Sab simplex®",
+       "pack": "4x30 ml",
+       "form": "Suspension",
+       "price": 3319,
+       "strike": 3416,
+       "base_price": "276,58 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08110777": {
+       "pzn": "08110777",
+       "family": "00893334",
+       "brand": "Sab simplex",
+       "name": "Sab simplex® Suspension",
+       "pack": "2x100 ml",
+       "form": "Suspension",
+       "price": 5339,
+       "strike": 5812,
+       "base_price": "266,95 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "09684052": {
+       "pzn": "09684052",
+       "family": "00893334",
+       "brand": "Sab simplex",
+       "name": "Sab simplex® Suspension",
+       "pack": "100 ml",
+       "form": "Suspension",
+       "price": 2789,
+       "strike": 2906,
+       "base_price": "278,90 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -589,6 +701,32 @@
        "price": 4519,
        "strike": 4759,
        "base_price": "0,45 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "09422553": {
+       "pzn": "09422553",
+       "family": "09422553",
+       "brand": "Sab simplex",
+       "name": "sab simplex® 240mg",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 639,
+       "strike": 642,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "09422576": {
+       "pzn": "09422576",
+       "family": "09422553",
+       "brand": "Sab simplex",
+       "name": "sab simplex® 240mg",
+       "pack": "60 St",
+       "form": "Weichkapseln",
+       "price": 1719,
+       "strike": 1765,
+       "base_price": "0,29 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -916,6 +1054,45 @@
        "base_price": "139,78 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
+      },
+      "03519458": {
+       "pzn": "03519458",
+       "family": "03519458",
+       "brand": "Sab simplex",
+       "name": "Sab simplex®",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
+      },
+      "03519464": {
+       "pzn": "03519464",
+       "family": "03519458",
+       "brand": "Sab simplex",
+       "name": "Sab simplex®",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
+      },
+      "03519470": {
+       "pzn": "03519470",
+       "family": "03519458",
+       "brand": "Sab simplex",
+       "name": "Sab simplex®",
+       "pack": "100 St",
+       "form": "Kautabletten",
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
       }
      }
     },
@@ -1087,6 +1264,17 @@
        ],
        "url": "https://www.aponeo.de/02563842-lefax-pump-liquid.html"
       },
+      "00893334": {
+       "name": "Sab Simplex Suspension 30 ml",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 51,
+       "ad_slots": [],
+       "pzns": [
+        "00893334"
+       ],
+       "url": "https://www.aponeo.de/00893334-sab-simplex-suspension-zum-einnehmen.html"
+      },
       "02487940": {
        "name": "Lefax Kautabletten 20 St",
        "brand": "Lefax",
@@ -1097,6 +1285,17 @@
         "02487940"
        ],
        "url": "https://www.aponeo.de/02487940-lefax-kautabletten.html"
+      },
+      "09684052": {
+       "name": "Sab Simplex Suspension 100 ml",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 58,
+       "ad_slots": [],
+       "pzns": [
+        "09684052"
+       ],
+       "url": "https://www.aponeo.de/09684052-sab-simplex-suspension-zum-einnehmen.html"
       },
       "18823251": {
        "name": "Lefaxan protect Hartkapseln 30 St",
@@ -1119,6 +1318,17 @@
         "06890466"
        ],
        "url": "https://www.aponeo.de/06890466-espumisan-emulsion.html"
+      },
+      "02702054": {
+       "name": "Sab Simplex Suspension 4X30 ml",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 79,
+       "ad_slots": [],
+       "pzns": [
+        "02702054"
+       ],
+       "url": "https://www.aponeo.de/02702054-sab-simplex-suspension-zum-einnehmen.html"
       },
       "08032847": {
        "name": "Lefaxan protect Hartkapseln 2x30 St",
@@ -1252,6 +1462,28 @@
        ],
        "url": "https://www.aponeo.de/05703858-espumisan-gold-perlen-gegen-blaehungen.html"
       },
+      "03519470": {
+       "name": "Sab simplex Kautabletten 100 St",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 147,
+       "ad_slots": [],
+       "pzns": [
+        "03519470"
+       ],
+       "url": "https://www.aponeo.de/03519470-sab-simplex-kautabletten.html"
+      },
+      "03519464": {
+       "name": "Sab simplex Kautabletten 50 St",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 151,
+       "ad_slots": [],
+       "pzns": [
+        "03519464"
+       ],
+       "url": "https://www.aponeo.de/03519464-sab-simplex-kautabletten.html"
+      },
       "17824142": {
        "name": "Velgastin® Suspension zum Einnehmen bei Blähungen 100 ml",
        "brand": "Velgastin",
@@ -1273,6 +1505,17 @@
         "17824136"
        ],
        "url": "https://www.aponeo.de/17824136-velgastin-blaehungen-suspension-zum-einnehmen.html"
+      },
+      "03519458": {
+       "name": "Sab simplex Kautabletten 20 St",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 159,
+       "ad_slots": [],
+       "pzns": [
+        "03519458"
+       ],
+       "url": "https://www.aponeo.de/03519458-sab-simplex-kautabletten.html"
       }
      },
      "items": {
@@ -1471,6 +1714,19 @@
        "seller": "aponeo",
        "available": true
       },
+      "00893334": {
+       "pzn": "00893334",
+       "family": "00893334",
+       "brand": "Sab simplex",
+       "name": "Sab Simplex Suspension",
+       "pack": "30 ml",
+       "form": "Suspension zum Einnehmen",
+       "price": 865,
+       "strike": null,
+       "base_price": "288,33 € / 1 l",
+       "seller": "aponeo",
+       "available": true
+      },
       "02487940": {
        "pzn": "02487940",
        "family": "02487940",
@@ -1481,6 +1737,19 @@
        "price": 497,
        "strike": 830,
        "base_price": "0,25 € / 1 St",
+       "seller": "aponeo",
+       "available": true
+      },
+      "09684052": {
+       "pzn": "09684052",
+       "family": "09684052",
+       "brand": "Sab simplex",
+       "name": "Sab Simplex Suspension",
+       "pack": "100 ml",
+       "form": "Suspension zum Einnehmen",
+       "price": 2536,
+       "strike": 2947,
+       "base_price": "253,60 € / 1 l",
        "seller": "aponeo",
        "available": true
       },
@@ -1507,6 +1776,19 @@
        "price": 449,
        "strike": 585,
        "base_price": "149,67 € / 1 l",
+       "seller": "aponeo",
+       "available": true
+      },
+      "02702054": {
+       "pzn": "02702054",
+       "family": "02702054",
+       "brand": "Sab simplex",
+       "name": "Sab Simplex Suspension",
+       "pack": "4X30 ml",
+       "form": "Suspension zum Einnehmen",
+       "price": 2885,
+       "strike": 3271,
+       "base_price": "240,42 € / 1 l",
        "seller": "aponeo",
        "available": true
       },
@@ -1569,9 +1851,9 @@
        "name": "Espumisan Kautabletten",
        "pack": "20 St",
        "form": "Kautabletten",
-       "price": 406,
+       "price": 411,
        "strike": 520,
-       "base_price": "0,20 € / 1 St",
+       "base_price": "0,21 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -1595,9 +1877,9 @@
        "name": "Lefaxan protect Hartkapseln",
        "pack": "15 St",
        "form": "Hartkapseln",
-       "price": 1153,
+       "price": 1183,
        "strike": 1399,
-       "base_price": "0,77 € / 1 St",
+       "base_price": "0,79 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -1660,11 +1942,37 @@
        "name": "Espumisan Gold Perlen gegen Blähungen",
        "pack": "20 St",
        "form": "Weichkapseln",
-       "price": 507,
+       "price": 536,
        "strike": 697,
-       "base_price": "0,25 € / 1 St",
+       "base_price": "0,27 € / 1 St",
        "seller": "aponeo",
        "available": true
+      },
+      "03519470": {
+       "pzn": "03519470",
+       "family": "03519470",
+       "brand": "Sab simplex",
+       "name": "Sab simplex Kautabletten",
+       "pack": "100 St",
+       "form": "Kautabletten",
+       "price": 2182,
+       "strike": null,
+       "base_price": "0,22 € / 1 St",
+       "seller": "aponeo",
+       "available": false
+      },
+      "03519464": {
+       "pzn": "03519464",
+       "family": "03519464",
+       "brand": "Sab simplex",
+       "name": "Sab simplex Kautabletten",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": 1354,
+       "strike": null,
+       "base_price": "0,27 € / 1 St",
+       "seller": "aponeo",
+       "available": false
       },
       "17824142": {
        "pzn": "17824142",
@@ -1674,7 +1982,7 @@
        "pack": "100 ml",
        "form": "Suspension zum Einnehmen",
        "price": 1199,
-       "strike": 1349,
+       "strike": 1389,
        "base_price": "119,90 € / 1 l",
        "seller": "aponeo",
        "available": false
@@ -1687,8 +1995,21 @@
        "pack": "50 ml",
        "form": "Suspension zum Einnehmen",
        "price": 649,
-       "strike": 699,
+       "strike": 719,
        "base_price": "129,80 € / 1 l",
+       "seller": "aponeo",
+       "available": false
+      },
+      "03519458": {
+       "pzn": "03519458",
+       "family": "03519458",
+       "brand": "Sab simplex",
+       "name": "Sab simplex Kautabletten",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": 585,
+       "strike": null,
+       "base_price": "0,29 € / 1 St",
        "seller": "aponeo",
        "available": false
       }
@@ -1793,7 +2114,7 @@
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
        "own": false,
-       "position": 7,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "03897166",
@@ -1807,7 +2128,7 @@
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 8,
+       "position": 9,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -1821,7 +2142,7 @@
        "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
        "brand": "ADGC",
        "own": false,
-       "position": 14,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "08111187",
@@ -1835,7 +2156,7 @@
        "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
        "brand": "ADGC",
        "own": false,
-       "position": 15,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "19427468",
@@ -1849,7 +2170,7 @@
        "name": "Bitosen®* 20 mg Tabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 31,
+       "position": 32,
        "ad_slots": [],
        "pzns": [
         "18890483",
@@ -1862,7 +2183,7 @@
        "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 34,
+       "position": 35,
        "ad_slots": [],
        "pzns": [
         "01592439",
@@ -1876,7 +2197,7 @@
        "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
        "brand": "Allegra",
        "own": false,
-       "position": 36,
+       "position": 37,
        "ad_slots": [],
        "pzns": [
         "08111563",
@@ -1892,7 +2213,7 @@
        "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
        "own": false,
-       "position": 37,
+       "position": 38,
        "ad_slots": [],
        "pzns": [
         "19240043",
@@ -1905,7 +2226,7 @@
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 40,
+       "position": 41,
        "ad_slots": [],
        "pzns": [
         "18890520",
@@ -1918,7 +2239,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 43,
+       "position": 44,
        "ad_slots": [],
        "pzns": [
         "02246596",
@@ -1933,7 +2254,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
        "brand": "Stada",
        "own": false,
-       "position": 47,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "08108729",
@@ -1947,7 +2268,7 @@
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 54,
+       "position": 55,
        "ad_slots": [],
        "pzns": [
         "15745622",
@@ -1960,7 +2281,7 @@
        "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 58,
+       "position": 59,
        "ad_slots": [],
        "pzns": [
         "02418212",
@@ -1972,7 +2293,7 @@
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
        "own": false,
-       "position": 90,
+       "position": 91,
        "ad_slots": [],
        "pzns": [
         "08115973"
@@ -1983,7 +2304,7 @@
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
        "brand": "Allegra",
        "own": false,
-       "position": 97,
+       "position": 98,
        "ad_slots": [],
        "pzns": [
         "08115974"
@@ -1994,7 +2315,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 99,
+       "position": 100,
        "ad_slots": [],
        "pzns": [
         "08106942"
@@ -2005,7 +2326,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
        "brand": "Stada",
        "own": false,
-       "position": 100,
+       "position": 101,
        "ad_slots": [],
        "pzns": [
         "08106937"
@@ -2016,7 +2337,7 @@
        "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
        "brand": "Allegra",
        "own": false,
-       "position": 103,
+       "position": 104,
        "ad_slots": [],
        "pzns": [
         "08109597"
@@ -2027,7 +2348,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 105,
+       "position": 106,
        "ad_slots": [],
        "pzns": [
         "08106943"
@@ -2925,11 +3246,11 @@
        "family": "08106937",
        "brand": "Stada",
        "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
-       "pack": "1 St",
+       "pack": "100+100 St",
        "form": "Set",
        "price": 5219,
        "strike": 7718,
-       "base_price": "52,19 € / 1 St",
+       "base_price": "0,26 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3956,8 +4277,8 @@
        "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten",
        "pack": "50 St",
        "form": "Filmtabletten",
-       "price": 795,
-       "strike": 1070,
+       "price": 790,
+       "strike": 1189,
        "base_price": "0,16 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -4047,9 +4368,9 @@
        "name": "Levocetirizin STADA 5 mg Filmtabletten",
        "pack": "20 St",
        "form": "Filmtabletten",
-       "price": 599,
+       "price": 649,
        "strike": 942,
-       "base_price": "0,30 € / 1 St",
+       "base_price": "0,32 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -4123,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-02T12:36:41Z"
+ "updated_at": "2026-12-03T08:48:20Z"
 }
