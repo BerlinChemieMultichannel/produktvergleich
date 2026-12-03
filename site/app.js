@@ -70,7 +70,9 @@ function renderKPIs() {
     const bestComp = compPos.length ? Math.min(...compPos) : null;
 
     const foot = el("div", { class: "kpi-foot" });
-    if (rank === 1) foot.append(el("span", { class: "pill good", text: `günstigster von ${all.length}${basis}` }));
+    // Gruppe ohne Vergleichsprodukte: reine Beobachtung, kein Preis-Rang
+    if (!g.compare.length) foot.append(el("span", { class: "pill neutral", text: "kein direkter Wettbewerber" }));
+    else if (rank === 1) foot.append(el("span", { class: "pill good", text: `günstigster von ${all.length}${basis}` }));
     else if (rank > 1) foot.append(el("span", { class: "pill bad", text: `Preis-Rang ${rank} von ${all.length}${basis}` }));
     if (fam?.position != null && bestComp != null) {
       const ahead = fam.position < bestComp;
@@ -133,18 +135,19 @@ function renderGroups() {
 
   for (const g of P().groups) {
     const own = item(g.own);
+    const solo = !g.compare.length;
     const card = el("div", { class: "card" }, el("h3", { text: g.name }));
     const t = el("table");
     t.append(el("thead", {}, el("tr", {},
       el("th", { text: "Produkt" }), el("th", { class: "num", text: "VK" }),
-      el("th", { class: "num", text: "Δ VK" }), el("th", { class: "num", text: "Platz" }))));
+      solo ? null : el("th", { class: "num", text: "Δ VK" }), el("th", { class: "num", text: "Platz" }))));
     const tb = el("tbody");
     [g.own, ...g.compare].forEach((pzn, i) => {
       const it = item(pzn);
       const tr = el("tr", { class: i === 0 ? "own" : "" });
       const key = makeKey(i);
       if (!it) {
-        tr.append(el("td", { class: "name" }, key, `PZN ${pzn}`), el("td", { colspan: "3", class: "muted", text: "nicht in Kategorie gefunden" }));
+        tr.append(el("td", { class: "name" }, key, `PZN ${pzn}`), el("td", { colspan: solo ? "2" : "3", class: "muted", text: "nicht in Kategorie gefunden" }));
         tb.append(tr);
         return;
       }
@@ -160,18 +163,19 @@ function renderGroups() {
       if (fam?.url) nameCell.append(el("a", { href: fam.url, target: "_blank", rel: "noopener", text: shortName(it.name) }));
       else nameCell.append(shortName(it.name));
       nameCell.append(el("div", { class: "muted small", text: [it.pack, it.base_price, "PZN " + pzn].filter(Boolean).join(" · ") }));
-      tr.append(
+      tr.append(...[
         nameCell,
         el("td", { class: "num" },
           it.available ? eur(it.price) : "n. lieferbar",
           it.strike != null ? el("div", { class: "muted small", text: "AVP " + eur(it.strike) }) : null),
-        el("td", { class: "num " + dcls, text: i === 0 ? "" : delta || "–" }),
+        solo ? null : el("td", { class: "num " + dcls, text: i === 0 ? "" : delta || "–" }),
         el("td", { class: "num" }, fam?.position ?? (fam?.ad_slots?.length ? el("span", { class: "badge ad", text: "nur Anzeige" }) : "–")),
-      );
+      ].filter(Boolean));
       tb.append(tr);
     });
     t.append(tb);
     card.append(el("div", { class: "tablewrap", style: "padding:0" }, t));
+    if (solo) card.append(el("p", { class: "muted small solo-note", text: "Kein direkter Wettbewerber – hier werden nur Preis und Platz beobachtet." }));
     wrap.append(card);
   }
 }

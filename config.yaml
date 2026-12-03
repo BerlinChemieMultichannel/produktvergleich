@@ -22,8 +22,8 @@ shops:
 
 # Je Produkt: eigene Kategorie je Shop, eigene Marken-Muster, eigene Vergleichsgruppen.
 # Die erste Gruppe/das erste Produkt ist im Dashboard vorausgewählt.
-# Chart-Farben je Produkt sind für max. 1 + 3 Wettbewerber-PZNs pro Gruppe geprüft
-# (Espumisan: 1 + 2).
+# Chart-Farben je Produkt sind für max. 1 + 3 Wettbewerber-PZNs pro Gruppe geprüft.
+# compare: [] ist erlaubt (reine Beobachtung von Preis und Platz des eigenen Produkts).
 products:
   - id: espumisan
     name: Espumisan
@@ -42,6 +42,10 @@ products:
         pattern: "^Lefax"
       - name: Velgastin
         pattern: "^Velgastin"
+      - name: Sab simplex
+        pattern: "^Sab simplex"
+    # Direkte Mitbewerber laut Fachabteilung (12/2026). Velgastin Kautabletten sind
+    # in keinem der beiden Shops erhältlich und fehlen deshalb.
     groups:
       - id: kautabletten
         name: Kautabletten
@@ -49,14 +53,27 @@ products:
         compare:
           - "02487940"         # Lefax Kautabletten 20 St
           - "02563813"         # Lefax extra Kautabletten 20 St
+          - "03519458"         # Sab simplex Kautabletten 20 St
       - id: gold-perlen
-        name: Gold Perlen / Flüssigkapseln
+        name: Gold Perlen (Medizinprodukte)
         own: "05703858"        # Espumisan Gold Perlen 20 St
         compare:
           - "10537847"         # Lefax intens Flüssigkapseln 20 St
           - "00614943"         # Lefax extra Flüssigkapseln 20 St
+          - "09422553"         # Sab simplex 240 mg Weichkapseln 20 St
+      - id: perlen
+        name: Perlen
+        own: "01320439"        # Espumisan Perlen 50 St
+        compare: []
+      - id: emulsion-30
+        name: Emulsion 30 ml
+        own: "06890466"        # Espumisan Emulsion 30 ml
+        compare:
+          - "02563842"         # Lefax Pump-Liquid 50 ml
+          - "16261257"         # Velgastin Blähungen Suspension 30 ml
+          - "00893334"         # Sab simplex Suspension 30 ml
       - id: emulsion
-        name: Emulsion / flüssig
+        name: Emulsion 250 ml
         own: "01874681"        # Espumisan Emulsion 250 ml
         compare:
           - "02563865"         # Lefax Pump-Liquid 100 ml

@@ -2,7 +2,7 @@
 
 Dashboard für VK-Preise und Kategorie-Position im Vergleich zum Wettbewerb:
 
-- **Espumisan** vs. Lefax und Velgastin, Kategorie „Blähungen & Krämpfe“
+- **Espumisan** vs. Lefax, Velgastin und Sab simplex, Kategorie „Blähungen & Krämpfe“
 - **Bitosen** vs. Allegra, ADGC und Stada, Kategorie „Allergiemittel zum Einnehmen“
 
 Ganz oben im Dashboard wird zwischen den Produkten umgeschaltet; die Seite wechselt dabei in die
@@ -65,7 +65,7 @@ python -m http.server -d _site 8000   # http://localhost:8000
 In `config.yaml` unter `products[].groups` PZNs eintragen/ändern. Alle Produkte der eigenen Marke und
 der Wettbewerber (`own_pattern`, `competitors`) in der Kategorie werden ohnehin erfasst; die Gruppen
 steuern nur die Vergleichskarten und Verlaufscharts. Pro Gruppe höchstens 3 Wettbewerber-PZNs
-(Chart-Farben sind für 4 Serien geprüft).
+(Chart-Farben sind für 4 Serien geprüft). `compare: []` ist erlaubt: Die Karte zeigt dann nur Preis und Platz des eigenen Produkts.
 
 ## Weiteres Produkt ergänzen
 
