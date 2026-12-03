@@ -2058,7 +2058,7 @@
    },
    "shops": {
     "shop-apotheke": {
-     "total": 125,
+     "total": 124,
      "families": {
       "18181918": {
        "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-03T10:01:03Z"
+ "updated_at": "2026-12-03T10:31:03Z"
 }
