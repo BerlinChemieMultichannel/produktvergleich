@@ -84,6 +84,21 @@
     "shop-apotheke": {
      "total": 158,
      "families": {
+      "02563842": {
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "brand": "Lefax",
+       "own": false,
+       "position": null,
+       "ad_slots": [
+        1
+       ],
+       "pzns": [
+        "02563842",
+        "02563865",
+        "08109605"
+       ],
+       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
+      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
@@ -112,24 +127,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
       },
-      "02563842": {
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "brand": "Lefax",
-       "own": false,
-       "position": 8,
-       "ad_slots": [],
-       "pzns": [
-        "02563842",
-        "02563865",
-        "08109605"
-       ],
-       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
-      },
       "00893334": {
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 9,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -143,7 +145,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 13,
+       "position": 12,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -157,7 +159,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 15,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -171,7 +173,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 17,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +185,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +199,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 24,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +211,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +224,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 43,
+       "position": 42,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -234,7 +236,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -247,7 +249,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -261,7 +263,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -274,7 +276,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 50,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -289,7 +291,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -302,7 +304,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 78,
+       "position": 77,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +316,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 150,
+       "position": 149,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -325,6 +327,45 @@
       }
      },
      "items": {
+      "02563842": {
+       "pzn": "02563842",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "50 ml",
+       "form": "Pumplösung",
+       "price": 889,
+       "strike": 1098,
+       "base_price": "177,80 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563865": {
+       "pzn": "02563865",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "100 ml",
+       "form": "Pumplösung",
+       "price": 1719,
+       "strike": 1999,
+       "base_price": "171,90 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08109605": {
+       "pzn": "08109605",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "2x100 ml",
+       "form": "Pumplösung",
+       "price": 3319,
+       "strike": 3998,
+       "base_price": "165,95 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -426,45 +467,6 @@
        "price": 1669,
        "strike": 1849,
        "base_price": "0,33 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563842": {
-       "pzn": "02563842",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "50 ml",
-       "form": "Pumplösung",
-       "price": 889,
-       "strike": 1098,
-       "base_price": "177,80 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563865": {
-       "pzn": "02563865",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "100 ml",
-       "form": "Pumplösung",
-       "price": 1719,
-       "strike": 1999,
-       "base_price": "171,90 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08109605": {
-       "pzn": "08109605",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "2x100 ml",
-       "form": "Pumplösung",
-       "price": 3319,
-       "strike": 3998,
-       "base_price": "165,95 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4446,5 @@
    }
   }
  },
- "updated_at": "2026-12-03T09:09:35Z"
+ "updated_at": "2026-12-03T09:30:51Z"
 }
