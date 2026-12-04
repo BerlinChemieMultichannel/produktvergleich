@@ -88,8 +88,10 @@
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 5,
-       "ad_slots": [],
+       "position": null,
+       "ad_slots": [
+        5
+       ],
        "pzns": [
         "02563813",
         "02563836",
@@ -102,7 +104,7 @@
        "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 5,
        "ad_slots": [],
        "pzns": [
         "08106427",
@@ -116,7 +118,7 @@
        "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
-       "position": 7,
+       "position": 6,
        "ad_slots": [],
        "pzns": [
         "02563842",
@@ -129,7 +131,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -143,7 +145,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 12,
+       "position": 11,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -157,7 +159,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 14,
+       "position": 13,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -171,7 +173,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 16,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +185,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +199,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 24,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +211,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +224,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 43,
+       "position": 42,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -234,7 +236,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -247,7 +249,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -261,7 +263,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -274,7 +276,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 50,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -289,7 +291,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -302,7 +304,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 78,
+       "position": 77,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +316,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 150,
+       "position": 149,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -2060,6 +2062,23 @@
     "shop-apotheke": {
      "total": 125,
      "families": {
+      "02246596": {
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "brand": "Stada",
+       "own": false,
+       "position": 45,
+       "ad_slots": [
+        1
+       ],
+       "pzns": [
+        "02246596",
+        "02246604",
+        "02246610",
+        "02246627",
+        "08108731"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2246627/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
+      },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
        "brand": "ADGC",
@@ -2090,22 +2109,19 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "02246596": {
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+      "02418212": {
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 45,
+       "position": 60,
        "ad_slots": [
         5
        ],
        "pzns": [
-        "02246596",
-        "02246604",
-        "02246610",
-        "02246627",
-        "08108731"
+        "02418212",
+        "08140804"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2246627/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
       },
       "18181918": {
        "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
@@ -2275,18 +2291,6 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
       },
-      "02418212": {
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "brand": "Stada",
-       "own": false,
-       "position": 60,
-       "ad_slots": [],
-       "pzns": [
-        "02418212",
-        "08140804"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
-      },
       "08115973": {
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
@@ -2355,6 +2359,71 @@
       }
      },
      "items": {
+      "02246596": {
+       "pzn": "02246596",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "7 St",
+       "form": "Filmtabletten",
+       "price": 259,
+       "strike": 413,
+       "base_price": "0,37 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246604": {
+       "pzn": "02246604",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 649,
+       "strike": 984,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246610": {
+       "pzn": "02246610",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1559,
+       "strike": 2188,
+       "base_price": "0,31 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246627": {
+       "pzn": "02246627",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 2889,
+       "strike": 4058,
+       "base_price": "0,29 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108731": {
+       "pzn": "08108731",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": 5749,
+       "strike": 8116,
+       "base_price": "0,29 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "02662745": {
        "pzn": "02662745",
        "family": "02662745",
@@ -2485,68 +2554,29 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "02246596": {
-       "pzn": "02246596",
-       "family": "02246596",
+      "02418212": {
+       "pzn": "02418212",
+       "family": "02418212",
        "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "7 St",
-       "form": "Filmtabletten",
-       "price": 259,
-       "strike": 413,
-       "base_price": "0,37 € / 1 St",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 839,
+       "strike": 1395,
+       "base_price": "55,93 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "02246604": {
-       "pzn": "02246604",
-       "family": "02246596",
+      "08140804": {
+       "pzn": "08140804",
+       "family": "02418212",
        "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 649,
-       "strike": 984,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246610": {
-       "pzn": "02246610",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1559,
-       "strike": 2188,
-       "base_price": "0,31 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246627": {
-       "pzn": "02246627",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 2889,
-       "strike": 4058,
-       "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108731": {
-       "pzn": "08108731",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 5749,
-       "strike": 8116,
-       "base_price": "0,29 € / 1 St",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "2x150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 1619,
+       "strike": 2790,
+       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3171,32 +3201,6 @@
        "price": 2889,
        "strike": 4465,
        "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02418212": {
-       "pzn": "02418212",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 839,
-       "strike": 1395,
-       "base_price": "55,93 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08140804": {
-       "pzn": "08140804",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "2x150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 1619,
-       "strike": 2790,
-       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4446,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T17:30:50Z"
+ "updated_at": "2026-12-04T17:52:52Z"
 }
