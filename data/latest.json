@@ -88,7 +88,7 @@
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 5,
+       "position": 6,
        "ad_slots": [],
        "pzns": [
         "02563813",
@@ -102,7 +102,7 @@
        "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "08106427",
@@ -116,7 +116,7 @@
        "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
-       "position": 7,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "02563842",
@@ -129,7 +129,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 8,
+       "position": 9,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -143,7 +143,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 12,
+       "position": 13,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -157,7 +157,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 14,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -171,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 16,
+       "position": 17,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 24,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 24,
+       "position": 25,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 28,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +222,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 43,
+       "position": 44,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -234,7 +234,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -247,7 +247,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -261,7 +261,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -274,7 +274,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 50,
+       "position": 51,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -289,7 +289,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 63,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -302,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 78,
+       "position": 79,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 150,
+       "position": 151,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T22:30:52Z"
+ "updated_at": "2026-12-04T23:30:51Z"
 }
