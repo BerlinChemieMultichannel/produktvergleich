@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-04T13:01:02Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563813",
+  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+  "old": 5,
+  "new": 6,
+  "text": "Platz 5 → 6"
+ },
+ {
+  "ts": "2026-12-04T13:01:02Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537847",
+  "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+  "old": 6,
+  "new": null,
+  "text": "Platz 6 → –"
+ },
+ {
   "ts": "2026-12-04T12:30:50Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11973,30 +11997,6 @@
   "old": 46,
   "new": 48,
   "text": "Platz 46 → 48",
-  "product": "espumisan"
- },
- {
-  "ts": "2026-12-02T09:04:13Z",
-  "shop": "shop-apotheke",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "00614943",
-  "name": "Lefax® extra Flüssigkapseln",
-  "old": 45,
-  "new": 47,
-  "text": "Platz 45 → 47",
-  "product": "espumisan"
- },
- {
-  "ts": "2026-12-02T09:04:13Z",
-  "shop": "shop-apotheke",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "09013180",
-  "name": "Lefax® extra Lemon Fresh",
-  "old": 41,
-  "new": 43,
-  "text": "Platz 41 → 43",
   "product": "espumisan"
  }
 ]
