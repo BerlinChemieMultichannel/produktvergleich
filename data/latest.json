@@ -84,27 +84,11 @@
     "shop-apotheke": {
      "total": 158,
      "families": {
-      "10537847": {
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "brand": "Lefax",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        1
-       ],
-       "pzns": [
-        "08106427",
-        "08113000",
-        "10537847",
-        "10537853"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
-      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 5,
        "ad_slots": [],
        "pzns": [
         "02563813",
@@ -113,6 +97,20 @@
         "08114221"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2563836/lefax-extra-kautabletten.htm"
+      },
+      "10537847": {
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "brand": "Lefax",
+       "own": false,
+       "position": 6,
+       "ad_slots": [],
+       "pzns": [
+        "08106427",
+        "08113000",
+        "10537847",
+        "10537853"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
       },
       "02563842": {
        "name": "Lefax® Pump-Liquid gegen Blähungen",
@@ -185,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 22,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -199,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 23,
+       "position": 24,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -211,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 26,
+       "position": 27,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -224,7 +222,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 42,
+       "position": 43,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -236,7 +234,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 46,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -249,7 +247,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 47,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -263,7 +261,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -276,7 +274,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 49,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -291,7 +289,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 61,
+       "position": 62,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -304,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 77,
+       "position": 78,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -316,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 149,
+       "position": 150,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -327,58 +325,6 @@
       }
      },
      "items": {
-      "08106427": {
-       "pzn": "08106427",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "2x50 St",
-       "form": "Weichkapseln",
-       "price": 3229,
-       "strike": 3698,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08113000": {
-       "pzn": "08113000",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "3x50 St",
-       "form": "Weichkapseln",
-       "price": 4749,
-       "strike": 5547,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537847": {
-       "pzn": "10537847",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "20 St",
-       "form": "Weichkapseln",
-       "price": 769,
-       "strike": 919,
-       "base_price": "0,38 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537853": {
-       "pzn": "10537853",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "50 St",
-       "form": "Weichkapseln",
-       "price": 1669,
-       "strike": 1849,
-       "base_price": "0,33 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -428,6 +374,58 @@
        "price": 3949,
        "strike": 4944,
        "base_price": "0,26 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08106427": {
+       "pzn": "08106427",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "2x50 St",
+       "form": "Weichkapseln",
+       "price": 3229,
+       "strike": 3698,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08113000": {
+       "pzn": "08113000",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "3x50 St",
+       "form": "Weichkapseln",
+       "price": 4749,
+       "strike": 5547,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537847": {
+       "pzn": "10537847",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 769,
+       "strike": 919,
+       "base_price": "0,38 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537853": {
+       "pzn": "10537853",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "50 St",
+       "form": "Weichkapseln",
+       "price": 1669,
+       "strike": 1849,
+       "base_price": "0,33 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2110,11 +2108,29 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
+      "18878890": {
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "brand": "Allegra",
+       "own": false,
+       "position": 37,
+       "ad_slots": [
+        5
+       ],
+       "pzns": [
+        "08111563",
+        "08111564",
+        "08111565",
+        "08111566",
+        "18878890",
+        "18878909"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
+      },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
        "own": false,
-       "position": 7,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "03897166",
@@ -2128,7 +2144,7 @@
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 8,
+       "position": 9,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -2142,7 +2158,7 @@
        "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
        "brand": "ADGC",
        "own": false,
-       "position": 14,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "08111187",
@@ -2156,7 +2172,7 @@
        "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
        "brand": "ADGC",
        "own": false,
-       "position": 15,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "19427468",
@@ -2170,7 +2186,7 @@
        "name": "Bitosen®* 20 mg Tabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 31,
+       "position": 32,
        "ad_slots": [],
        "pzns": [
         "18890483",
@@ -2183,7 +2199,7 @@
        "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 34,
+       "position": 35,
        "ad_slots": [],
        "pzns": [
         "01592439",
@@ -2193,27 +2209,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
       },
-      "18878890": {
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "brand": "Allegra",
-       "own": false,
-       "position": 36,
-       "ad_slots": [],
-       "pzns": [
-        "08111563",
-        "08111564",
-        "08111565",
-        "08111566",
-        "18878890",
-        "18878909"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
-      },
       "19240043": {
        "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
        "own": false,
-       "position": 37,
+       "position": 38,
        "ad_slots": [],
        "pzns": [
         "19240043",
@@ -2226,7 +2226,7 @@
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 40,
+       "position": 41,
        "ad_slots": [],
        "pzns": [
         "18890520",
@@ -2239,7 +2239,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 43,
+       "position": 44,
        "ad_slots": [],
        "pzns": [
         "02246596",
@@ -2254,7 +2254,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
        "brand": "Stada",
        "own": false,
-       "position": 47,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "08108729",
@@ -2268,7 +2268,7 @@
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 54,
+       "position": 55,
        "ad_slots": [],
        "pzns": [
         "15745622",
@@ -2281,7 +2281,7 @@
        "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 58,
+       "position": 59,
        "ad_slots": [],
        "pzns": [
         "02418212",
@@ -2293,7 +2293,7 @@
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
        "own": false,
-       "position": 90,
+       "position": 91,
        "ad_slots": [],
        "pzns": [
         "08115973"
@@ -2304,7 +2304,7 @@
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
        "brand": "Allegra",
        "own": false,
-       "position": 97,
+       "position": 98,
        "ad_slots": [],
        "pzns": [
         "08115974"
@@ -2315,7 +2315,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 99,
+       "position": 100,
        "ad_slots": [],
        "pzns": [
         "08106942"
@@ -2326,7 +2326,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
        "brand": "Stada",
        "own": false,
-       "position": 100,
+       "position": 101,
        "ad_slots": [],
        "pzns": [
         "08106937"
@@ -2337,7 +2337,7 @@
        "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
        "brand": "Allegra",
        "own": false,
-       "position": 103,
+       "position": 104,
        "ad_slots": [],
        "pzns": [
         "08109597"
@@ -2348,7 +2348,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 105,
+       "position": 106,
        "ad_slots": [],
        "pzns": [
         "08106943"
@@ -2562,6 +2562,84 @@
        "price": 1139,
        "strike": 1499,
        "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111563": {
+       "pzn": "08111563",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "2x20 St",
+       "form": "Schmelztabletten",
+       "price": 2379,
+       "strike": 3098,
+       "base_price": "0,59 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111564": {
+       "pzn": "08111564",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "3x20 St",
+       "form": "Schmelztabletten",
+       "price": 3499,
+       "strike": 4647,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111565": {
+       "pzn": "08111565",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "4x20 St",
+       "form": "Schmelztabletten",
+       "price": 4579,
+       "strike": 6196,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111566": {
+       "pzn": "08111566",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "5x20 St",
+       "form": "Schmelztabletten",
+       "price": 5659,
+       "strike": 7745,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878890": {
+       "pzn": "18878890",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "6 St",
+       "form": "Schmelztabletten",
+       "price": 449,
+       "strike": 631,
+       "base_price": "0,75 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878909": {
+       "pzn": "18878909",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "20 St",
+       "form": "Schmelztabletten",
+       "price": 1229,
+       "strike": 1549,
+       "base_price": "0,61 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2861,84 +2939,6 @@
        "price": 4779,
        "strike": 7894,
        "base_price": "0,24 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111563": {
-       "pzn": "08111563",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "2x20 St",
-       "form": "Schmelztabletten",
-       "price": 2379,
-       "strike": 3098,
-       "base_price": "0,59 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111564": {
-       "pzn": "08111564",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "3x20 St",
-       "form": "Schmelztabletten",
-       "price": 3499,
-       "strike": 4647,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111565": {
-       "pzn": "08111565",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "4x20 St",
-       "form": "Schmelztabletten",
-       "price": 4579,
-       "strike": 6196,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111566": {
-       "pzn": "08111566",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "5x20 St",
-       "form": "Schmelztabletten",
-       "price": 5659,
-       "strike": 7745,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878890": {
-       "pzn": "18878890",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "6 St",
-       "form": "Schmelztabletten",
-       "price": 449,
-       "strike": 631,
-       "base_price": "0,75 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878909": {
-       "pzn": "18878909",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "20 St",
-       "form": "Schmelztabletten",
-       "price": 1229,
-       "strike": 1549,
-       "base_price": "0,61 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T13:01:02Z"
+ "updated_at": "2026-12-04T13:30:51Z"
 }
