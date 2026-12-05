@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-05T20:30:49Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563813",
+  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+  "old": null,
+  "new": 5,
+  "text": "Platz – → 5"
+ },
+ {
   "ts": "2026-12-05T20:00:58Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 8,
   "new": 9,
   "text": "Platz 8 → 9"
- },
- {
-  "ts": "2026-12-04T15:01:15Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "03897166",
-  "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
-  "old": 7,
-  "new": 8,
-  "text": "Platz 7 → 8"
  }
 ]
