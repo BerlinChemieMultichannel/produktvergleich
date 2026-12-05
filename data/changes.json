@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-05T20:00:58Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563813",
+  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+  "old": 5,
+  "new": null,
+  "text": "Platz 5 → –"
+ },
+ {
   "ts": "2026-12-05T19:00:53Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11986,17 +11998,5 @@
   "old": 7,
   "new": 8,
   "text": "Platz 7 → 8"
- },
- {
-  "ts": "2026-12-04T15:01:15Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02246596",
-  "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-  "old": 43,
-  "new": 44,
-  "text": "Platz 43 → 44"
  }
 ]
