@@ -84,6 +84,38 @@
     "shop-apotheke": {
      "total": 158,
      "families": {
+      "10537847": {
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "brand": "Lefax",
+       "own": false,
+       "position": null,
+       "ad_slots": [
+        1
+       ],
+       "pzns": [
+        "08106427",
+        "08113000",
+        "10537847",
+        "10537853"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
+      },
+      "02487940": {
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "brand": "Lefax",
+       "own": false,
+       "position": null,
+       "ad_slots": [
+        7
+       ],
+       "pzns": [
+        "00622109",
+        "02487928",
+        "02487940",
+        "08111772"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/622109/lefax-kautabletten-gegen-blaehungen.htm"
+      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
@@ -98,25 +130,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2563836/lefax-extra-kautabletten.htm"
       },
-      "10537847": {
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "brand": "Lefax",
-       "own": false,
-       "position": 7,
-       "ad_slots": [],
-       "pzns": [
-        "08106427",
-        "08113000",
-        "10537847",
-        "10537853"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
-      },
       "02563842": {
        "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "02563842",
@@ -129,7 +147,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 9,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -139,25 +157,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/893334/sab-simplex.htm"
       },
-      "02487940": {
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "brand": "Lefax",
-       "own": false,
-       "position": 13,
-       "ad_slots": [],
-       "pzns": [
-        "00622109",
-        "02487928",
-        "02487940",
-        "08111772"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2487940/lefax-kautabletten-gegen-blaehungen.htm"
-      },
       "10537876": {
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 15,
+       "position": 13,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -171,7 +175,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 17,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +187,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +201,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 24,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +213,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +226,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 43,
+       "position": 42,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -234,7 +238,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -247,7 +251,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -261,7 +265,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -274,7 +278,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 50,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -289,7 +293,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -302,7 +306,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 78,
+       "position": 77,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +318,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 150,
+       "position": 149,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -325,58 +329,6 @@
       }
      },
      "items": {
-      "02563813": {
-       "pzn": "02563813",
-       "family": "02563813",
-       "brand": "Lefax",
-       "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
-       "pack": "20 St",
-       "form": "Kautabletten",
-       "price": 639,
-       "strike": 819,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563836": {
-       "pzn": "02563836",
-       "family": "02563813",
-       "brand": "Lefax",
-       "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
-       "pack": "50 St",
-       "form": "Kautabletten",
-       "price": 1389,
-       "strike": 1648,
-       "base_price": "0,28 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111771": {
-       "pzn": "08111771",
-       "family": "02563813",
-       "brand": "Lefax",
-       "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
-       "pack": "2x50 St",
-       "form": "Kautabletten",
-       "price": 2689,
-       "strike": 3296,
-       "base_price": "0,27 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08114221": {
-       "pzn": "08114221",
-       "family": "02563813",
-       "brand": "Lefax",
-       "name": "Lefax® extra Kautabletten",
-       "pack": "3x50 St",
-       "form": "Kautabletten",
-       "price": 3949,
-       "strike": 4944,
-       "base_price": "0,26 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "08106427": {
        "pzn": "08106427",
        "family": "10537847",
@@ -426,6 +378,110 @@
        "price": 1669,
        "strike": 1849,
        "base_price": "0,33 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "00622109": {
+       "pzn": "00622109",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "100 St",
+       "form": "Kautabletten",
+       "price": 2199,
+       "strike": 2599,
+       "base_price": "0,22 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02487928": {
+       "pzn": "02487928",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": 1219,
+       "strike": 1549,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02487940": {
+       "pzn": "02487940",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": 499,
+       "strike": 769,
+       "base_price": "0,25 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111772": {
+       "pzn": "08111772",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "2x100 St",
+       "form": "Kautabletten",
+       "price": 4249,
+       "strike": 5198,
+       "base_price": "0,21 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563813": {
+       "pzn": "02563813",
+       "family": "02563813",
+       "brand": "Lefax",
+       "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": 639,
+       "strike": 819,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563836": {
+       "pzn": "02563836",
+       "family": "02563813",
+       "brand": "Lefax",
+       "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": 1389,
+       "strike": 1648,
+       "base_price": "0,28 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111771": {
+       "pzn": "08111771",
+       "family": "02563813",
+       "brand": "Lefax",
+       "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+       "pack": "2x50 St",
+       "form": "Kautabletten",
+       "price": 2689,
+       "strike": 3296,
+       "base_price": "0,27 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08114221": {
+       "pzn": "08114221",
+       "family": "02563813",
+       "brand": "Lefax",
+       "name": "Lefax® extra Kautabletten",
+       "pack": "3x50 St",
+       "form": "Kautabletten",
+       "price": 3949,
+       "strike": 4944,
+       "base_price": "0,26 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -517,58 +573,6 @@
        "price": 2789,
        "strike": 2906,
        "base_price": "278,90 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "00622109": {
-       "pzn": "00622109",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "100 St",
-       "form": "Kautabletten",
-       "price": 2199,
-       "strike": 2599,
-       "base_price": "0,22 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02487928": {
-       "pzn": "02487928",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "50 St",
-       "form": "Kautabletten",
-       "price": 1219,
-       "strike": 1549,
-       "base_price": "0,24 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02487940": {
-       "pzn": "02487940",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "20 St",
-       "form": "Kautabletten",
-       "price": 499,
-       "strike": 769,
-       "base_price": "0,25 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111772": {
-       "pzn": "08111772",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "2x100 St",
-       "form": "Kautabletten",
-       "price": 4249,
-       "strike": 5198,
-       "base_price": "0,21 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4446,5 @@
    }
   }
  },
- "updated_at": "2026-12-05T10:00:55Z"
+ "updated_at": "2026-12-05T10:30:48Z"
 }
