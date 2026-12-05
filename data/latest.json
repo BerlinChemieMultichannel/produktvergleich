@@ -84,22 +84,6 @@
     "shop-apotheke": {
      "total": 158,
      "families": {
-      "02487940": {
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "brand": "Lefax",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        7
-       ],
-       "pzns": [
-        "00622109",
-        "02487928",
-        "02487940",
-        "08111772"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/622109/lefax-kautabletten-gegen-blaehungen.htm"
-      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
@@ -155,11 +139,25 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/893334/sab-simplex.htm"
       },
+      "02487940": {
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "brand": "Lefax",
+       "own": false,
+       "position": 13,
+       "ad_slots": [],
+       "pzns": [
+        "00622109",
+        "02487928",
+        "02487940",
+        "08111772"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2487940/lefax-kautabletten-gegen-blaehungen.htm"
+      },
       "10537876": {
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 14,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -173,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 16,
+       "position": 17,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -185,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 24,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -199,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 24,
+       "position": 25,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -211,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 28,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -224,7 +222,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 42,
+       "position": 44,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -236,7 +234,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 46,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -249,7 +247,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 47,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -263,7 +261,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -276,7 +274,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 49,
+       "position": 51,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -291,7 +289,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 61,
+       "position": 63,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -304,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 77,
+       "position": 79,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -316,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 149,
+       "position": 151,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -327,58 +325,6 @@
       }
      },
      "items": {
-      "00622109": {
-       "pzn": "00622109",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "100 St",
-       "form": "Kautabletten",
-       "price": 2199,
-       "strike": 2599,
-       "base_price": "0,22 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02487928": {
-       "pzn": "02487928",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "50 St",
-       "form": "Kautabletten",
-       "price": 1219,
-       "strike": 1549,
-       "base_price": "0,24 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02487940": {
-       "pzn": "02487940",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "20 St",
-       "form": "Kautabletten",
-       "price": 499,
-       "strike": 769,
-       "base_price": "0,25 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111772": {
-       "pzn": "08111772",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "2x100 St",
-       "form": "Kautabletten",
-       "price": 4249,
-       "strike": 5198,
-       "base_price": "0,21 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -571,6 +517,58 @@
        "price": 2789,
        "strike": 2906,
        "base_price": "278,90 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "00622109": {
+       "pzn": "00622109",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "100 St",
+       "form": "Kautabletten",
+       "price": 2199,
+       "strike": 2599,
+       "base_price": "0,22 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02487928": {
+       "pzn": "02487928",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": 1219,
+       "strike": 1549,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02487940": {
+       "pzn": "02487940",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": 499,
+       "strike": 769,
+       "base_price": "0,25 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111772": {
+       "pzn": "08111772",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "2x100 St",
+       "form": "Kautabletten",
+       "price": 4249,
+       "strike": 5198,
+       "base_price": "0,21 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2110,37 +2108,20 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "02418212": {
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+      "19240043": {
+       "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
        "own": false,
-       "position": 59,
-       "ad_slots": [
-        5
-       ],
-       "pzns": [
-        "02418212",
-        "08140804"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
-      },
-      "18878890": {
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "brand": "Allegra",
-       "own": false,
-       "position": 37,
+       "position": 38,
        "ad_slots": [
         7
        ],
        "pzns": [
-        "08111563",
-        "08111564",
-        "08111565",
-        "08111566",
-        "18878890",
-        "18878909"
+        "19240043",
+        "19240066",
+        "19240072"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/19240072/bilastin-stada-20-mg-tabletten.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
@@ -2225,18 +2206,21 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
       },
-      "19240043": {
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "brand": "Stada",
+      "18878890": {
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "brand": "Allegra",
        "own": false,
-       "position": 38,
+       "position": 37,
        "ad_slots": [],
        "pzns": [
-        "19240043",
-        "19240066",
-        "19240072"
+        "08111563",
+        "08111564",
+        "08111565",
+        "08111566",
+        "18878890",
+        "18878909"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/19240072/bilastin-stada-20-mg-tabletten.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
       },
       "18890520": {
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
@@ -2292,6 +2276,18 @@
         "15745645"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
+      },
+      "02418212": {
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "brand": "Stada",
+       "own": false,
+       "position": 59,
+       "ad_slots": [],
+       "pzns": [
+        "02418212",
+        "08140804"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
       },
       "08115973": {
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
@@ -2569,107 +2565,42 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "02418212": {
-       "pzn": "02418212",
-       "family": "02418212",
+      "19240043": {
+       "pzn": "19240043",
+       "family": "19240043",
        "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 839,
-       "strike": 1395,
-       "base_price": "55,93 € / 1 l",
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "pack": "10 St",
+       "form": "Tabletten",
+       "price": 439,
+       "strike": 596,
+       "base_price": "0,44 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "08140804": {
-       "pzn": "08140804",
-       "family": "02418212",
+      "19240066": {
+       "pzn": "19240066",
+       "family": "19240043",
        "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "2x150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 1619,
-       "strike": 2790,
-       "base_price": "53,97 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111563": {
-       "pzn": "08111563",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "2x20 St",
-       "form": "Schmelztabletten",
-       "price": 2379,
-       "strike": 3098,
-       "base_price": "0,59 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111564": {
-       "pzn": "08111564",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "3x20 St",
-       "form": "Schmelztabletten",
-       "price": 3499,
-       "strike": 4647,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111565": {
-       "pzn": "08111565",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "4x20 St",
-       "form": "Schmelztabletten",
-       "price": 4579,
-       "strike": 6196,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111566": {
-       "pzn": "08111566",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "5x20 St",
-       "form": "Schmelztabletten",
-       "price": 5659,
-       "strike": 7745,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878890": {
-       "pzn": "18878890",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "6 St",
-       "form": "Schmelztabletten",
-       "price": 449,
-       "strike": 631,
-       "base_price": "0,75 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878909": {
-       "pzn": "18878909",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "name": "Bilastin STADA® 20 mg Tabletten",
        "pack": "20 St",
-       "form": "Schmelztabletten",
-       "price": 1229,
-       "strike": 1549,
-       "base_price": "0,61 € / 1 St",
+       "form": "Tabletten",
+       "price": 819,
+       "strike": 1069,
+       "base_price": "0,41 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19240072": {
+       "pzn": "19240072",
+       "family": "19240043",
+       "brand": "Stada",
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1739,
+       "strike": 2437,
+       "base_price": "0,35 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2972,42 +2903,81 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "19240043": {
-       "pzn": "19240043",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "10 St",
-       "form": "Tabletten",
-       "price": 439,
-       "strike": 596,
-       "base_price": "0,44 € / 1 St",
+      "08111563": {
+       "pzn": "08111563",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "2x20 St",
+       "form": "Schmelztabletten",
+       "price": 2379,
+       "strike": 3098,
+       "base_price": "0,59 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "19240066": {
-       "pzn": "19240066",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
+      "08111564": {
+       "pzn": "08111564",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "3x20 St",
+       "form": "Schmelztabletten",
+       "price": 3499,
+       "strike": 4647,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111565": {
+       "pzn": "08111565",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "4x20 St",
+       "form": "Schmelztabletten",
+       "price": 4579,
+       "strike": 6196,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111566": {
+       "pzn": "08111566",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "5x20 St",
+       "form": "Schmelztabletten",
+       "price": 5659,
+       "strike": 7745,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878890": {
+       "pzn": "18878890",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "6 St",
+       "form": "Schmelztabletten",
+       "price": 449,
+       "strike": 631,
+       "base_price": "0,75 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878909": {
+       "pzn": "18878909",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
        "pack": "20 St",
-       "form": "Tabletten",
-       "price": 819,
-       "strike": 1069,
-       "base_price": "0,41 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240072": {
-       "pzn": "19240072",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 1739,
-       "strike": 2437,
-       "base_price": "0,35 € / 1 St",
+       "form": "Schmelztabletten",
+       "price": 1229,
+       "strike": 1549,
+       "base_price": "0,61 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3203,6 +3173,32 @@
        "price": 2889,
        "strike": 4465,
        "base_price": "0,29 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02418212": {
+       "pzn": "02418212",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 839,
+       "strike": 1395,
+       "base_price": "55,93 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08140804": {
+       "pzn": "08140804",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "2x150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 1619,
+       "strike": 2790,
+       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4448,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-05T05:30:46Z"
+ "updated_at": "2026-12-05T06:00:55Z"
 }
