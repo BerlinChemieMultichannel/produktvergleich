@@ -98,21 +98,6 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2563836/lefax-extra-kautabletten.htm"
       },
-      "02563842": {
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "brand": "Lefax",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        7
-       ],
-       "pzns": [
-        "02563842",
-        "02563865",
-        "08109605"
-       ],
-       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
-      },
       "10537847": {
        "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
@@ -127,11 +112,24 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
       },
+      "02563842": {
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "brand": "Lefax",
+       "own": false,
+       "position": 7,
+       "ad_slots": [],
+       "pzns": [
+        "02563842",
+        "02563865",
+        "08109605"
+       ],
+       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
+      },
       "00893334": {
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 7,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -145,7 +143,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 11,
+       "position": 12,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -159,7 +157,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 13,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -173,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 15,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -185,7 +183,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 20,
+       "position": 21,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -198,7 +196,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 24,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -212,7 +210,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 24,
+       "position": 25,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -224,7 +222,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 28,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -237,7 +235,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 43,
+       "position": 44,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -249,7 +247,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -262,7 +260,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -276,7 +274,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 49,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -291,7 +289,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 61,
+       "position": 62,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -304,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 77,
+       "position": 78,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -316,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 149,
+       "position": 150,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -379,45 +377,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "02563842": {
-       "pzn": "02563842",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "50 ml",
-       "form": "Pumplösung",
-       "price": 889,
-       "strike": 1098,
-       "base_price": "177,80 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563865": {
-       "pzn": "02563865",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "100 ml",
-       "form": "Pumplösung",
-       "price": 1719,
-       "strike": 1999,
-       "base_price": "171,90 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08109605": {
-       "pzn": "08109605",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "2x100 ml",
-       "form": "Pumplösung",
-       "price": 3319,
-       "strike": 3998,
-       "base_price": "165,95 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "08106427": {
        "pzn": "08106427",
        "family": "10537847",
@@ -467,6 +426,45 @@
        "price": 1669,
        "strike": 1849,
        "base_price": "0,33 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563842": {
+       "pzn": "02563842",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "50 ml",
+       "form": "Pumplösung",
+       "price": 889,
+       "strike": 1098,
+       "base_price": "177,80 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563865": {
+       "pzn": "02563865",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "100 ml",
+       "form": "Pumplösung",
+       "price": 1719,
+       "strike": 1999,
+       "base_price": "171,90 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08109605": {
+       "pzn": "08109605",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "2x100 ml",
+       "form": "Pumplösung",
+       "price": 3319,
+       "strike": 3998,
+       "base_price": "165,95 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2110,26 +2108,11 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "19240043": {
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "brand": "Stada",
-       "own": false,
-       "position": 38,
-       "ad_slots": [
-        5
-       ],
-       "pzns": [
-        "19240043",
-        "19240066",
-        "19240072"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/19240066/bilastin-stada-20-mg-tabletten.htm"
-      },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "03897166",
@@ -2143,7 +2126,7 @@
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 9,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -2157,7 +2140,7 @@
        "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
        "brand": "ADGC",
        "own": false,
-       "position": 15,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "08111187",
@@ -2171,7 +2154,7 @@
        "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
        "brand": "ADGC",
        "own": false,
-       "position": 16,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "19427468",
@@ -2185,7 +2168,7 @@
        "name": "Bitosen®* 20 mg Tabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 32,
+       "position": 31,
        "ad_slots": [],
        "pzns": [
         "18890483",
@@ -2198,7 +2181,7 @@
        "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 35,
+       "position": 34,
        "ad_slots": [],
        "pzns": [
         "01592439",
@@ -2212,7 +2195,7 @@
        "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
        "brand": "Allegra",
        "own": false,
-       "position": 37,
+       "position": 36,
        "ad_slots": [],
        "pzns": [
         "08111563",
@@ -2224,11 +2207,24 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
       },
+      "19240043": {
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "brand": "Stada",
+       "own": false,
+       "position": 37,
+       "ad_slots": [],
+       "pzns": [
+        "19240043",
+        "19240066",
+        "19240072"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/19240072/bilastin-stada-20-mg-tabletten.htm"
+      },
       "18890520": {
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 41,
+       "position": 40,
        "ad_slots": [],
        "pzns": [
         "18890520",
@@ -2241,7 +2237,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 44,
+       "position": 43,
        "ad_slots": [],
        "pzns": [
         "02246596",
@@ -2256,7 +2252,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
        "brand": "Stada",
        "own": false,
-       "position": 48,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "08108729",
@@ -2270,7 +2266,7 @@
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 55,
+       "position": 54,
        "ad_slots": [],
        "pzns": [
         "15745622",
@@ -2283,7 +2279,7 @@
        "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 59,
+       "position": 58,
        "ad_slots": [],
        "pzns": [
         "02418212",
@@ -2295,7 +2291,7 @@
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
        "own": false,
-       "position": 91,
+       "position": 90,
        "ad_slots": [],
        "pzns": [
         "08115973"
@@ -2306,7 +2302,7 @@
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
        "brand": "Allegra",
        "own": false,
-       "position": 98,
+       "position": 97,
        "ad_slots": [],
        "pzns": [
         "08115974"
@@ -2317,7 +2313,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 100,
+       "position": 99,
        "ad_slots": [],
        "pzns": [
         "08106942"
@@ -2328,7 +2324,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
        "brand": "Stada",
        "own": false,
-       "position": 101,
+       "position": 100,
        "ad_slots": [],
        "pzns": [
         "08106937"
@@ -2339,7 +2335,7 @@
        "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
        "brand": "Allegra",
        "own": false,
-       "position": 104,
+       "position": 103,
        "ad_slots": [],
        "pzns": [
         "08109597"
@@ -2350,7 +2346,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 106,
+       "position": 105,
        "ad_slots": [],
        "pzns": [
         "08106943"
@@ -2564,45 +2560,6 @@
        "price": 1139,
        "strike": 1499,
        "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240043": {
-       "pzn": "19240043",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "10 St",
-       "form": "Tabletten",
-       "price": 439,
-       "strike": 596,
-       "base_price": "0,44 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240066": {
-       "pzn": "19240066",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 819,
-       "strike": 1069,
-       "base_price": "0,41 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240072": {
-       "pzn": "19240072",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 1739,
-       "strike": 2437,
-       "base_price": "0,35 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2980,6 +2937,45 @@
        "price": 1229,
        "strike": 1549,
        "base_price": "0,61 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19240043": {
+       "pzn": "19240043",
+       "family": "19240043",
+       "brand": "Stada",
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "pack": "10 St",
+       "form": "Tabletten",
+       "price": 439,
+       "strike": 596,
+       "base_price": "0,44 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19240066": {
+       "pzn": "19240066",
+       "family": "19240043",
+       "brand": "Stada",
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 819,
+       "strike": 1069,
+       "base_price": "0,41 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19240072": {
+       "pzn": "19240072",
+       "family": "19240043",
+       "brand": "Stada",
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1739,
+       "strike": 2437,
+       "base_price": "0,35 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4446,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-06T12:00:55Z"
+ "updated_at": "2026-12-06T12:31:00Z"
 }
