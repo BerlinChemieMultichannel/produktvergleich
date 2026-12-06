@@ -183,7 +183,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 20,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -196,7 +196,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 25,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -210,7 +210,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 24,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -222,7 +222,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 29,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -235,7 +235,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 43,
+       "position": 45,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -247,7 +247,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -260,7 +260,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 48,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -274,7 +274,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 49,
+       "position": 51,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -289,7 +289,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 61,
+       "position": 63,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -302,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 77,
+       "position": 79,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 149,
+       "position": 151,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -2108,21 +2108,20 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "01592439": {
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+      "19240043": {
+       "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
        "own": false,
-       "position": 35,
+       "position": 38,
        "ad_slots": [
         5
        ],
        "pzns": [
-        "01592439",
-        "01592451",
-        "01592474",
-        "08108718"
+        "19240043",
+        "19240066",
+        "19240072"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/1592451/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/19240072/bilastin-stada-20-mg-tabletten.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
@@ -2193,6 +2192,20 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18890514/bitosen-20-mg-tabletten.htm"
       },
+      "01592439": {
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "brand": "Stada",
+       "own": false,
+       "position": 35,
+       "ad_slots": [],
+       "pzns": [
+        "01592439",
+        "01592451",
+        "01592474",
+        "08108718"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
+      },
       "18878890": {
        "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
        "brand": "Allegra",
@@ -2208,19 +2221,6 @@
         "18878909"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
-      },
-      "19240043": {
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "brand": "Stada",
-       "own": false,
-       "position": 38,
-       "ad_slots": [],
-       "pzns": [
-        "19240043",
-        "19240066",
-        "19240072"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/19240072/bilastin-stada-20-mg-tabletten.htm"
       },
       "18890520": {
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
@@ -2565,55 +2565,42 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "01592439": {
-       "pzn": "01592439",
-       "family": "01592439",
+      "19240043": {
+       "pzn": "19240043",
+       "family": "19240043",
        "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "pack": "10 St",
+       "form": "Tabletten",
+       "price": 439,
+       "strike": 596,
+       "base_price": "0,44 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19240066": {
+       "pzn": "19240066",
+       "family": "19240043",
+       "brand": "Stada",
+       "name": "Bilastin STADA® 20 mg Tabletten",
        "pack": "20 St",
        "form": "Tabletten",
-       "price": 539,
-       "strike": 967,
-       "base_price": "0,27 € / 1 St",
+       "price": 819,
+       "strike": 1069,
+       "base_price": "0,41 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "01592451": {
-       "pzn": "01592451",
-       "family": "01592439",
+      "19240072": {
+       "pzn": "19240072",
+       "family": "19240043",
        "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "name": "Bilastin STADA® 20 mg Tabletten",
        "pack": "50 St",
        "form": "Tabletten",
-       "price": 1419,
-       "strike": 2152,
-       "base_price": "0,28 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01592474": {
-       "pzn": "01592474",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "100 St",
-       "form": "Tabletten",
-       "price": 2479,
-       "strike": 3947,
-       "base_price": "0,25 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108718": {
-       "pzn": "08108718",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "2x100 St",
-       "form": "Tabletten",
-       "price": 4779,
-       "strike": 7894,
-       "base_price": "0,24 € / 1 St",
+       "price": 1739,
+       "strike": 2437,
+       "base_price": "0,35 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2864,6 +2851,58 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "01592439": {
+       "pzn": "01592439",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 539,
+       "strike": 967,
+       "base_price": "0,27 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01592451": {
+       "pzn": "01592451",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1419,
+       "strike": 2152,
+       "base_price": "0,28 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01592474": {
+       "pzn": "01592474",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 2479,
+       "strike": 3947,
+       "base_price": "0,25 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108718": {
+       "pzn": "08108718",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "2x100 St",
+       "form": "Tabletten",
+       "price": 4779,
+       "strike": 7894,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "08111563": {
        "pzn": "08111563",
        "family": "18878890",
@@ -2939,45 +2978,6 @@
        "price": 1229,
        "strike": 1549,
        "base_price": "0,61 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240043": {
-       "pzn": "19240043",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "10 St",
-       "form": "Tabletten",
-       "price": 439,
-       "strike": 596,
-       "base_price": "0,44 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240066": {
-       "pzn": "19240066",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 819,
-       "strike": 1069,
-       "base_price": "0,41 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240072": {
-       "pzn": "19240072",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 1739,
-       "strike": 2437,
-       "base_price": "0,35 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-06T08:00:53Z"
+ "updated_at": "2026-12-06T08:30:54Z"
 }
