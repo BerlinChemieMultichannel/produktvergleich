@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-06T06:00:56Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "18878878",
+  "name": "Allegra Allergietabletten für Kinder | Kinderleichte Einnahme | Zergehen auf der Zunge | Leckerer Erdbeergeschmack",
+  "old": null,
+  "new": 3,
+  "text": "Platz – → 3"
+ },
+ {
   "ts": "2026-12-06T05:30:46Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11986,17 +11998,5 @@
   "old": 55,
   "new": 56,
   "text": "Platz 55 → 56"
- },
- {
-  "ts": "2026-12-05T01:30:49Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "16610025",
-  "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-  "old": 48,
-  "new": 49,
-  "text": "Platz 48 → 49"
  }
 ]
