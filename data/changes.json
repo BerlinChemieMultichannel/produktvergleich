@@ -1,5 +1,53 @@
 [
  {
+  "ts": "2026-12-06T00:00:57Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "00893334",
+  "name": "Sab simplex®",
+  "old": 8,
+  "new": 9,
+  "text": "Platz 8 → 9"
+ },
+ {
+  "ts": "2026-12-06T00:00:57Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563842",
+  "name": "Lefax® Pump-Liquid gegen Blähungen",
+  "old": 7,
+  "new": 8,
+  "text": "Platz 7 → 8"
+ },
+ {
+  "ts": "2026-12-06T00:00:57Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537847",
+  "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+  "old": null,
+  "new": 7,
+  "text": "Platz – → 7"
+ },
+ {
+  "ts": "2026-12-06T00:00:57Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 12,
+  "new": null,
+  "text": "Platz 12 → –"
+ },
+ {
   "ts": "2026-12-05T23:58:08Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11950,53 +11998,5 @@
   "old": 15,
   "new": 16,
   "text": "Platz 15 → 16"
- },
- {
-  "ts": "2026-12-04T18:30:49Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "18082932",
-  "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
-  "old": 14,
-  "new": 15,
-  "text": "Platz 14 → 15"
- },
- {
-  "ts": "2026-12-04T18:30:49Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "17145932",
-  "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
-  "old": 8,
-  "new": 9,
-  "text": "Platz 8 → 9"
- },
- {
-  "ts": "2026-12-04T18:30:49Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "03897166",
-  "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
-  "old": 7,
-  "new": 8,
-  "text": "Platz 7 → 8"
- },
- {
-  "ts": "2026-12-04T18:30:49Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02418212",
-  "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-  "old": 58,
-  "new": 59,
-  "text": "Platz 58 → 59"
  }
 ]
