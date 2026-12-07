@@ -1,5 +1,65 @@
 [
  {
+  "ts": "2026-12-07T09:30:48Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 15,
+  "new": 16,
+  "text": "Platz 15 → 16"
+ },
+ {
+  "ts": "2026-12-07T09:30:48Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 13,
+  "new": 14,
+  "text": "Platz 13 → 14"
+ },
+ {
+  "ts": "2026-12-07T09:30:48Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 11,
+  "new": 12,
+  "text": "Platz 11 → 12"
+ },
+ {
+  "ts": "2026-12-07T09:30:48Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "00893334",
+  "name": "Sab simplex®",
+  "old": 7,
+  "new": 8,
+  "text": "Platz 7 → 8"
+ },
+ {
+  "ts": "2026-12-07T09:30:48Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563842",
+  "name": "Lefax® Pump-Liquid gegen Blähungen",
+  "old": null,
+  "new": 7,
+  "text": "Platz – → 7"
+ },
+ {
   "ts": "2026-12-07T09:00:55Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11938,65 +11998,5 @@
   "old": 48,
   "new": 49,
   "text": "Platz 48 → 49"
- },
- {
-  "ts": "2026-12-06T09:30:46Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890520",
-  "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
-  "old": 41,
-  "new": 42,
-  "text": "Platz 41 → 42"
- },
- {
-  "ts": "2026-12-06T09:30:46Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "19240043",
-  "name": "Bilastin STADA® 20 mg Tabletten",
-  "old": 38,
-  "new": 39,
-  "text": "Platz 38 → 39"
- },
- {
-  "ts": "2026-12-06T09:30:46Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18878890",
-  "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-  "old": 37,
-  "new": 38,
-  "text": "Platz 37 → 38"
- },
- {
-  "ts": "2026-12-06T09:30:46Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "01592439",
-  "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-  "old": 35,
-  "new": 36,
-  "text": "Platz 35 → 36"
- },
- {
-  "ts": "2026-12-06T09:30:46Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890483",
-  "name": "Bitosen®* 20 mg Tabletten bei Allergien",
-  "old": 32,
-  "new": 33,
-  "text": "Platz 32 → 33"
  }
 ]
