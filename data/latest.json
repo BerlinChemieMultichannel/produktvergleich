@@ -84,6 +84,21 @@
     "shop-apotheke": {
      "total": 158,
      "families": {
+      "02563842": {
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "brand": "Lefax",
+       "own": false,
+       "position": null,
+       "ad_slots": [
+        5
+       ],
+       "pzns": [
+        "02563842",
+        "02563865",
+        "08109605"
+       ],
+       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
+      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
@@ -112,24 +127,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
       },
-      "02563842": {
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "brand": "Lefax",
-       "own": false,
-       "position": 7,
-       "ad_slots": [],
-       "pzns": [
-        "02563842",
-        "02563865",
-        "08109605"
-       ],
-       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
-      },
       "00893334": {
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -143,7 +145,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 12,
+       "position": 11,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -157,7 +159,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 14,
+       "position": 13,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -171,13 +173,26 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 16,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "06890466",
         "09706718"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/9706718/espumisan-emulsion.htm"
+      },
+      "01320451": {
+       "name": "Espumisan® Perlen",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 20,
+       "ad_slots": [],
+       "pzns": [
+        "01320439",
+        "01320445",
+        "01320451"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/1320445/espumisan-perlen.htm"
       },
       "14329979": {
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
@@ -257,24 +272,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/6882047/espumisan.htm"
       },
-      "01320451": {
-       "name": "Espumisan® Perlen",
-       "brand": "Espumisan",
-       "own": true,
-       "position": 49,
-       "ad_slots": [],
-       "pzns": [
-        "01320439",
-        "01320445",
-        "01320451"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/1320439/espumisan-perlen.htm"
-      },
       "16261257": {
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 50,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -289,7 +291,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -302,7 +304,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 78,
+       "position": 77,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +316,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 150,
+       "position": 149,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -325,6 +327,45 @@
       }
      },
      "items": {
+      "02563842": {
+       "pzn": "02563842",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "50 ml",
+       "form": "Pumplösung",
+       "price": 889,
+       "strike": 1098,
+       "base_price": "177,80 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563865": {
+       "pzn": "02563865",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "100 ml",
+       "form": "Pumplösung",
+       "price": 1719,
+       "strike": 1999,
+       "base_price": "171,90 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08109605": {
+       "pzn": "08109605",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "2x100 ml",
+       "form": "Pumplösung",
+       "price": 3319,
+       "strike": 3998,
+       "base_price": "165,95 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -426,45 +467,6 @@
        "price": 1669,
        "strike": 1849,
        "base_price": "0,33 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563842": {
-       "pzn": "02563842",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "50 ml",
-       "form": "Pumplösung",
-       "price": 889,
-       "strike": 1098,
-       "base_price": "177,80 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563865": {
-       "pzn": "02563865",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "100 ml",
-       "form": "Pumplösung",
-       "price": 1719,
-       "strike": 1999,
-       "base_price": "171,90 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08109605": {
-       "pzn": "08109605",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "2x100 ml",
-       "form": "Pumplösung",
-       "price": 3319,
-       "strike": 3998,
-       "base_price": "165,95 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -647,6 +649,45 @@
        "price": 1429,
        "strike": 1699,
        "base_price": "148,85 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01320439": {
+       "pzn": "01320439",
+       "family": "01320451",
+       "brand": "Espumisan",
+       "name": "Espumisan® Perlen",
+       "pack": "50 St",
+       "form": "Weichkapseln",
+       "price": 899,
+       "strike": 1150,
+       "base_price": "0,18 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01320445": {
+       "pzn": "01320445",
+       "family": "01320451",
+       "brand": "Espumisan",
+       "name": "Espumisan® Perlen",
+       "pack": "100 St",
+       "form": "Weichkapseln",
+       "price": 1599,
+       "strike": 1905,
+       "base_price": "0,16 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01320451": {
+       "pzn": "01320451",
+       "family": "01320451",
+       "brand": "Espumisan",
+       "name": "Espumisan® Perlen",
+       "pack": "25 St",
+       "form": "Weichkapseln",
+       "price": 499,
+       "strike": 690,
+       "base_price": "0,20 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -881,45 +922,6 @@
        "price": 6589,
        "strike": 6590,
        "base_price": "0,13 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01320439": {
-       "pzn": "01320439",
-       "family": "01320451",
-       "brand": "Espumisan",
-       "name": "Espumisan® Perlen",
-       "pack": "50 St",
-       "form": "Weichkapseln",
-       "price": 899,
-       "strike": 1150,
-       "base_price": "0,18 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01320445": {
-       "pzn": "01320445",
-       "family": "01320451",
-       "brand": "Espumisan",
-       "name": "Espumisan® Perlen",
-       "pack": "100 St",
-       "form": "Weichkapseln",
-       "price": null,
-       "strike": null,
-       "base_price": null,
-       "seller": null,
-       "available": false
-      },
-      "01320451": {
-       "pzn": "01320451",
-       "family": "01320451",
-       "brand": "Espumisan",
-       "name": "Espumisan® Perlen",
-       "pack": "25 St",
-       "form": "Weichkapseln",
-       "price": 499,
-       "strike": 690,
-       "base_price": "0,20 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2108,6 +2110,22 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
+      "16610025": {
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "brand": "Stada",
+       "own": false,
+       "position": 48,
+       "ad_slots": [
+        5
+       ],
+       "pzns": [
+        "08108729",
+        "16610025",
+        "16610031",
+        "16610048"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/16610025/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
+      },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
@@ -2247,20 +2265,6 @@
         "08108731"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2246610/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
-      },
-      "16610025": {
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "brand": "Stada",
-       "own": false,
-       "position": 48,
-       "ad_slots": [],
-       "pzns": [
-        "08108729",
-        "16610025",
-        "16610031",
-        "16610048"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/16610031/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
       },
       "15745622": {
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
@@ -2560,6 +2564,58 @@
        "price": 1139,
        "strike": 1499,
        "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108729": {
+       "pzn": "08108729",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": 6439,
+       "strike": 9168,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610025": {
+       "pzn": "16610025",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 719,
+       "strike": 1132,
+       "base_price": "0,36 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610031": {
+       "pzn": "16610031",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1719,
+       "strike": 2489,
+       "base_price": "0,34 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610048": {
+       "pzn": "16610048",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 3319,
+       "strike": 4584,
+       "base_price": "0,33 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3080,58 +3136,6 @@
        "price": 5749,
        "strike": 8116,
        "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108729": {
-       "pzn": "08108729",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 6439,
-       "strike": 9168,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610025": {
-       "pzn": "16610025",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 719,
-       "strike": 1132,
-       "base_price": "0,36 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610031": {
-       "pzn": "16610031",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1719,
-       "strike": 2489,
-       "base_price": "0,34 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610048": {
-       "pzn": "16610048",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 3319,
-       "strike": 4584,
-       "base_price": "0,33 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4446,5 @@
    }
   }
  },
- "updated_at": "2026-12-07T19:33:21Z"
+ "updated_at": "2026-12-07T20:00:52Z"
 }
