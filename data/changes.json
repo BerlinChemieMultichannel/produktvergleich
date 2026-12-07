@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-07T19:00:57Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "ADGC",
+  "pzn": "18082949",
+  "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung 50 St",
+  "old": null,
+  "new": 1019,
+  "text": "VK – → 10,19 €"
+ },
+ {
   "ts": "2026-12-07T18:30:46Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11986,17 +11998,5 @@
   "old": 98,
   "new": 97,
   "text": "Platz 98 → 97"
- },
- {
-  "ts": "2026-12-06T17:00:56Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08115973",
-  "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
-  "old": 91,
-  "new": 90,
-  "text": "Platz 91 → 90"
  }
 ]
