@@ -2114,7 +2114,7 @@
        "own": false,
        "position": 48,
        "ad_slots": [
-        7
+        5
        ],
        "pzns": [
         "08108729",
@@ -2122,7 +2122,7 @@
         "16610031",
         "16610048"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/16610025/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/16610031/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T17:30:46Z"
+ "updated_at": "2026-12-08T18:01:05Z"
 }
