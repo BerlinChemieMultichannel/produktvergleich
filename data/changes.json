@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-08T01:01:02Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Velgastin",
+  "family": "16261257",
+  "name": "Velgastin® Blähungen Suspension",
+  "old": 51,
+  "new": 52,
+  "text": "Platz 51 → 52"
+ },
+ {
+  "ts": "2026-12-08T01:01:02Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06882030",
+  "name": "Espumisan® Kautabletten",
+  "old": 50,
+  "new": 51,
+  "text": "Platz 50 → 51"
+ },
+ {
+  "ts": "2026-12-08T01:01:02Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "05703858",
+  "name": "Espumisan® Gold Perlen gegen Blähungen",
+  "old": 63,
+  "new": 47,
+  "text": "Platz 63 → 47"
+ },
+ {
   "ts": "2026-12-08T00:30:49Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11962,41 +11998,5 @@
   "old": 56,
   "new": 55,
   "text": "Platz 56 → 55"
- },
- {
-  "ts": "2026-12-06T21:30:41Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18181918",
-  "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-  "old": 5,
-  "new": null,
-  "text": "Platz 5 → –"
- },
- {
-  "ts": "2026-12-06T21:30:41Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Sab simplex",
-  "family": "03519458",
-  "name": "Sab simplex®",
-  "old": 149,
-  "new": 150,
-  "text": "Platz 149 → 150"
- },
- {
-  "ts": "2026-12-06T21:30:41Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Espumisan",
-  "family": "01874681",
-  "name": "Espumisan® Emulsion",
-  "old": 77,
-  "new": 78,
-  "text": "Platz 77 → 78"
  }
 ]
