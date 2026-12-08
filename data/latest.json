@@ -171,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 18,
+       "position": 19,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +183,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 22,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -196,7 +196,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 24,
+       "position": 25,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -210,7 +210,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 25,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -222,7 +222,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 28,
+       "position": 29,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -235,7 +235,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 34,
+       "position": 35,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -302,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 79,
+       "position": 80,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -2302,7 +2302,7 @@
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
        "brand": "Allegra",
        "own": false,
-       "position": 98,
+       "position": 96,
        "ad_slots": [],
        "pzns": [
         "08115974"
@@ -2313,7 +2313,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 100,
+       "position": 99,
        "ad_slots": [],
        "pzns": [
         "08106942"
@@ -2324,7 +2324,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
        "brand": "Stada",
        "own": false,
-       "position": 101,
+       "position": 100,
        "ad_slots": [],
        "pzns": [
         "08106937"
@@ -2335,7 +2335,7 @@
        "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
        "brand": "Allegra",
        "own": false,
-       "position": 104,
+       "position": 103,
        "ad_slots": [],
        "pzns": [
         "08109597"
@@ -2346,7 +2346,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 106,
+       "position": 105,
        "ad_slots": [],
        "pzns": [
         "08106943"
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T01:30:47Z"
+ "updated_at": "2026-12-08T02:01:04Z"
 }
