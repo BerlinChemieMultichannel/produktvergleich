@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-08T20:30:45Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Velgastin",
+  "pzn": "17824142",
+  "name": "Velgastin® Blähungen Suspension 100 ml",
+  "old": null,
+  "new": 1389,
+  "text": "VK – → 13,89 €"
+ },
+ {
   "ts": "2026-12-08T19:30:45Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 63,
   "new": 61,
   "text": "Platz 63 → 61"
- },
- {
-  "ts": "2026-12-07T09:00:55Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Velgastin",
-  "family": "16261257",
-  "name": "Velgastin® Blähungen Suspension",
-  "old": 51,
-  "new": 49,
-  "text": "Platz 51 → 49"
  }
 ]
