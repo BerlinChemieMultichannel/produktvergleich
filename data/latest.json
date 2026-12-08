@@ -84,27 +84,11 @@
     "shop-apotheke": {
      "total": 158,
      "families": {
-      "02487940": {
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "brand": "Lefax",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        7
-       ],
-       "pzns": [
-        "00622109",
-        "02487928",
-        "02487940",
-        "08111772"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/622109/lefax-kautabletten-gegen-blaehungen.htm"
-      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 5,
        "ad_slots": [],
        "pzns": [
         "02563813",
@@ -118,7 +102,7 @@
        "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
        "own": false,
-       "position": 7,
+       "position": 6,
        "ad_slots": [],
        "pzns": [
         "08106427",
@@ -132,7 +116,7 @@
        "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "02563842",
@@ -145,7 +129,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 9,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -159,7 +143,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 10,
+       "position": 9,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -168,6 +152,20 @@
         "13248486"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/13248486/lefax-intens-mikro-granulat.htm"
+      },
+      "02487940": {
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "brand": "Lefax",
+       "own": false,
+       "position": 13,
+       "ad_slots": [],
+       "pzns": [
+        "00622109",
+        "02487928",
+        "02487940",
+        "08111772"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2487940/lefax-kautabletten-gegen-blaehungen.htm"
       },
       "06890466": {
        "name": "Espumisan® Emulsion",
@@ -327,58 +325,6 @@
       }
      },
      "items": {
-      "00622109": {
-       "pzn": "00622109",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "100 St",
-       "form": "Kautabletten",
-       "price": 2199,
-       "strike": 2599,
-       "base_price": "0,22 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02487928": {
-       "pzn": "02487928",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "50 St",
-       "form": "Kautabletten",
-       "price": 1219,
-       "strike": 1549,
-       "base_price": "0,24 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02487940": {
-       "pzn": "02487940",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "20 St",
-       "form": "Kautabletten",
-       "price": 499,
-       "strike": 769,
-       "base_price": "0,25 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111772": {
-       "pzn": "08111772",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "2x100 St",
-       "form": "Kautabletten",
-       "price": 4249,
-       "strike": 5198,
-       "base_price": "0,21 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -623,6 +569,58 @@
        "price": 1649,
        "strike": 1999,
        "base_price": "0,33 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "00622109": {
+       "pzn": "00622109",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "100 St",
+       "form": "Kautabletten",
+       "price": 2199,
+       "strike": 2599,
+       "base_price": "0,22 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02487928": {
+       "pzn": "02487928",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": 1219,
+       "strike": 1549,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02487940": {
+       "pzn": "02487940",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": 499,
+       "strike": 769,
+       "base_price": "0,25 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111772": {
+       "pzn": "08111772",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "2x100 St",
+       "form": "Kautabletten",
+       "price": 4249,
+       "strike": 5198,
+       "base_price": "0,21 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2110,6 +2108,22 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
+      "16610025": {
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "brand": "Stada",
+       "own": false,
+       "position": 48,
+       "ad_slots": [
+        5
+       ],
+       "pzns": [
+        "08108729",
+        "16610025",
+        "16610031",
+        "16610048"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/16610031/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
+      },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
@@ -2249,20 +2263,6 @@
         "08108731"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2246604/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
-      },
-      "16610025": {
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "brand": "Stada",
-       "own": false,
-       "position": 48,
-       "ad_slots": [],
-       "pzns": [
-        "08108729",
-        "16610025",
-        "16610031",
-        "16610048"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/16610031/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
       },
       "15745622": {
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
@@ -2562,6 +2562,58 @@
        "price": 1139,
        "strike": 1499,
        "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108729": {
+       "pzn": "08108729",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": 6439,
+       "strike": 9168,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610025": {
+       "pzn": "16610025",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 719,
+       "strike": 1132,
+       "base_price": "0,36 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610031": {
+       "pzn": "16610031",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1719,
+       "strike": 2489,
+       "base_price": "0,34 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610048": {
+       "pzn": "16610048",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 3319,
+       "strike": 4584,
+       "base_price": "0,33 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3082,58 +3134,6 @@
        "price": 5749,
        "strike": 8116,
        "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108729": {
-       "pzn": "08108729",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 6439,
-       "strike": 9168,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610025": {
-       "pzn": "16610025",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 719,
-       "strike": 1132,
-       "base_price": "0,36 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610031": {
-       "pzn": "16610031",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1719,
-       "strike": 2489,
-       "base_price": "0,34 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610048": {
-       "pzn": "16610048",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 3319,
-       "strike": 4584,
-       "base_price": "0,33 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T12:00:57Z"
+ "updated_at": "2026-12-08T12:30:53Z"
 }
