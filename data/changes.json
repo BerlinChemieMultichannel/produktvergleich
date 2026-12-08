@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-08T12:00:57Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 18,
+  "new": 17,
+  "text": "Platz 18 → 17"
+ },
+ {
+  "ts": "2026-12-08T12:00:57Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 14,
+  "new": null,
+  "text": "Platz 14 → –"
+ },
+ {
   "ts": "2026-12-08T11:30:46Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 14,
   "new": 15,
   "text": "Platz 14 → 15"
- },
- {
-  "ts": "2026-12-07T07:01:08Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "02487940",
-  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-  "old": 12,
-  "new": 13,
-  "text": "Platz 12 → 13"
- },
- {
-  "ts": "2026-12-07T07:01:08Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Sab simplex",
-  "family": "00893334",
-  "name": "Sab simplex®",
-  "old": 8,
-  "new": 9,
-  "text": "Platz 8 → 9"
  }
 ]
