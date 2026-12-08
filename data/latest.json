@@ -231,23 +231,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18823251/lefaxan-protect-bei-wiederkehrenden-funktionellen-blaehungen-und-blaehbauch.htm"
       },
-      "09013180": {
-       "name": "Lefax® extra Lemon Fresh",
-       "brand": "Lefax",
-       "own": false,
-       "position": 45,
-       "ad_slots": [],
-       "pzns": [
-        "08116697",
-        "09013180"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/9013180/lefax-extra-lemon-fresh.htm"
-      },
       "00614943": {
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 49,
+       "position": 34,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -255,6 +243,18 @@
         "08116391"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/620843/lefax-extra-fluessigkapseln.htm"
+      },
+      "09013180": {
+       "name": "Lefax® extra Lemon Fresh",
+       "brand": "Lefax",
+       "own": false,
+       "position": 46,
+       "ad_slots": [],
+       "pzns": [
+        "08116697",
+        "09013180"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/9013180/lefax-extra-lemon-fresh.htm"
       },
       "06882030": {
        "name": "Espumisan® Kautabletten",
@@ -806,32 +806,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "08116697": {
-       "pzn": "08116697",
-       "family": "09013180",
-       "brand": "Lefax",
-       "name": "Lefax® extra Lemon Fresh",
-       "pack": "2x16 St",
-       "form": "Granulat",
-       "price": 1429,
-       "strike": 1558,
-       "base_price": "0,45 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "09013180": {
-       "pzn": "09013180",
-       "family": "09013180",
-       "brand": "Lefax",
-       "name": "Lefax® extra Lemon Fresh",
-       "pack": "16 St",
-       "form": "Granulat",
-       "price": 769,
-       "strike": 779,
-       "base_price": "0,48 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "00614943": {
        "pzn": "00614943",
        "family": "00614943",
@@ -868,6 +842,32 @@
        "price": 3169,
        "strike": 3478,
        "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08116697": {
+       "pzn": "08116697",
+       "family": "09013180",
+       "brand": "Lefax",
+       "name": "Lefax® extra Lemon Fresh",
+       "pack": "2x16 St",
+       "form": "Granulat",
+       "price": 1429,
+       "strike": 1558,
+       "base_price": "0,45 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "09013180": {
+       "pzn": "09013180",
+       "family": "09013180",
+       "brand": "Lefax",
+       "name": "Lefax® extra Lemon Fresh",
+       "pack": "16 St",
+       "form": "Granulat",
+       "price": 769,
+       "strike": 779,
+       "base_price": "0,48 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2114,7 +2114,7 @@
        "own": false,
        "position": 35,
        "ad_slots": [
-        7
+        5
        ],
        "pzns": [
         "01592439",
@@ -2122,13 +2122,13 @@
         "01592474",
         "08108718"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/1592451/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/1592474/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
        "own": false,
-       "position": 8,
+       "position": 9,
        "ad_slots": [],
        "pzns": [
         "03897166",
@@ -2142,7 +2142,7 @@
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 9,
+       "position": 10,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T00:00:58Z"
+ "updated_at": "2026-12-08T00:30:49Z"
 }
