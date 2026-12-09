@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-09T08:30:47Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Velgastin",
+  "pzn": "17824142",
+  "name": "Velgastin® Blähungen Suspension 100 ml",
+  "old": 1389,
+  "new": null,
+  "text": "VK 13,89 € → –"
+ },
+ {
   "ts": "2026-12-09T08:00:54Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 6,
   "new": 7,
   "text": "Platz 6 → 7"
- },
- {
-  "ts": "2026-12-07T18:01:01Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "02563813",
-  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
-  "old": 5,
-  "new": 6,
-  "text": "Platz 5 → 6"
  }
 ]
