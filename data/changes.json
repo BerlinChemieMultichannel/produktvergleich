@@ -1,5 +1,77 @@
 [
  {
+  "ts": "2026-12-09T23:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 9,
+  "new": 10,
+  "text": "Platz 9 → 10"
+ },
+ {
+  "ts": "2026-12-09T23:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "00893334",
+  "name": "Sab simplex®",
+  "old": 8,
+  "new": 9,
+  "text": "Platz 8 → 9"
+ },
+ {
+  "ts": "2026-12-09T23:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563842",
+  "name": "Lefax® Pump-Liquid gegen Blähungen",
+  "old": 7,
+  "new": 8,
+  "text": "Platz 7 → 8"
+ },
+ {
+  "ts": "2026-12-09T23:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537847",
+  "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+  "old": 6,
+  "new": 7,
+  "text": "Platz 6 → 7"
+ },
+ {
+  "ts": "2026-12-09T23:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563813",
+  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+  "old": 5,
+  "new": 6,
+  "text": "Platz 5 → 6"
+ },
+ {
+  "ts": "2026-12-09T23:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 13,
+  "new": null,
+  "text": "Platz 13 → –"
+ },
+ {
   "ts": "2026-12-09T22:30:48Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11926,77 +11998,5 @@
   "old": 100,
   "new": 99,
   "text": "Platz 100 → 99"
- },
- {
-  "ts": "2026-12-08T07:01:02Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08115974",
-  "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
-  "old": 92,
-  "new": 91,
-  "text": "Platz 92 → 91"
- },
- {
-  "ts": "2026-12-08T07:01:02Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08115973",
-  "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
-  "old": 82,
-  "new": 81,
-  "text": "Platz 82 → 81"
- },
- {
-  "ts": "2026-12-08T07:01:02Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02418212",
-  "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-  "old": 59,
-  "new": 58,
-  "text": "Platz 59 → 58"
- },
- {
-  "ts": "2026-12-08T07:01:02Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "16610025",
-  "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-  "old": 48,
-  "new": 46,
-  "text": "Platz 48 → 46"
- },
- {
-  "ts": "2026-12-08T07:01:02Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02246596",
-  "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-  "old": 44,
-  "new": 42,
-  "text": "Platz 44 → 42"
- },
- {
-  "ts": "2026-12-08T07:01:02Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890520",
-  "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
-  "old": 41,
-  "new": 39,
-  "text": "Platz 41 → 39"
  }
 ]
