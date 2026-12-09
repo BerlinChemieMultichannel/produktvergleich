@@ -982,11 +982,11 @@
        "name": "Velgastin® Blähungen Suspension",
        "pack": "2x100 ml",
        "form": "Suspension zum Einnehmen",
-       "price": 2679,
-       "strike": 3160,
-       "base_price": "133,95 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
       },
       "16261257": {
        "pzn": "16261257",
@@ -1021,11 +1021,11 @@
        "name": "Velgastin® Blähungen Suspension",
        "pack": "100 ml",
        "form": "Suspension zum Einnehmen",
-       "price": 1389,
-       "strike": 1580,
-       "base_price": "138,90 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
       },
       "01874681": {
        "pzn": "01874681",
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-09T16:00:55Z"
+ "updated_at": "2026-12-09T16:30:47Z"
 }

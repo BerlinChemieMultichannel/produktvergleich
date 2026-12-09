@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-09T16:30:47Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Velgastin",
+  "pzn": "17824142",
+  "name": "Velgastin® Blähungen Suspension 100 ml",
+  "old": 1389,
+  "new": null,
+  "text": "VK 13,89 € → –"
+ },
+ {
+  "ts": "2026-12-09T16:30:47Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Velgastin",
+  "pzn": "08111793",
+  "name": "Velgastin® Blähungen Suspension 2x100 ml",
+  "old": 2679,
+  "new": null,
+  "text": "VK 26,79 € → –"
+ },
+ {
   "ts": "2026-12-09T15:00:59Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 8,
   "new": 7,
   "text": "Platz 8 → 7"
- },
- {
-  "ts": "2026-12-08T03:01:01Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "10537847",
-  "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-  "old": 7,
-  "new": 6,
-  "text": "Platz 7 → 6"
- },
- {
-  "ts": "2026-12-08T03:01:01Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "02563813",
-  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
-  "old": 6,
-  "new": 5,
-  "text": "Platz 6 → 5"
  }
 ]
