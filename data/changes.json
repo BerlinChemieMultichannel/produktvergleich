@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-09T07:30:49Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 17,
+  "new": 18,
+  "text": "Platz 17 → 18"
+ },
+ {
+  "ts": "2026-12-09T07:30:49Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": null,
+  "new": 14,
+  "text": "Platz – → 14"
+ },
+ {
   "ts": "2026-12-09T07:00:58Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 44,
   "new": 43,
   "text": "Platz 44 → 43"
- },
- {
-  "ts": "2026-12-07T17:30:50Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890520",
-  "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
-  "old": 41,
-  "new": 40,
-  "text": "Platz 41 → 40"
- },
- {
-  "ts": "2026-12-07T17:30:50Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "19240043",
-  "name": "Bilastin STADA® 20 mg Tabletten",
-  "old": 38,
-  "new": 37,
-  "text": "Platz 38 → 37"
  }
 ]
