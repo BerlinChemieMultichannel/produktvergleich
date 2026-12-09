@@ -84,11 +84,26 @@
     "shop-apotheke": {
      "total": 159,
      "families": {
+      "02563842": {
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "brand": "Lefax",
+       "own": false,
+       "position": null,
+       "ad_slots": [
+        1
+       ],
+       "pzns": [
+        "02563842",
+        "02563865",
+        "08109605"
+       ],
+       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
+      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 5,
+       "position": 6,
        "ad_slots": [],
        "pzns": [
         "02563813",
@@ -102,7 +117,7 @@
        "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "08106427",
@@ -111,19 +126,6 @@
         "10537853"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
-      },
-      "02563842": {
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "brand": "Lefax",
-       "own": false,
-       "position": 7,
-       "ad_slots": [],
-       "pzns": [
-        "02563842",
-        "02563865",
-        "08109605"
-       ],
-       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
       },
       "00893334": {
        "name": "Sab simplex®",
@@ -314,7 +316,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 149,
+       "position": 150,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -325,6 +327,45 @@
       }
      },
      "items": {
+      "02563842": {
+       "pzn": "02563842",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "50 ml",
+       "form": "Pumplösung",
+       "price": 889,
+       "strike": 1098,
+       "base_price": "177,80 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563865": {
+       "pzn": "02563865",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "100 ml",
+       "form": "Pumplösung",
+       "price": 1719,
+       "strike": 1999,
+       "base_price": "171,90 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08109605": {
+       "pzn": "08109605",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "2x100 ml",
+       "form": "Pumplösung",
+       "price": 3319,
+       "strike": 3998,
+       "base_price": "165,95 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -426,45 +467,6 @@
        "price": 1669,
        "strike": 1849,
        "base_price": "0,33 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563842": {
-       "pzn": "02563842",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "50 ml",
-       "form": "Pumplösung",
-       "price": 889,
-       "strike": 1098,
-       "base_price": "177,80 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563865": {
-       "pzn": "02563865",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "100 ml",
-       "form": "Pumplösung",
-       "price": 1719,
-       "strike": 1999,
-       "base_price": "171,90 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08109605": {
-       "pzn": "08109605",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "2x100 ml",
-       "form": "Pumplösung",
-       "price": 3319,
-       "strike": 3998,
-       "base_price": "165,95 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-09T12:30:47Z"
+ "updated_at": "2026-12-09T13:01:07Z"
 }
