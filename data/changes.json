@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-09T14:01:03Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 17,
+  "new": 16,
+  "text": "Platz 17 → 16"
+ },
+ {
+  "ts": "2026-12-09T14:01:03Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 13,
+  "new": 12,
+  "text": "Platz 13 → 12"
+ },
+ {
   "ts": "2026-12-09T13:30:54Z",
   "shop": "aponeo",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 5,
   "new": 6,
   "text": "Platz 5 → 6"
- },
- {
-  "ts": "2026-12-07T23:30:46Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "08106943",
-  "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
-  "old": 105,
-  "new": 106,
-  "text": "Platz 105 → 106"
- },
- {
-  "ts": "2026-12-07T23:30:46Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08109597",
-  "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
-  "old": 103,
-  "new": 104,
-  "text": "Platz 103 → 104"
  }
 ]
