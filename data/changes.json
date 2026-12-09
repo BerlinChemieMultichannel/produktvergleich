@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-09T22:30:48Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": null,
+  "new": 13,
+  "text": "Platz – → 13"
+ },
+ {
   "ts": "2026-12-09T22:01:00Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 41,
   "new": 39,
   "text": "Platz 41 → 39"
- },
- {
-  "ts": "2026-12-08T07:01:02Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "19240043",
-  "name": "Bilastin STADA® 20 mg Tabletten",
-  "old": 38,
-  "new": 36,
-  "text": "Platz 38 → 36"
  }
 ]
