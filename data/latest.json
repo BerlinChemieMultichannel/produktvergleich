@@ -2108,20 +2108,6 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "02418212": {
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "brand": "Stada",
-       "own": false,
-       "position": 59,
-       "ad_slots": [
-        5
-       ],
-       "pzns": [
-        "02418212",
-        "08140804"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
-      },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
@@ -2288,6 +2274,18 @@
         "15745645"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
+      },
+      "02418212": {
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "brand": "Stada",
+       "own": false,
+       "position": 59,
+       "ad_slots": [],
+       "pzns": [
+        "02418212",
+        "08140804"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
       },
       "08115973": {
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
@@ -2562,32 +2560,6 @@
        "price": 1139,
        "strike": 1499,
        "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02418212": {
-       "pzn": "02418212",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 839,
-       "strike": 1395,
-       "base_price": "55,93 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08140804": {
-       "pzn": "08140804",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "2x150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 1619,
-       "strike": 2790,
-       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3199,6 +3171,32 @@
        "price": 2889,
        "strike": 4465,
        "base_price": "0,29 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02418212": {
+       "pzn": "02418212",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 839,
+       "strike": 1395,
+       "base_price": "55,93 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08140804": {
+       "pzn": "08140804",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "2x150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 1619,
+       "strike": 2790,
+       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-09T10:30:56Z"
+ "updated_at": "2026-12-09T11:01:10Z"
 }
