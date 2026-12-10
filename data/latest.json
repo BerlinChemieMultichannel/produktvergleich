@@ -157,7 +157,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 15,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -171,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 19,
+       "position": 18,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 151,
+       "position": 150,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-10T04:01:01Z"
+ "updated_at": "2026-12-10T04:30:49Z"
 }
