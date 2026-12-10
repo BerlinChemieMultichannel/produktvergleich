@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-10T20:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 9,
+  "new": 8,
+  "text": "Platz 9 → 8"
+ },
+ {
+  "ts": "2026-12-10T20:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "00893334",
+  "name": "Sab simplex®",
+  "old": 8,
+  "new": 7,
+  "text": "Platz 8 → 7"
+ },
+ {
+  "ts": "2026-12-10T20:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563842",
+  "name": "Lefax® Pump-Liquid gegen Blähungen",
+  "old": 7,
+  "new": null,
+  "text": "Platz 7 → –"
+ },
+ {
   "ts": "2026-12-10T18:30:50Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11962,41 +11998,5 @@
   "old": 23,
   "new": 24,
   "text": "Platz 23 → 24"
- },
- {
-  "ts": "2026-12-09T10:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "14329979",
-  "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
-  "old": 22,
-  "new": 23,
-  "text": "Platz 22 → 23"
- },
- {
-  "ts": "2026-12-09T10:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Espumisan",
-  "family": "06890466",
-  "name": "Espumisan® Emulsion",
-  "old": 17,
-  "new": 18,
-  "text": "Platz 17 → 18"
- },
- {
-  "ts": "2026-12-09T10:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "02487940",
-  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-  "old": 13,
-  "new": 14,
-  "text": "Platz 13 → 14"
  }
 ]
