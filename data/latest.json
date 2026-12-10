@@ -84,27 +84,11 @@
     "shop-apotheke": {
      "total": 159,
      "families": {
-      "10537847": {
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "brand": "Lefax",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        1
-       ],
-       "pzns": [
-        "08106427",
-        "08113000",
-        "10537847",
-        "10537853"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
-      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 5,
        "ad_slots": [],
        "pzns": [
         "02563813",
@@ -113,6 +97,20 @@
         "08114221"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2563836/lefax-extra-kautabletten.htm"
+      },
+      "10537847": {
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "brand": "Lefax",
+       "own": false,
+       "position": 6,
+       "ad_slots": [],
+       "pzns": [
+        "08106427",
+        "08113000",
+        "10537847",
+        "10537853"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
       },
       "02563842": {
        "name": "Lefax® Pump-Liquid gegen Blähungen",
@@ -159,7 +157,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 14,
+       "position": 13,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -173,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 18,
+       "position": 17,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -185,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -199,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 24,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -211,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -224,7 +222,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 33,
+       "position": 32,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -237,7 +235,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 34,
+       "position": 33,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -250,7 +248,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 46,
+       "position": 45,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -262,7 +260,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 47,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -275,7 +273,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 51,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -289,7 +287,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 52,
+       "position": 51,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -304,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 80,
+       "position": 79,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -316,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 150,
+       "position": 149,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -327,58 +325,6 @@
       }
      },
      "items": {
-      "08106427": {
-       "pzn": "08106427",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "2x50 St",
-       "form": "Weichkapseln",
-       "price": 3229,
-       "strike": 3698,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08113000": {
-       "pzn": "08113000",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "3x50 St",
-       "form": "Weichkapseln",
-       "price": 4749,
-       "strike": 5547,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537847": {
-       "pzn": "10537847",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "20 St",
-       "form": "Weichkapseln",
-       "price": 769,
-       "strike": 919,
-       "base_price": "0,38 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537853": {
-       "pzn": "10537853",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "50 St",
-       "form": "Weichkapseln",
-       "price": 1669,
-       "strike": 1849,
-       "base_price": "0,33 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -428,6 +374,58 @@
        "price": 3949,
        "strike": 4944,
        "base_price": "0,26 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08106427": {
+       "pzn": "08106427",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "2x50 St",
+       "form": "Weichkapseln",
+       "price": 3229,
+       "strike": 3698,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08113000": {
+       "pzn": "08113000",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "3x50 St",
+       "form": "Weichkapseln",
+       "price": 4749,
+       "strike": 5547,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537847": {
+       "pzn": "10537847",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 769,
+       "strike": 919,
+       "base_price": "0,38 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537853": {
+       "pzn": "10537853",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "50 St",
+       "form": "Weichkapseln",
+       "price": 1669,
+       "strike": 1849,
+       "base_price": "0,33 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-10T14:30:51Z"
+ "updated_at": "2026-12-10T15:01:09Z"
 }
