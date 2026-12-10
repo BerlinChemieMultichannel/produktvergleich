@@ -1,5 +1,65 @@
 [
  {
+  "ts": "2026-12-10T10:01:00Z",
+  "shop": "aponeo",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Velgastin",
+  "pzn": "17824136",
+  "name": "Velgastin® Suspension zum Einnehmen bei Blähungen 50 ml",
+  "old": 749,
+  "new": 699,
+  "text": "VK 7,49 € → 6,99 €"
+ },
+ {
+  "ts": "2026-12-10T10:01:00Z",
+  "shop": "aponeo",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Espumisan",
+  "pzn": "01320445",
+  "name": "Espumisan Perlen Weichkapseln 100 St",
+  "old": 1360,
+  "new": 1382,
+  "text": "VK 13,60 € → 13,82 €"
+ },
+ {
+  "ts": "2026-12-10T10:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 17,
+  "new": 18,
+  "text": "Platz 17 → 18"
+ },
+ {
+  "ts": "2026-12-10T10:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 13,
+  "new": 14,
+  "text": "Platz 13 → 14"
+ },
+ {
+  "ts": "2026-12-10T10:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Velgastin",
+  "pzn": "17824142",
+  "name": "Velgastin® Blähungen Suspension 100 ml",
+  "old": null,
+  "new": 1389,
+  "text": "VK – → 13,89 €"
+ },
+ {
   "ts": "2026-12-10T09:30:50Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11938,65 +11998,5 @@
   "old": 46,
   "new": 45,
   "text": "Platz 46 → 45"
- },
- {
-  "ts": "2026-12-08T23:30:52Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Espumisan",
-  "family": "01320451",
-  "name": "Espumisan® Perlen",
-  "old": 34,
-  "new": 33,
-  "text": "Platz 34 → 33"
- },
- {
-  "ts": "2026-12-08T23:30:52Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "00614943",
-  "name": "Lefax® extra Flüssigkapseln",
-  "old": 33,
-  "new": 32,
-  "text": "Platz 33 → 32"
- },
- {
-  "ts": "2026-12-08T23:30:52Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "18823245",
-  "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
-  "old": 27,
-  "new": 26,
-  "text": "Platz 27 → 26"
- },
- {
-  "ts": "2026-12-08T23:30:52Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Sab simplex",
-  "family": "09422553",
-  "name": "sab simplex® 240mg",
-  "old": 24,
-  "new": 23,
-  "text": "Platz 24 → 23"
- },
- {
-  "ts": "2026-12-08T23:30:52Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "14329979",
-  "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
-  "old": 23,
-  "new": 22,
-  "text": "Platz 23 → 22"
  }
 ]
