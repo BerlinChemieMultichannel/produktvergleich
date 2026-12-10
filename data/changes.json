@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-10T20:30:52Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 8,
+  "new": 9,
+  "text": "Platz 8 → 9"
+ },
+ {
+  "ts": "2026-12-10T20:30:52Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "00893334",
+  "name": "Sab simplex®",
+  "old": 7,
+  "new": 8,
+  "text": "Platz 7 → 8"
+ },
+ {
+  "ts": "2026-12-10T20:30:52Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563842",
+  "name": "Lefax® Pump-Liquid gegen Blähungen",
+  "old": null,
+  "new": 7,
+  "text": "Platz – → 7"
+ },
+ {
   "ts": "2026-12-10T20:01:00Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11962,41 +11998,5 @@
   "old": 33,
   "new": 34,
   "text": "Platz 33 → 34"
- },
- {
-  "ts": "2026-12-09T10:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "00614943",
-  "name": "Lefax® extra Flüssigkapseln",
-  "old": 32,
-  "new": 33,
-  "text": "Platz 32 → 33"
- },
- {
-  "ts": "2026-12-09T10:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "18823245",
-  "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
-  "old": 26,
-  "new": 27,
-  "text": "Platz 26 → 27"
- },
- {
-  "ts": "2026-12-09T10:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Sab simplex",
-  "family": "09422553",
-  "name": "sab simplex® 240mg",
-  "old": 23,
-  "new": 24,
-  "text": "Platz 23 → 24"
  }
 ]
