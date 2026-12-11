@@ -84,22 +84,6 @@
     "shop-apotheke": {
      "total": 160,
      "families": {
-      "10537847": {
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "brand": "Lefax",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        7
-       ],
-       "pzns": [
-        "08106427",
-        "08113000",
-        "10537847",
-        "10537853"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
-      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
@@ -114,11 +98,25 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2563836/lefax-extra-kautabletten.htm"
       },
+      "10537847": {
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "brand": "Lefax",
+       "own": false,
+       "position": 6,
+       "ad_slots": [],
+       "pzns": [
+        "08106427",
+        "08113000",
+        "10537847",
+        "10537853"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
+      },
       "02563842": {
        "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "02563842",
@@ -131,7 +129,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 7,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -145,7 +143,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 8,
+       "position": 9,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -159,7 +157,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 12,
+       "position": 13,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -173,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 16,
+       "position": 17,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -327,58 +325,6 @@
       }
      },
      "items": {
-      "08106427": {
-       "pzn": "08106427",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "2x50 St",
-       "form": "Weichkapseln",
-       "price": 3229,
-       "strike": 3698,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08113000": {
-       "pzn": "08113000",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "3x50 St",
-       "form": "Weichkapseln",
-       "price": 4749,
-       "strike": 5547,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537847": {
-       "pzn": "10537847",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "20 St",
-       "form": "Weichkapseln",
-       "price": 769,
-       "strike": 919,
-       "base_price": "0,38 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537853": {
-       "pzn": "10537853",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "50 St",
-       "form": "Weichkapseln",
-       "price": 1669,
-       "strike": 1849,
-       "base_price": "0,33 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -428,6 +374,58 @@
        "price": 3949,
        "strike": 4944,
        "base_price": "0,26 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08106427": {
+       "pzn": "08106427",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "2x50 St",
+       "form": "Weichkapseln",
+       "price": 3229,
+       "strike": 3698,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08113000": {
+       "pzn": "08113000",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "3x50 St",
+       "form": "Weichkapseln",
+       "price": 4749,
+       "strike": 5547,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537847": {
+       "pzn": "10537847",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 769,
+       "strike": 919,
+       "base_price": "0,38 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537853": {
+       "pzn": "10537853",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "50 St",
+       "form": "Weichkapseln",
+       "price": 1669,
+       "strike": 1849,
+       "base_price": "0,33 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2062,19 +2060,23 @@
     "shop-apotheke": {
      "total": 126,
      "families": {
-      "02418212": {
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "brand": "Stada",
+      "18181918": {
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "brand": "Allegra",
        "own": false,
-       "position": 59,
+       "position": null,
        "ad_slots": [
         1
        ],
        "pzns": [
-        "02418212",
-        "08140804"
+        "08109148",
+        "18113489",
+        "18113578",
+        "18181918",
+        "19904247",
+        "08149272"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
       },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
@@ -2106,23 +2108,21 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "18181918": {
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "brand": "Allegra",
+      "16610025": {
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "brand": "Stada",
        "own": false,
-       "position": null,
+       "position": 48,
        "ad_slots": [
         5
        ],
        "pzns": [
-        "08109148",
-        "18113489",
-        "18113578",
-        "18181918",
-        "19904247",
-        "08149272"
+        "08108729",
+        "16610025",
+        "16610031",
+        "16610048"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/16610031/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
@@ -2264,20 +2264,6 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2246604/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
       },
-      "16610025": {
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "brand": "Stada",
-       "own": false,
-       "position": 48,
-       "ad_slots": [],
-       "pzns": [
-        "08108729",
-        "16610025",
-        "16610031",
-        "16610048"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/16610031/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
-      },
       "15745622": {
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
        "brand": "Stada",
@@ -2290,6 +2276,18 @@
         "15745645"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
+      },
+      "02418212": {
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "brand": "Stada",
+       "own": false,
+       "position": 59,
+       "ad_slots": [],
+       "pzns": [
+        "02418212",
+        "08140804"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
       },
       "08115973": {
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
@@ -2359,29 +2357,81 @@
       }
      },
      "items": {
-      "02418212": {
-       "pzn": "02418212",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 839,
-       "strike": 1395,
-       "base_price": "55,93 € / 1 l",
+      "08109148": {
+       "pzn": "08109148",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x20 St",
+       "form": "Tabletten",
+       "price": 1799,
+       "strike": 2798,
+       "base_price": "0,45 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "08140804": {
-       "pzn": "08140804",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "2x150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 1619,
-       "strike": 2790,
-       "base_price": "53,97 € / 1 l",
+      "18113489": {
+       "pzn": "18113489",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 999,
+       "strike": 1399,
+       "base_price": "0,50 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18113578": {
+       "pzn": "18113578",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 2159,
+       "strike": 3149,
+       "base_price": "0,43 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18181918": {
+       "pzn": "18181918",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "6 St",
+       "form": "Tabletten",
+       "price": 349,
+       "strike": 569,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19904247": {
+       "pzn": "19904247",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 4379,
+       "strike": 5968,
+       "base_price": "0,44 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08149272": {
+       "pzn": "08149272",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x100 St",
+       "form": "Tabletten",
+       "price": 8759,
+       "strike": 11936,
+       "base_price": "0,44 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2515,81 +2565,55 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "08109148": {
-       "pzn": "08109148",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "2x20 St",
-       "form": "Tabletten",
-       "price": 1799,
-       "strike": 2798,
-       "base_price": "0,45 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18113489": {
-       "pzn": "18113489",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 999,
-       "strike": 1399,
-       "base_price": "0,50 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18113578": {
-       "pzn": "18113578",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 2159,
-       "strike": 3149,
-       "base_price": "0,43 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18181918": {
-       "pzn": "18181918",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "6 St",
-       "form": "Tabletten",
-       "price": 349,
-       "strike": 569,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19904247": {
-       "pzn": "19904247",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "100 St",
-       "form": "Tabletten",
-       "price": 4379,
-       "strike": 5968,
-       "base_price": "0,44 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08149272": {
-       "pzn": "08149272",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+      "08108729": {
+       "pzn": "08108729",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
        "pack": "2x100 St",
-       "form": "Tabletten",
-       "price": 8759,
-       "strike": 11936,
-       "base_price": "0,44 € / 1 St",
+       "form": "Filmtabletten",
+       "price": 6439,
+       "strike": 9168,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610025": {
+       "pzn": "16610025",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 719,
+       "strike": 1132,
+       "base_price": "0,36 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610031": {
+       "pzn": "16610031",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1719,
+       "strike": 2489,
+       "base_price": "0,34 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610048": {
+       "pzn": "16610048",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 3319,
+       "strike": 4584,
+       "base_price": "0,33 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3113,58 +3137,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "08108729": {
-       "pzn": "08108729",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 6439,
-       "strike": 9168,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610025": {
-       "pzn": "16610025",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 719,
-       "strike": 1132,
-       "base_price": "0,36 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610031": {
-       "pzn": "16610031",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1719,
-       "strike": 2489,
-       "base_price": "0,34 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610048": {
-       "pzn": "16610048",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 3319,
-       "strike": 4584,
-       "base_price": "0,33 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "15745622": {
        "pzn": "15745622",
        "family": "15745622",
@@ -3201,6 +3173,32 @@
        "price": 2889,
        "strike": 4465,
        "base_price": "0,29 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02418212": {
+       "pzn": "02418212",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 839,
+       "strike": 1395,
+       "base_price": "55,93 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08140804": {
+       "pzn": "08140804",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "2x150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 1619,
+       "strike": 2790,
+       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4446,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-11T19:01:00Z"
+ "updated_at": "2026-12-11T19:30:52Z"
 }
