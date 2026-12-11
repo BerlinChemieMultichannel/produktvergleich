@@ -2076,7 +2076,7 @@
         "19904247",
         "08149272"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/19904247/allegra-allergietabletten-schnell-bei-heuschnupfen-und-ganzjaehrigen-allergien-macht-nicht-muede-antihistaminikum.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
       },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
@@ -2107,6 +2107,21 @@
         "18878884"
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
+      },
+      "19240043": {
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "brand": "Stada",
+       "own": false,
+       "position": 38,
+       "ad_slots": [
+        5
+       ],
+       "pzns": [
+        "19240043",
+        "19240066",
+        "19240072"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/19240066/bilastin-stada-20-mg-tabletten.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
@@ -2206,19 +2221,6 @@
         "18878909"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
-      },
-      "19240043": {
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "brand": "Stada",
-       "own": false,
-       "position": 38,
-       "ad_slots": [],
-       "pzns": [
-        "19240043",
-        "19240066",
-        "19240072"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/19240072/bilastin-stada-20-mg-tabletten.htm"
       },
       "18890520": {
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
@@ -2560,6 +2562,45 @@
        "price": 1119,
        "strike": 1499,
        "base_price": "0,56 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19240043": {
+       "pzn": "19240043",
+       "family": "19240043",
+       "brand": "Stada",
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "pack": "10 St",
+       "form": "Tabletten",
+       "price": 439,
+       "strike": 596,
+       "base_price": "0,44 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19240066": {
+       "pzn": "19240066",
+       "family": "19240043",
+       "brand": "Stada",
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 819,
+       "strike": 1069,
+       "base_price": "0,41 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19240072": {
+       "pzn": "19240072",
+       "family": "19240043",
+       "brand": "Stada",
+       "name": "Bilastin STADA® 20 mg Tabletten",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1739,
+       "strike": 2437,
+       "base_price": "0,35 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2937,45 +2978,6 @@
        "price": 1229,
        "strike": 1549,
        "base_price": "0,61 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240043": {
-       "pzn": "19240043",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "10 St",
-       "form": "Tabletten",
-       "price": 439,
-       "strike": 596,
-       "base_price": "0,44 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240066": {
-       "pzn": "19240066",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 819,
-       "strike": 1069,
-       "base_price": "0,41 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19240072": {
-       "pzn": "19240072",
-       "family": "19240043",
-       "brand": "Stada",
-       "name": "Bilastin STADA® 20 mg Tabletten",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 1739,
-       "strike": 2437,
-       "base_price": "0,35 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-11T15:30:49Z"
+ "updated_at": "2026-12-11T16:01:06Z"
 }
