@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-11T11:45:41Z",
+  "shop": "aponeo",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Velgastin",
+  "pzn": "17824136",
+  "name": "Velgastin® Suspension zum Einnehmen bei Blähungen 50 ml",
+  "old": 749,
+  "new": 799,
+  "text": "VK 7,49 € → 7,99 €"
+ },
+ {
+  "ts": "2026-12-11T11:45:41Z",
+  "shop": "aponeo",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Espumisan",
+  "pzn": "01320445",
+  "name": "Espumisan Perlen Weichkapseln 100 St",
+  "old": 1382,
+  "new": 1367,
+  "text": "VK 13,82 € → 13,67 €"
+ },
+ {
+  "ts": "2026-12-11T11:45:41Z",
+  "shop": "aponeo",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Lefax",
+  "pzn": "13248486",
+  "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon 50 St",
+  "old": 1581,
+  "new": 1591,
+  "text": "VK 15,81 € → 15,91 €"
+ },
+ {
   "ts": "2026-12-11T11:30:51Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11962,41 +11998,5 @@
   "old": 91,
   "new": 92,
   "text": "Platz 91 → 92"
- },
- {
-  "ts": "2026-12-09T14:43:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08115973",
-  "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
-  "old": 81,
-  "new": 82,
-  "text": "Platz 81 → 82"
- },
- {
-  "ts": "2026-12-09T14:43:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02418212",
-  "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-  "old": 58,
-  "new": 59,
-  "text": "Platz 58 → 59"
- },
- {
-  "ts": "2026-12-09T14:43:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "15745622",
-  "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-  "old": 54,
-  "new": 55,
-  "text": "Platz 54 → 55"
  }
 ]

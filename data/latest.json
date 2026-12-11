@@ -1563,7 +1563,7 @@
        "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon",
        "pack": "50 St",
        "form": "Granulat",
-       "price": 1581,
+       "price": 1591,
        "strike": 1999,
        "base_price": "0,32 € / 1 St",
        "seller": "aponeo",
@@ -1654,7 +1654,7 @@
        "name": "Espumisan Perlen Weichkapseln",
        "pack": "100 St",
        "form": "Weichkapseln",
-       "price": 1382,
+       "price": 1367,
        "strike": 1738,
        "base_price": "0,14 € / 1 St",
        "seller": "aponeo",
@@ -1953,9 +1953,9 @@
        "name": "Velgastin® Suspension zum Einnehmen bei Blähungen",
        "pack": "50 ml",
        "form": "Suspension zum Einnehmen",
-       "price": 749,
+       "price": 799,
        "strike": null,
-       "base_price": "149,80 € / 1 l",
+       "base_price": "159,80 € / 1 l",
        "seller": "aponeo",
        "available": true
       },
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-11T11:30:51Z"
+ "updated_at": "2026-12-11T11:45:41Z"
 }
