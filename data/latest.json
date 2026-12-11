@@ -157,7 +157,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 15,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -171,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 19,
+       "position": 18,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -2108,6 +2108,23 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
+      "02246596": {
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "brand": "Stada",
+       "own": false,
+       "position": 44,
+       "ad_slots": [
+        5
+       ],
+       "pzns": [
+        "02246596",
+        "02246604",
+        "02246610",
+        "02246627",
+        "08108731"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2246596/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
+      },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
@@ -2232,21 +2249,6 @@
         "18890543"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18890543/bitosen-20-mg-schmelztabletten.htm"
-      },
-      "02246596": {
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "brand": "Stada",
-       "own": false,
-       "position": 44,
-       "ad_slots": [],
-       "pzns": [
-        "02246596",
-        "02246604",
-        "02246610",
-        "02246627",
-        "08108731"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2246604/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
       },
       "16610025": {
        "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
@@ -2560,6 +2562,71 @@
        "price": 1119,
        "strike": 1499,
        "base_price": "0,56 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246596": {
+       "pzn": "02246596",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "7 St",
+       "form": "Filmtabletten",
+       "price": 259,
+       "strike": 413,
+       "base_price": "0,37 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246604": {
+       "pzn": "02246604",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 649,
+       "strike": 984,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246610": {
+       "pzn": "02246610",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1559,
+       "strike": 2188,
+       "base_price": "0,31 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246627": {
+       "pzn": "02246627",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 2889,
+       "strike": 4058,
+       "base_price": "0,29 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108731": {
+       "pzn": "08108731",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": 5749,
+       "strike": 8116,
+       "base_price": "0,29 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3015,71 +3082,6 @@
        "price": 1439,
        "strike": 1750,
        "base_price": "0,48 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246596": {
-       "pzn": "02246596",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "7 St",
-       "form": "Filmtabletten",
-       "price": 259,
-       "strike": 413,
-       "base_price": "0,37 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246604": {
-       "pzn": "02246604",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 649,
-       "strike": 984,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246610": {
-       "pzn": "02246610",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1559,
-       "strike": 2188,
-       "base_price": "0,31 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246627": {
-       "pzn": "02246627",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 2889,
-       "strike": 4058,
-       "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108731": {
-       "pzn": "08108731",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 5749,
-       "strike": 8116,
-       "base_price": "0,29 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-11T04:01:00Z"
+ "updated_at": "2026-12-11T04:30:48Z"
 }
