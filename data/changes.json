@@ -1,5 +1,65 @@
 [
  {
+  "ts": "2026-12-11T11:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 9,
+  "new": 10,
+  "text": "Platz 9 → 10"
+ },
+ {
+  "ts": "2026-12-11T11:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "00893334",
+  "name": "Sab simplex®",
+  "old": 8,
+  "new": 9,
+  "text": "Platz 8 → 9"
+ },
+ {
+  "ts": "2026-12-11T11:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563842",
+  "name": "Lefax® Pump-Liquid gegen Blähungen",
+  "old": 7,
+  "new": 8,
+  "text": "Platz 7 → 8"
+ },
+ {
+  "ts": "2026-12-11T11:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537847",
+  "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+  "old": 6,
+  "new": 7,
+  "text": "Platz 6 → 7"
+ },
+ {
+  "ts": "2026-12-11T11:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563813",
+  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+  "old": 5,
+  "new": 6,
+  "text": "Platz 5 → 6"
+ },
+ {
   "ts": "2026-12-11T10:30:52Z",
   "shop": "aponeo",
   "product": "espumisan",
@@ -11938,65 +11998,5 @@
   "old": 36,
   "new": 37,
   "text": "Platz 36 → 37"
- },
- {
-  "ts": "2026-12-09T14:43:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "01592439",
-  "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-  "old": 34,
-  "new": 35,
-  "text": "Platz 34 → 35"
- },
- {
-  "ts": "2026-12-09T14:43:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890483",
-  "name": "Bitosen®* 20 mg Tabletten bei Allergien",
-  "old": 32,
-  "new": 33,
-  "text": "Platz 32 → 33"
- },
- {
-  "ts": "2026-12-09T14:43:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "19427451",
-  "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
-  "old": 15,
-  "new": 16,
-  "text": "Platz 15 → 16"
- },
- {
-  "ts": "2026-12-09T14:43:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "18082932",
-  "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
-  "old": 14,
-  "new": 15,
-  "text": "Platz 14 → 15"
- },
- {
-  "ts": "2026-12-09T14:43:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "17145932",
-  "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
-  "old": 8,
-  "new": 9,
-  "text": "Platz 8 → 9"
  }
 ]
