@@ -1954,7 +1954,7 @@
        "pack": "50 ml",
        "form": "Suspension zum Einnehmen",
        "price": 599,
-       "strike": 719,
+       "strike": 763,
        "base_price": "119,80 € / 1 l",
        "seller": "aponeo",
        "available": true
@@ -1993,7 +1993,7 @@
        "pack": "100 ml",
        "form": "Suspension zum Einnehmen",
        "price": 1199,
-       "strike": 1390,
+       "strike": 1500,
        "base_price": "119,90 € / 1 l",
        "seller": "aponeo",
        "available": false
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-11T05:30:48Z"
+ "updated_at": "2026-12-11T06:00:58Z"
 }
