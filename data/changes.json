@@ -1,5 +1,65 @@
 [
  {
+  "ts": "2026-12-11T05:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 10,
+  "new": 9,
+  "text": "Platz 10 → 9"
+ },
+ {
+  "ts": "2026-12-11T05:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "00893334",
+  "name": "Sab simplex®",
+  "old": 9,
+  "new": 8,
+  "text": "Platz 9 → 8"
+ },
+ {
+  "ts": "2026-12-11T05:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563842",
+  "name": "Lefax® Pump-Liquid gegen Blähungen",
+  "old": 8,
+  "new": 7,
+  "text": "Platz 8 → 7"
+ },
+ {
+  "ts": "2026-12-11T05:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537847",
+  "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+  "old": 7,
+  "new": 6,
+  "text": "Platz 7 → 6"
+ },
+ {
+  "ts": "2026-12-11T05:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563813",
+  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+  "old": 6,
+  "new": 5,
+  "text": "Platz 6 → 5"
+ },
+ {
   "ts": "2026-12-11T04:30:48Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11938,65 +11998,5 @@
   "old": 184,
   "new": 91,
   "text": "Platz 184 → 91"
- },
- {
-  "ts": "2026-12-09T13:30:54Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "17145932",
-  "name": "Desloratadin-ADGC 5 mg Filmtabletten 20 St",
-  "old": 95,
-  "new": 89,
-  "text": "Platz 95 → 89"
- },
- {
-  "ts": "2026-12-09T13:30:54Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "16610031",
-  "name": "Desloratadin STADA® 5 mg Filmtabletten 50 St",
-  "old": 83,
-  "new": 84,
-  "text": "Platz 83 → 84"
- },
- {
-  "ts": "2026-12-09T13:30:54Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890537",
-  "name": "Bitosen 20 mg Schmelztabletten 20 St",
-  "old": 94,
-  "new": 83,
-  "text": "Platz 94 → 83"
- },
- {
-  "ts": "2026-12-09T13:30:54Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "03897166",
-  "name": "LORA-ADGC Tabletten 20 St",
-  "old": 107,
-  "new": 78,
-  "text": "Platz 107 → 78"
- },
- {
-  "ts": "2026-12-09T13:30:54Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02246610",
-  "name": "Cetirizin STADA 10 mg Filmtabletten 50 St",
-  "old": 88,
-  "new": 67,
-  "text": "Platz 88 → 67"
  }
 ]
