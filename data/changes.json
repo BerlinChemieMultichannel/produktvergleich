@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-11T04:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 18,
+  "new": 19,
+  "text": "Platz 18 → 19"
+ },
+ {
+  "ts": "2026-12-11T04:01:00Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 14,
+  "new": 15,
+  "text": "Platz 14 → 15"
+ },
+ {
   "ts": "2026-12-11T03:30:56Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 97,
   "new": 64,
   "text": "Platz 97 → 64"
- },
- {
-  "ts": "2026-12-09T13:30:54Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "19427474",
-  "name": "Bilastin ADGC 20 mg Tabletten bei Allergie 50 St",
-  "old": 52,
-  "new": 59,
-  "text": "Platz 52 → 59"
- },
- {
-  "ts": "2026-12-09T13:30:54Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "17145949",
-  "name": "Desloratadin-ADGC 5 mg Filmtabletten 50 St",
-  "old": 66,
-  "new": 57,
-  "text": "Platz 66 → 57"
  }
 ]
