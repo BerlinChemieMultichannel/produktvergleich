@@ -157,7 +157,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 14,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -171,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 18,
+       "position": 19,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 22,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 23,
+       "position": 24,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 26,
+       "position": 27,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +222,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 32,
+       "position": 33,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -235,7 +235,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 33,
+       "position": 34,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -248,7 +248,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 45,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -260,7 +260,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 46,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -273,7 +273,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 50,
+       "position": 51,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -287,7 +287,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 51,
+       "position": 52,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -302,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 79,
+       "position": 80,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 150,
+       "position": 151,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -2060,23 +2060,19 @@
     "shop-apotheke": {
      "total": 126,
      "families": {
-      "18181918": {
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "brand": "Allegra",
+      "02418212": {
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "brand": "Stada",
        "own": false,
-       "position": null,
+       "position": 58,
        "ad_slots": [
         1
        ],
        "pzns": [
-        "08109148",
-        "18113489",
-        "18113578",
-        "18181918",
-        "19904247",
-        "08149272"
+        "02418212",
+        "08140804"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
       },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
@@ -2107,6 +2103,24 @@
         "18878884"
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
+      },
+      "18181918": {
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "brand": "Allegra",
+       "own": false,
+       "position": null,
+       "ad_slots": [
+        5
+       ],
+       "pzns": [
+        "08109148",
+        "18113489",
+        "18113578",
+        "18181918",
+        "19904247",
+        "08149272"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
@@ -2275,18 +2289,6 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
       },
-      "02418212": {
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "brand": "Stada",
-       "own": false,
-       "position": 58,
-       "ad_slots": [],
-       "pzns": [
-        "02418212",
-        "08140804"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
-      },
       "08115973": {
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
@@ -2355,81 +2357,29 @@
       }
      },
      "items": {
-      "08109148": {
-       "pzn": "08109148",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "2x20 St",
-       "form": "Tabletten",
-       "price": 1799,
-       "strike": 2798,
-       "base_price": "0,45 € / 1 St",
+      "02418212": {
+       "pzn": "02418212",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 839,
+       "strike": 1395,
+       "base_price": "55,93 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "18113489": {
-       "pzn": "18113489",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 999,
-       "strike": 1399,
-       "base_price": "0,50 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18113578": {
-       "pzn": "18113578",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 2159,
-       "strike": 3149,
-       "base_price": "0,43 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18181918": {
-       "pzn": "18181918",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "6 St",
-       "form": "Tabletten",
-       "price": 349,
-       "strike": 569,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19904247": {
-       "pzn": "19904247",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "100 St",
-       "form": "Tabletten",
-       "price": 4379,
-       "strike": 5968,
-       "base_price": "0,44 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08149272": {
-       "pzn": "08149272",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "2x100 St",
-       "form": "Tabletten",
-       "price": 8759,
-       "strike": 11936,
-       "base_price": "0,44 € / 1 St",
+      "08140804": {
+       "pzn": "08140804",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "2x150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 1619,
+       "strike": 2790,
+       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2560,6 +2510,84 @@
        "price": 1119,
        "strike": 1499,
        "base_price": "0,56 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08109148": {
+       "pzn": "08109148",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x20 St",
+       "form": "Tabletten",
+       "price": 1799,
+       "strike": 2798,
+       "base_price": "0,45 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18113489": {
+       "pzn": "18113489",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 999,
+       "strike": 1399,
+       "base_price": "0,50 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18113578": {
+       "pzn": "18113578",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 2159,
+       "strike": 3149,
+       "base_price": "0,43 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18181918": {
+       "pzn": "18181918",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "6 St",
+       "form": "Tabletten",
+       "price": 349,
+       "strike": 569,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19904247": {
+       "pzn": "19904247",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 4379,
+       "strike": 5968,
+       "base_price": "0,44 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08149272": {
+       "pzn": "08149272",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x100 St",
+       "form": "Tabletten",
+       "price": 8759,
+       "strike": 11936,
+       "base_price": "0,44 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3171,32 +3199,6 @@
        "price": 2889,
        "strike": 4465,
        "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02418212": {
-       "pzn": "02418212",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 839,
-       "strike": 1395,
-       "base_price": "55,93 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08140804": {
-       "pzn": "08140804",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "2x150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 1619,
-       "strike": 2790,
-       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-12T05:00:59Z"
+ "updated_at": "2026-12-12T05:30:49Z"
 }
