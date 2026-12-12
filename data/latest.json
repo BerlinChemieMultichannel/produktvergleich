@@ -2060,23 +2060,19 @@
     "shop-apotheke": {
      "total": 126,
      "families": {
-      "18878890": {
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "brand": "Allegra",
+      "02418212": {
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "brand": "Stada",
        "own": false,
-       "position": 37,
+       "position": 58,
        "ad_slots": [
         1
        ],
        "pzns": [
-        "08111563",
-        "08111564",
-        "08111565",
-        "08111566",
-        "18878890",
-        "18878909"
+        "02418212",
+        "08140804"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/8111563/allegra-allergietabletten.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
       },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
@@ -2209,6 +2205,22 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
       },
+      "18878890": {
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "brand": "Allegra",
+       "own": false,
+       "position": 37,
+       "ad_slots": [],
+       "pzns": [
+        "08111563",
+        "08111564",
+        "08111565",
+        "08111566",
+        "18878890",
+        "18878909"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
+      },
       "19240043": {
        "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
@@ -2276,18 +2288,6 @@
         "15745645"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
-      },
-      "02418212": {
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "brand": "Stada",
-       "own": false,
-       "position": 58,
-       "ad_slots": [],
-       "pzns": [
-        "02418212",
-        "08140804"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
       },
       "08115973": {
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
@@ -2357,81 +2357,29 @@
       }
      },
      "items": {
-      "08111563": {
-       "pzn": "08111563",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "2x20 St",
-       "form": "Schmelztabletten",
-       "price": 2379,
-       "strike": 3098,
-       "base_price": "0,59 € / 1 St",
+      "02418212": {
+       "pzn": "02418212",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 839,
+       "strike": 1395,
+       "base_price": "55,93 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "08111564": {
-       "pzn": "08111564",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "3x20 St",
-       "form": "Schmelztabletten",
-       "price": 3499,
-       "strike": 4647,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111565": {
-       "pzn": "08111565",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "4x20 St",
-       "form": "Schmelztabletten",
-       "price": 4579,
-       "strike": 6196,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111566": {
-       "pzn": "08111566",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "5x20 St",
-       "form": "Schmelztabletten",
-       "price": 5659,
-       "strike": 7745,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878890": {
-       "pzn": "18878890",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "6 St",
-       "form": "Schmelztabletten",
-       "price": 449,
-       "strike": 631,
-       "base_price": "0,75 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878909": {
-       "pzn": "18878909",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "20 St",
-       "form": "Schmelztabletten",
-       "price": 1229,
-       "strike": 1549,
-       "base_price": "0,61 € / 1 St",
+      "08140804": {
+       "pzn": "08140804",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "2x150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 1619,
+       "strike": 2790,
+       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2942,6 +2890,84 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "08111563": {
+       "pzn": "08111563",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "2x20 St",
+       "form": "Schmelztabletten",
+       "price": 2379,
+       "strike": 3098,
+       "base_price": "0,59 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111564": {
+       "pzn": "08111564",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "3x20 St",
+       "form": "Schmelztabletten",
+       "price": 3499,
+       "strike": 4647,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111565": {
+       "pzn": "08111565",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "4x20 St",
+       "form": "Schmelztabletten",
+       "price": 4579,
+       "strike": 6196,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111566": {
+       "pzn": "08111566",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "5x20 St",
+       "form": "Schmelztabletten",
+       "price": 5659,
+       "strike": 7745,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878890": {
+       "pzn": "18878890",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "6 St",
+       "form": "Schmelztabletten",
+       "price": 449,
+       "strike": 631,
+       "base_price": "0,75 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878909": {
+       "pzn": "18878909",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "20 St",
+       "form": "Schmelztabletten",
+       "price": 1229,
+       "strike": 1549,
+       "base_price": "0,61 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "19240043": {
        "pzn": "19240043",
        "family": "19240043",
@@ -3173,32 +3199,6 @@
        "price": 2889,
        "strike": 4465,
        "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02418212": {
-       "pzn": "02418212",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 839,
-       "strike": 1395,
-       "base_price": "55,93 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08140804": {
-       "pzn": "08140804",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "2x150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 1619,
-       "strike": 2790,
-       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-12T16:00:56Z"
+ "updated_at": "2026-12-12T16:31:01Z"
 }
