@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-12T12:00:56Z",
+  "shop": "aponeo",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Espumisan",
+  "pzn": "01320445",
+  "name": "Espumisan Perlen Weichkapseln 100 St",
+  "old": 1367,
+  "new": 1372,
+  "text": "VK 13,67 € → 13,72 €"
+ },
+ {
+  "ts": "2026-12-12T12:00:56Z",
+  "shop": "aponeo",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Lefax",
+  "pzn": "13248486",
+  "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon 50 St",
+  "old": 1591,
+  "new": 1581,
+  "text": "VK 15,91 € → 15,81 €"
+ },
+ {
   "ts": "2026-12-12T09:30:58Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 9,
   "new": 8,
   "text": "Platz 9 → 8"
- },
- {
-  "ts": "2026-12-10T12:01:01Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "01592439",
-  "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-  "old": 36,
-  "new": 35,
-  "text": "Platz 36 → 35"
- },
- {
-  "ts": "2026-12-10T12:01:01Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18181918",
-  "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-  "old": 6,
-  "new": null,
-  "text": "Platz 6 → –"
  }
 ]

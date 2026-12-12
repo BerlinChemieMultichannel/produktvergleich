@@ -1563,7 +1563,7 @@
        "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon",
        "pack": "50 St",
        "form": "Granulat",
-       "price": 1591,
+       "price": 1581,
        "strike": 1999,
        "base_price": "0,32 € / 1 St",
        "seller": "aponeo",
@@ -1706,7 +1706,7 @@
        "name": "Espumisan Perlen Weichkapseln",
        "pack": "100 St",
        "form": "Weichkapseln",
-       "price": 1367,
+       "price": 1372,
        "strike": 1738,
        "base_price": "0,14 € / 1 St",
        "seller": "aponeo",
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-12T11:30:57Z"
+ "updated_at": "2026-12-12T12:00:56Z"
 }
