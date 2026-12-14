@@ -2074,7 +2074,7 @@
         "16610031",
         "16610048"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/16610025/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/16610031/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
       },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
@@ -2110,10 +2110,8 @@
        "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
        "brand": "Allegra",
        "own": false,
-       "position": null,
-       "ad_slots": [
-        5
-       ],
+       "position": 6,
+       "ad_slots": [],
        "pzns": [
         "08109148",
         "18113489",
@@ -4444,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-14T06:30:54Z"
+ "updated_at": "2026-12-14T07:01:01Z"
 }

@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-14T07:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "18181918",
+  "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+  "old": null,
+  "new": 6,
+  "text": "Platz – → 6"
+ },
+ {
   "ts": "2026-12-14T06:30:54Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 55,
   "new": 53,
   "text": "Platz 55 → 53"
- },
- {
-  "ts": "2026-12-12T23:01:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "16610025",
-  "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-  "old": 48,
-  "new": 46,
-  "text": "Platz 48 → 46"
  }
 ]
