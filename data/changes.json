@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-14T10:31:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "03519458",
+  "name": "Sab simplex®",
+  "old": 151,
+  "new": 152,
+  "text": "Platz 151 → 152"
+ },
+ {
   "ts": "2026-12-14T10:01:04Z",
   "shop": "aponeo",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 41,
   "new": 40,
   "text": "Platz 41 → 40"
- },
- {
-  "ts": "2026-12-13T06:00:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "19240043",
-  "name": "Bilastin STADA® 20 mg Tabletten",
-  "old": 38,
-  "new": 37,
-  "text": "Platz 38 → 37"
  }
 ]
