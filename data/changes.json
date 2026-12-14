@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-14T00:30:54Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 18,
+  "new": 19,
+  "text": "Platz 18 → 19"
+ },
+ {
+  "ts": "2026-12-14T00:30:54Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 14,
+  "new": 15,
+  "text": "Platz 14 → 15"
+ },
+ {
   "ts": "2026-12-13T23:01:03Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 23,
   "new": 22,
   "text": "Platz 23 → 22"
- },
- {
-  "ts": "2026-12-12T21:58:27Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Espumisan",
-  "family": "06890466",
-  "name": "Espumisan® Emulsion",
-  "old": 18,
-  "new": 17,
-  "text": "Platz 18 → 17"
- },
- {
-  "ts": "2026-12-12T21:58:27Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "02487940",
-  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-  "old": 14,
-  "new": 13,
-  "text": "Platz 14 → 13"
  }
 ]
