@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-14T18:30:49Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "18181918",
+  "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+  "old": null,
+  "new": 6,
+  "text": "Platz – → 6"
+ },
+ {
   "ts": "2026-12-14T18:01:15Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 47,
   "new": 46,
   "text": "Platz 47 → 46"
- },
- {
-  "ts": "2026-12-13T13:01:02Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02246596",
-  "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-  "old": 43,
-  "new": 42,
-  "text": "Platz 43 → 42"
  }
 ]
