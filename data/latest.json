@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 22,
+       "position": 21,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 23,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 26,
+       "position": 25,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +222,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 29,
+       "position": 28,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -235,7 +235,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 33,
+       "position": 32,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -248,7 +248,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 34,
+       "position": 33,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -261,7 +261,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -273,7 +273,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 51,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -287,7 +287,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 64,
+       "position": 63,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -302,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 75,
+       "position": 74,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 152,
+       "position": 151,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -1524,9 +1524,9 @@
        "name": "Lefax extra Kautabletten",
        "pack": "50 St",
        "form": "Kautabletten",
-       "price": 1349,
+       "price": 1319,
        "strike": 1566,
-       "base_price": "0,27 € / 1 St",
+       "base_price": "0,26 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -1563,7 +1563,7 @@
        "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon",
        "pack": "50 St",
        "form": "Granulat",
-       "price": 1581,
+       "price": 1591,
        "strike": 1999,
        "base_price": "0,32 € / 1 St",
        "seller": "aponeo",
@@ -1641,9 +1641,9 @@
        "name": "Lefax Pump Liquid",
        "pack": "50 ml",
        "form": "Pumplösung",
-       "price": 875,
+       "price": 865,
        "strike": 1150,
-       "base_price": "175,00 € / 1 l",
+       "base_price": "173,00 € / 1 l",
        "seller": "aponeo",
        "available": true
       },
@@ -2076,7 +2076,7 @@
         "19904247",
         "08149272"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/19904247/allegra-allergietabletten-schnell-bei-heuschnupfen-und-ganzjaehrigen-allergien-macht-nicht-muede-antihistaminikum.htm"
       },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
@@ -4106,7 +4106,7 @@
        "name": "LORA-ADGC Tabletten",
        "pack": "20 St",
        "form": "Tabletten",
-       "price": 481,
+       "price": 477,
        "strike": 797,
        "base_price": "0,24 € / 1 St",
        "seller": "aponeo",
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-15T11:30:54Z"
+ "updated_at": "2026-12-15T12:01:04Z"
 }
