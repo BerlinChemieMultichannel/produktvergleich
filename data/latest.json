@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 24,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 27,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -217,6 +217,19 @@
         "18823251"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18823251/lefaxan-protect-bei-wiederkehrenden-funktionellen-blaehungen-und-blaehbauch.htm"
+      },
+      "05703858": {
+       "name": "Espumisan® Gold Perlen gegen Blähungen",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 29,
+       "ad_slots": [],
+       "pzns": [
+        "05703858",
+        "05703864",
+        "08116349"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/5703864/espumisan-gold.htm"
       },
       "00614943": {
        "name": "Lefax® extra Flüssigkapseln",
@@ -248,26 +261,13 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 46,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "08116697",
         "09013180"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/9013180/lefax-extra-lemon-fresh.htm"
-      },
-      "05703858": {
-       "name": "Espumisan® Gold Perlen gegen Blähungen",
-       "brand": "Espumisan",
-       "own": true,
-       "position": 47,
-       "ad_slots": [],
-       "pzns": [
-        "05703858",
-        "05703864",
-        "08116349"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/5703864/espumisan-gold.htm"
       },
       "06882030": {
        "name": "Espumisan® Kautabletten",
@@ -302,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 80,
+       "position": 79,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 153,
+       "position": 152,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -767,6 +767,45 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "05703858": {
+       "pzn": "05703858",
+       "family": "05703858",
+       "brand": "Espumisan",
+       "name": "Espumisan® Gold Perlen gegen Blähungen",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 559,
+       "strike": 697,
+       "base_price": "0,28 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "05703864": {
+       "pzn": "05703864",
+       "family": "05703858",
+       "brand": "Espumisan",
+       "name": "Espumisan® Gold Perlen gegen Blähungen",
+       "pack": "40 St",
+       "form": "Weichkapseln",
+       "price": 999,
+       "strike": 1197,
+       "base_price": "0,25 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08116349": {
+       "pzn": "08116349",
+       "family": "05703858",
+       "brand": "Espumisan",
+       "name": "Espumisan® Gold Perlen gegen Blähungen",
+       "pack": "2x40 St",
+       "form": "Weichkapseln",
+       "price": 1929,
+       "strike": 2394,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "00614943": {
        "pzn": "00614943",
        "family": "00614943",
@@ -868,45 +907,6 @@
        "price": 769,
        "strike": 779,
        "base_price": "0,48 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "05703858": {
-       "pzn": "05703858",
-       "family": "05703858",
-       "brand": "Espumisan",
-       "name": "Espumisan® Gold Perlen gegen Blähungen",
-       "pack": "20 St",
-       "form": "Weichkapseln",
-       "price": 559,
-       "strike": 697,
-       "base_price": "0,28 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "05703864": {
-       "pzn": "05703864",
-       "family": "05703858",
-       "brand": "Espumisan",
-       "name": "Espumisan® Gold Perlen gegen Blähungen",
-       "pack": "40 St",
-       "form": "Weichkapseln",
-       "price": 999,
-       "strike": 1197,
-       "base_price": "0,25 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08116349": {
-       "pzn": "08116349",
-       "family": "05703858",
-       "brand": "Espumisan",
-       "name": "Espumisan® Gold Perlen gegen Blähungen",
-       "pack": "2x40 St",
-       "form": "Weichkapseln",
-       "price": 1929,
-       "strike": 2394,
-       "base_price": "0,24 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-15T00:30:50Z"
+ "updated_at": "2026-12-15T01:01:14Z"
 }
