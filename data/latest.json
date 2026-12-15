@@ -88,7 +88,7 @@
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 5,
+       "position": 6,
        "ad_slots": [],
        "pzns": [
         "02563813",
@@ -102,7 +102,7 @@
        "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "08106427",
@@ -116,7 +116,7 @@
        "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
-       "position": 7,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "02563842",
@@ -129,7 +129,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 8,
+       "position": 9,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -2076,7 +2076,7 @@
         "19904247",
         "08149272"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/8109148/allegra-allergietabletten.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
       },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
@@ -2124,7 +2124,7 @@
         "18878890",
         "18878909"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/8111563/allegra-allergietabletten.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-15T21:01:01Z"
+ "updated_at": "2026-12-15T21:30:48Z"
 }
