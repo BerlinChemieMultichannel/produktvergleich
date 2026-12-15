@@ -1,5 +1,53 @@
 [
  {
+  "ts": "2026-12-15T05:30:52Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "08115974",
+  "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
+  "old": 93,
+  "new": 92,
+  "text": "Platz 93 → 92"
+ },
+ {
+  "ts": "2026-12-15T05:30:52Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 19,
+  "new": 18,
+  "text": "Platz 19 → 18"
+ },
+ {
+  "ts": "2026-12-15T05:30:52Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 16,
+  "new": 15,
+  "text": "Platz 16 → 15"
+ },
+ {
+  "ts": "2026-12-15T05:30:52Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 14,
+  "new": 13,
+  "text": "Platz 14 → 13"
+ },
+ {
   "ts": "2026-12-15T05:01:17Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11950,53 +11998,5 @@
   "old": 38,
   "new": 37,
   "text": "Platz 38 → 37"
- },
- {
-  "ts": "2026-12-13T20:01:08Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18878890",
-  "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-  "old": 37,
-  "new": 36,
-  "text": "Platz 37 → 36"
- },
- {
-  "ts": "2026-12-13T20:01:08Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "01592439",
-  "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-  "old": 35,
-  "new": 34,
-  "text": "Platz 35 → 34"
- },
- {
-  "ts": "2026-12-13T20:01:08Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890483",
-  "name": "Bitosen®* 20 mg Tabletten bei Allergien",
-  "old": 33,
-  "new": 32,
-  "text": "Platz 33 → 32"
- },
- {
-  "ts": "2026-12-13T20:01:08Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "19427451",
-  "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
-  "old": 16,
-  "new": 15,
-  "text": "Platz 16 → 15"
  }
 ]
