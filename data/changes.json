@@ -1,5 +1,53 @@
 [
  {
+  "ts": "2026-12-15T16:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06882030",
+  "name": "Espumisan® Kautabletten",
+  "old": 49,
+  "new": 50,
+  "text": "Platz 49 → 50"
+ },
+ {
+  "ts": "2026-12-15T16:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "09013180",
+  "name": "Lefax® extra Lemon Fresh",
+  "old": 46,
+  "new": 47,
+  "text": "Platz 46 → 47"
+ },
+ {
+  "ts": "2026-12-15T16:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "01320451",
+  "name": "Espumisan® Perlen",
+  "old": 62,
+  "new": 34,
+  "text": "Platz 62 → 34"
+ },
+ {
+  "ts": "2026-12-15T16:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Espumisan",
+  "pzn": "01320439",
+  "name": "Espumisan® Perlen 50 St",
+  "old": null,
+  "new": 899,
+  "text": "VK – → 8,99 €"
+ },
+ {
   "ts": "2026-12-15T15:30:54Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11950,53 +11998,5 @@
   "old": 92,
   "new": 91,
   "text": "Platz 92 → 91"
- },
- {
-  "ts": "2026-12-14T08:30:52Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08115973",
-  "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
-  "old": 82,
-  "new": 81,
-  "text": "Platz 82 → 81"
- },
- {
-  "ts": "2026-12-14T08:30:52Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02418212",
-  "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-  "old": 58,
-  "new": 57,
-  "text": "Platz 58 → 57"
- },
- {
-  "ts": "2026-12-14T08:30:52Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "15745622",
-  "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-  "old": 54,
-  "new": 53,
-  "text": "Platz 54 → 53"
- },
- {
-  "ts": "2026-12-14T08:30:52Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "16610025",
-  "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-  "old": 45,
-  "new": 44,
-  "text": "Platz 45 → 44"
  }
 ]
