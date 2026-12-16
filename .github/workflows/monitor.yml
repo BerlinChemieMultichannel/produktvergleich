@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -66,7 +66,29 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      - id: deploy
+
+      # GitHub findet das eben hochgeladene Seitenpaket sporadisch nicht
+      # ("No artifacts named github-pages"), daher bis zu zwei Wiederholungen mit Pause.
+      - name: Seite veröffentlichen
+        id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Pause vor 2. Versuch
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+      - name: Seite veröffentlichen (2. Versuch)
+        id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Pause vor 3. Versuch
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 60
+      - name: Seite veröffentlichen (3. Versuch)
+        id: deploy3
+        if: steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       - name: Fehlschlag des Abrufs melden
