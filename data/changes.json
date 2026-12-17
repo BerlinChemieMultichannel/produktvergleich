@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-17T12:30:55Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 17,
+  "new": 16,
+  "text": "Platz 17 → 16"
+ },
+ {
+  "ts": "2026-12-17T12:30:55Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 14,
+  "new": 13,
+  "text": "Platz 14 → 13"
+ },
+ {
+  "ts": "2026-12-17T12:30:55Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 12,
+  "new": 11,
+  "text": "Platz 12 → 11"
+ },
+ {
   "ts": "2026-12-17T12:01:02Z",
   "shop": "aponeo",
   "product": "bitosen",
@@ -11962,41 +11998,5 @@
   "old": 8,
   "new": 7,
   "text": "Platz 8 → 7"
- },
- {
-  "ts": "2026-12-16T12:01:09Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "10537847",
-  "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-  "old": 7,
-  "new": 6,
-  "text": "Platz 7 → 6"
- },
- {
-  "ts": "2026-12-16T12:01:09Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "02563813",
-  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
-  "old": 6,
-  "new": 5,
-  "text": "Platz 6 → 5"
- },
- {
-  "ts": "2026-12-16T11:30:48Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Sab simplex",
-  "family": "03519458",
-  "name": "Sab simplex®",
-  "old": 152,
-  "new": 153,
-  "text": "Platz 152 → 153"
  }
 ]
