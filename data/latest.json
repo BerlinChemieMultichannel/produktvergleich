@@ -2108,20 +2108,22 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "15745622": {
-       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+      "02246596": {
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 54,
+       "position": 43,
        "ad_slots": [
         5
        ],
        "pzns": [
-        "15745622",
-        "15745639",
-        "15745645"
+        "02246596",
+        "02246604",
+        "02246610",
+        "02246627",
+        "08108731"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/2246610/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
@@ -2248,21 +2250,6 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18890543/bitosen-20-mg-schmelztabletten.htm"
       },
-      "02246596": {
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "brand": "Stada",
-       "own": false,
-       "position": 43,
-       "ad_slots": [],
-       "pzns": [
-        "02246596",
-        "02246604",
-        "02246610",
-        "02246627",
-        "08108731"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2246604/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
-      },
       "16610025": {
        "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
        "brand": "Stada",
@@ -2276,6 +2263,19 @@
         "16610048"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/16610031/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
+      },
+      "15745622": {
+       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "brand": "Stada",
+       "own": false,
+       "position": 54,
+       "ad_slots": [],
+       "pzns": [
+        "15745622",
+        "15745639",
+        "15745645"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
       },
       "02418212": {
        "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
@@ -2565,41 +2565,67 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "15745622": {
-       "pzn": "15745622",
-       "family": "15745622",
+      "02246596": {
+       "pzn": "02246596",
+       "family": "02246596",
        "brand": "Stada",
-       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "7 St",
+       "form": "Filmtabletten",
+       "price": 259,
+       "strike": 419,
+       "base_price": "0,37 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246604": {
+       "pzn": "02246604",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "pack": "20 St",
        "form": "Filmtabletten",
-       "price": 629,
-       "strike": 1078,
+       "price": 649,
+       "strike": 984,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246610": {
+       "pzn": "02246610",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1559,
+       "strike": 2218,
        "base_price": "0,31 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "15745639": {
-       "pzn": "15745639",
-       "family": "15745622",
+      "02246627": {
+       "pzn": "02246627",
+       "family": "02246596",
        "brand": "Stada",
-       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1499,
-       "strike": 2497,
-       "base_price": "0,30 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "15745645": {
-       "pzn": "15745645",
-       "family": "15745622",
-       "brand": "Stada",
-       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "pack": "100 St",
        "form": "Filmtabletten",
        "price": 2889,
-       "strike": 4498,
+       "strike": 4077,
+       "base_price": "0,29 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108731": {
+       "pzn": "08108731",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": 5749,
+       "strike": 8154,
        "base_price": "0,29 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
@@ -3059,71 +3085,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "02246596": {
-       "pzn": "02246596",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "7 St",
-       "form": "Filmtabletten",
-       "price": 259,
-       "strike": 419,
-       "base_price": "0,37 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246604": {
-       "pzn": "02246604",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 649,
-       "strike": 984,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246610": {
-       "pzn": "02246610",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1559,
-       "strike": 2218,
-       "base_price": "0,31 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246627": {
-       "pzn": "02246627",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 2889,
-       "strike": 4077,
-       "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108731": {
-       "pzn": "08108731",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 5749,
-       "strike": 8154,
-       "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "08108729": {
        "pzn": "08108729",
        "family": "16610025",
@@ -3173,6 +3134,45 @@
        "price": 3319,
        "strike": 4584,
        "base_price": "0,33 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "15745622": {
+       "pzn": "15745622",
+       "family": "15745622",
+       "brand": "Stada",
+       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 629,
+       "strike": 1078,
+       "base_price": "0,31 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "15745639": {
+       "pzn": "15745639",
+       "family": "15745622",
+       "brand": "Stada",
+       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1499,
+       "strike": 2497,
+       "base_price": "0,30 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "15745645": {
+       "pzn": "15745645",
+       "family": "15745622",
+       "brand": "Stada",
+       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 2889,
+       "strike": 4498,
+       "base_price": "0,29 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-17T15:30:51Z"
+ "updated_at": "2026-12-17T16:02:01Z"
 }
