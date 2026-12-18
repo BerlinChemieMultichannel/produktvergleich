@@ -1,5 +1,53 @@
 [
  {
+  "ts": "2026-12-18T13:16:24Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "01320451",
+  "name": "Espumisan® Perlen",
+  "old": 34,
+  "new": 63,
+  "text": "Platz 34 → 63"
+ },
+ {
+  "ts": "2026-12-18T13:16:24Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06882030",
+  "name": "Espumisan® Kautabletten",
+  "old": 51,
+  "new": 50,
+  "text": "Platz 51 → 50"
+ },
+ {
+  "ts": "2026-12-18T13:16:24Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "09013180",
+  "name": "Lefax® extra Lemon Fresh",
+  "old": 47,
+  "new": 46,
+  "text": "Platz 47 → 46"
+ },
+ {
+  "ts": "2026-12-18T13:16:24Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Espumisan",
+  "pzn": "01320439",
+  "name": "Espumisan® Perlen 50 St",
+  "old": 899,
+  "new": null,
+  "text": "VK 8,99 € → –"
+ },
+ {
   "ts": "2026-12-18T13:01:07Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11950,53 +11998,5 @@
   "old": 58,
   "new": 57,
   "text": "Platz 58 → 57"
- },
- {
-  "ts": "2026-12-17T13:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "15745622",
-  "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-  "old": 55,
-  "new": 54,
-  "text": "Platz 55 → 54"
- },
- {
-  "ts": "2026-12-17T13:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "16610025",
-  "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-  "old": 46,
-  "new": 45,
-  "text": "Platz 46 → 45"
- },
- {
-  "ts": "2026-12-17T13:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02246596",
-  "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-  "old": 44,
-  "new": 43,
-  "text": "Platz 44 → 43"
- },
- {
-  "ts": "2026-12-17T13:01:03Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890520",
-  "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
-  "old": 41,
-  "new": 40,
-  "text": "Platz 41 → 40"
  }
 ]
