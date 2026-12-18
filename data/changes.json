@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-18T16:01:06Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "ADGC",
+  "pzn": "18082949",
+  "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung 50 St",
+  "old": 1019,
+  "new": null,
+  "text": "VK 10,19 € → –"
+ },
+ {
   "ts": "2026-12-18T15:30:58Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11986,17 +11998,5 @@
   "old": 54,
   "new": 53,
   "text": "Platz 54 → 53"
- },
- {
-  "ts": "2026-12-17T16:53:10Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "16610025",
-  "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-  "old": 45,
-  "new": 44,
-  "text": "Platz 45 → 44"
  }
 ]
