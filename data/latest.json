@@ -255,7 +255,7 @@
         "01320445",
         "01320451"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/1320445/espumisan-perlen.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/1320439/espumisan-perlen.htm"
       },
       "09013180": {
        "name": "Lefax® extra Lemon Fresh",
@@ -865,11 +865,11 @@
        "name": "Espumisan® Perlen",
        "pack": "100 St",
        "form": "Weichkapseln",
-       "price": 1599,
-       "strike": 1905,
-       "base_price": "0,16 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
       },
       "01320451": {
        "pzn": "01320451",
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T08:30:54Z"
+ "updated_at": "2026-12-18T09:01:00Z"
 }
