@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-19T00:30:54Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 17,
+  "new": 18,
+  "text": "Platz 17 → 18"
+ },
+ {
+  "ts": "2026-12-19T00:30:54Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 14,
+  "new": 15,
+  "text": "Platz 14 → 15"
+ },
+ {
+  "ts": "2026-12-19T00:30:54Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 12,
+  "new": 13,
+  "text": "Platz 12 → 13"
+ },
+ {
   "ts": "2026-12-19T00:01:25Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11962,41 +11998,5 @@
   "old": 98,
   "new": 99,
   "text": "Platz 98 → 99"
- },
- {
-  "ts": "2026-12-17T21:07:21Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08115974",
-  "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
-  "old": 91,
-  "new": 92,
-  "text": "Platz 91 → 92"
- },
- {
-  "ts": "2026-12-17T21:07:21Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08115973",
-  "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
-  "old": 82,
-  "new": 83,
-  "text": "Platz 82 → 83"
- },
- {
-  "ts": "2026-12-17T21:07:21Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02418212",
-  "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-  "old": 56,
-  "new": 57,
-  "text": "Platz 56 → 57"
  }
 ]
