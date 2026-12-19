@@ -244,11 +244,24 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/620843/lefax-extra-fluessigkapseln.htm"
       },
+      "01320451": {
+       "name": "Espumisan® Perlen",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 34,
+       "ad_slots": [],
+       "pzns": [
+        "01320439",
+        "01320445",
+        "01320451"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/1320445/espumisan-perlen.htm"
+      },
       "09013180": {
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 46,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -260,7 +273,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 50,
+       "position": 51,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -269,19 +282,6 @@
         "07108924"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/6882053/espumisan.htm"
-      },
-      "01320451": {
-       "name": "Espumisan® Perlen",
-       "brand": "Espumisan",
-       "own": true,
-       "position": 63,
-       "ad_slots": [],
-       "pzns": [
-        "01320439",
-        "01320445",
-        "01320451"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/1320451/espumisan-perlen.htm"
       },
       "16261257": {
        "name": "Velgastin® Blähungen Suspension",
@@ -845,6 +845,45 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "01320439": {
+       "pzn": "01320439",
+       "family": "01320451",
+       "brand": "Espumisan",
+       "name": "Espumisan® Perlen",
+       "pack": "50 St",
+       "form": "Weichkapseln",
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
+      },
+      "01320445": {
+       "pzn": "01320445",
+       "family": "01320451",
+       "brand": "Espumisan",
+       "name": "Espumisan® Perlen",
+       "pack": "100 St",
+       "form": "Weichkapseln",
+       "price": 1599,
+       "strike": 1905,
+       "base_price": "0,16 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01320451": {
+       "pzn": "01320451",
+       "family": "01320451",
+       "brand": "Espumisan",
+       "name": "Espumisan® Perlen",
+       "pack": "25 St",
+       "form": "Weichkapseln",
+       "price": 499,
+       "strike": 690,
+       "base_price": "0,20 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "08116697": {
        "pzn": "08116697",
        "family": "09013180",
@@ -920,45 +959,6 @@
        "price": 6589,
        "strike": 6590,
        "base_price": "0,13 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01320439": {
-       "pzn": "01320439",
-       "family": "01320451",
-       "brand": "Espumisan",
-       "name": "Espumisan® Perlen",
-       "pack": "50 St",
-       "form": "Weichkapseln",
-       "price": null,
-       "strike": null,
-       "base_price": null,
-       "seller": null,
-       "available": false
-      },
-      "01320445": {
-       "pzn": "01320445",
-       "family": "01320451",
-       "brand": "Espumisan",
-       "name": "Espumisan® Perlen",
-       "pack": "100 St",
-       "form": "Weichkapseln",
-       "price": null,
-       "strike": null,
-       "base_price": null,
-       "seller": null,
-       "available": false
-      },
-      "01320451": {
-       "pzn": "01320451",
-       "family": "01320451",
-       "brand": "Espumisan",
-       "name": "Espumisan® Perlen",
-       "pack": "25 St",
-       "form": "Weichkapseln",
-       "price": 499,
-       "strike": 690,
-       "base_price": "0,20 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-19T08:30:52Z"
+ "updated_at": "2026-12-19T09:01:06Z"
 }

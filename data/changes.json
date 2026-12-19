@@ -1,5 +1,53 @@
 [
  {
+  "ts": "2026-12-19T09:01:06Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06882030",
+  "name": "Espumisan® Kautabletten",
+  "old": 50,
+  "new": 51,
+  "text": "Platz 50 → 51"
+ },
+ {
+  "ts": "2026-12-19T09:01:06Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "09013180",
+  "name": "Lefax® extra Lemon Fresh",
+  "old": 46,
+  "new": 47,
+  "text": "Platz 46 → 47"
+ },
+ {
+  "ts": "2026-12-19T09:01:06Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "01320451",
+  "name": "Espumisan® Perlen",
+  "old": 63,
+  "new": 34,
+  "text": "Platz 63 → 34"
+ },
+ {
+  "ts": "2026-12-19T09:01:06Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Espumisan",
+  "pzn": "01320445",
+  "name": "Espumisan® Perlen 100 St",
+  "old": null,
+  "new": 1599,
+  "text": "VK – → 15,99 €"
+ },
+ {
   "ts": "2026-12-19T08:30:52Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11950,53 +11998,5 @@
   "old": 37,
   "new": 38,
   "text": "Platz 37 → 38"
- },
- {
-  "ts": "2026-12-18T11:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18878890",
-  "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-  "old": 36,
-  "new": 37,
-  "text": "Platz 36 → 37"
- },
- {
-  "ts": "2026-12-18T11:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890483",
-  "name": "Bitosen®* 20 mg Tabletten bei Allergien",
-  "old": 32,
-  "new": 33,
-  "text": "Platz 32 → 33"
- },
- {
-  "ts": "2026-12-18T11:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "19427451",
-  "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
-  "old": 15,
-  "new": 16,
-  "text": "Platz 15 → 16"
- },
- {
-  "ts": "2026-12-18T11:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "18082932",
-  "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
-  "old": 14,
-  "new": 15,
-  "text": "Platz 14 → 15"
  }
 ]
