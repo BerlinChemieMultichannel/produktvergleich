@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 21,
+       "position": 20,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 22,
+       "position": 21,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 25,
+       "position": 24,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +222,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 28,
+       "position": 27,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -235,7 +235,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 32,
+       "position": 31,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -248,7 +248,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 45,
+       "position": 44,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -260,7 +260,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 48,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -274,7 +274,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -287,7 +287,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 63,
+       "position": 62,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -302,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 74,
+       "position": 73,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 152,
+       "position": 151,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -1537,9 +1537,9 @@
        "name": "Lefax Kautabletten",
        "pack": "100 St",
        "form": "Kautabletten",
-       "price": 2158,
+       "price": 2118,
        "strike": 2700,
-       "base_price": "0,22 € / 1 St",
+       "base_price": "0,21 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -1628,9 +1628,9 @@
        "name": "Lefax Pump Liquid",
        "pack": "50 ml",
        "form": "Pumplösung",
-       "price": 865,
+       "price": 855,
        "strike": 1150,
-       "base_price": "173,00 € / 1 l",
+       "base_price": "171,00 € / 1 l",
        "seller": "aponeo",
        "available": true
       },
@@ -1810,9 +1810,9 @@
        "name": "Espumisan Emulsion für bildgebende Diagnostik",
        "pack": "250 ml",
        "form": "Emulsion",
-       "price": 3604,
+       "price": 3573,
        "strike": 4409,
-       "base_price": "144,16 € / 1 l",
+       "base_price": "142,92 € / 1 l",
        "seller": "aponeo",
        "available": true
       },
@@ -1927,9 +1927,9 @@
        "name": "Espumisan Perlen Weichkapseln",
        "pack": "50 St",
        "form": "Weichkapseln",
-       "price": 885,
+       "price": 840,
        "strike": 1000,
-       "base_price": "0,18 € / 1 St",
+       "base_price": "0,17 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -2060,24 +2060,6 @@
     "shop-apotheke": {
      "total": 126,
      "families": {
-      "18878890": {
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "brand": "Allegra",
-       "own": false,
-       "position": 37,
-       "ad_slots": [
-        1
-       ],
-       "pzns": [
-        "08111563",
-        "08111564",
-        "08111565",
-        "08111566",
-        "18878890",
-        "18878909"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/8111563/allegra-allergietabletten.htm"
-      },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
        "brand": "ADGC",
@@ -2208,6 +2190,22 @@
         "08108718"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
+      },
+      "18878890": {
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "brand": "Allegra",
+       "own": false,
+       "position": 37,
+       "ad_slots": [],
+       "pzns": [
+        "08111563",
+        "08111564",
+        "08111565",
+        "08111566",
+        "18878890",
+        "18878909"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
       },
       "19240043": {
        "name": "Bilastin STADA® 20 mg Tabletten",
@@ -2357,84 +2355,6 @@
       }
      },
      "items": {
-      "08111563": {
-       "pzn": "08111563",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "2x20 St",
-       "form": "Schmelztabletten",
-       "price": 2379,
-       "strike": 3098,
-       "base_price": "0,59 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111564": {
-       "pzn": "08111564",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "3x20 St",
-       "form": "Schmelztabletten",
-       "price": 3499,
-       "strike": 4647,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111565": {
-       "pzn": "08111565",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "4x20 St",
-       "form": "Schmelztabletten",
-       "price": 4579,
-       "strike": 6196,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111566": {
-       "pzn": "08111566",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "5x20 St",
-       "form": "Schmelztabletten",
-       "price": 5659,
-       "strike": 7745,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878890": {
-       "pzn": "18878890",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "6 St",
-       "form": "Schmelztabletten",
-       "price": 449,
-       "strike": 631,
-       "base_price": "0,75 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878909": {
-       "pzn": "18878909",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "20 St",
-       "form": "Schmelztabletten",
-       "price": 1229,
-       "strike": 1549,
-       "base_price": "0,61 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "02662745": {
        "pzn": "02662745",
        "family": "02662745",
@@ -2939,6 +2859,84 @@
        "price": 4779,
        "strike": 7994,
        "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111563": {
+       "pzn": "08111563",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "2x20 St",
+       "form": "Schmelztabletten",
+       "price": 2379,
+       "strike": 3098,
+       "base_price": "0,59 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111564": {
+       "pzn": "08111564",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "3x20 St",
+       "form": "Schmelztabletten",
+       "price": 3499,
+       "strike": 4647,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111565": {
+       "pzn": "08111565",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "4x20 St",
+       "form": "Schmelztabletten",
+       "price": 4579,
+       "strike": 6196,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111566": {
+       "pzn": "08111566",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "5x20 St",
+       "form": "Schmelztabletten",
+       "price": 5659,
+       "strike": 7745,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878890": {
+       "pzn": "18878890",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "6 St",
+       "form": "Schmelztabletten",
+       "price": 449,
+       "strike": 631,
+       "base_price": "0,75 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878909": {
+       "pzn": "18878909",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "20 St",
+       "form": "Schmelztabletten",
+       "price": 1229,
+       "strike": 1549,
+       "base_price": "0,61 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3848,7 +3846,7 @@
        "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten",
        "pack": "50 St",
        "form": "Filmtabletten",
-       "price": 795,
+       "price": 790,
        "strike": 1189,
        "base_price": "0,16 € / 1 St",
        "seller": "aponeo",
@@ -4444,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-19T11:31:00Z"
+ "updated_at": "2026-12-19T12:01:04Z"
 }
