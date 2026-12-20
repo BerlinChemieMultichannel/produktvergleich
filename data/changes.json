@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-20T17:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "18878878",
+  "name": "Allegra Allergietabletten für Kinder | Kinderleichte Einnahme | Zergehen auf der Zunge | Leckerer Erdbeergeschmack",
+  "old": 3,
+  "new": null,
+  "text": "Platz 3 → –"
+ },
+ {
   "ts": "2026-12-20T16:30:58Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11986,17 +11998,5 @@
   "old": 38,
   "new": 37,
   "text": "Platz 38 → 37"
- },
- {
-  "ts": "2026-12-19T12:31:00Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18878890",
-  "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-  "old": 37,
-  "new": 36,
-  "text": "Platz 37 → 36"
  }
 ]
