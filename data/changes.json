@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-20T14:01:05Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "18878878",
+  "name": "Allegra Allergietabletten für Kinder | Kinderleichte Einnahme | Zergehen auf der Zunge | Leckerer Erdbeergeschmack",
+  "old": 3,
+  "new": null,
+  "text": "Platz 3 → –"
+ },
+ {
   "ts": "2026-12-20T13:30:56Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 15,
   "new": 16,
   "text": "Platz 15 → 16"
- },
- {
-  "ts": "2026-12-19T09:30:55Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "18082932",
-  "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
-  "old": 14,
-  "new": 15,
-  "text": "Platz 14 → 15"
  }
 ]
