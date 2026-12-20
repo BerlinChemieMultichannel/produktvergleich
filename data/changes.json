@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-20T04:01:08Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 19,
+  "new": 18,
+  "text": "Platz 19 → 18"
+ },
+ {
+  "ts": "2026-12-20T04:01:08Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 16,
+  "new": 15,
+  "text": "Platz 16 → 15"
+ },
+ {
+  "ts": "2026-12-20T04:01:08Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 14,
+  "new": 13,
+  "text": "Platz 14 → 13"
+ },
+ {
   "ts": "2026-12-20T03:30:53Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11962,41 +11998,5 @@
   "old": 69,
   "new": 72,
   "text": "Platz 69 → 72"
- },
- {
-  "ts": "2026-12-19T04:30:56Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "03897166",
-  "name": "LORA-ADGC Tabletten 20 St",
-  "old": 77,
-  "new": 71,
-  "text": "Platz 77 → 71"
- },
- {
-  "ts": "2026-12-19T04:30:56Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "19240072",
-  "name": "Bilastin STADA 20 mg Tabletten 50 St",
-  "old": 57,
-  "new": 70,
-  "text": "Platz 57 → 70"
- },
- {
-  "ts": "2026-12-19T04:30:56Z",
-  "shop": "aponeo",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18878909",
-  "name": "Allegra Allergietabletten 20 mg Schmelztabletten 20 St",
-  "old": 46,
-  "new": 65,
-  "text": "Platz 46 → 65"
  }
 ]
