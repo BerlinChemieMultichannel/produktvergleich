@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 21,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 22,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 25,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +222,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 28,
+       "position": 29,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -235,7 +235,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 32,
+       "position": 33,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -248,7 +248,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 45,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -260,7 +260,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -274,7 +274,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 63,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -287,7 +287,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 63,
+       "position": 64,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -302,7 +302,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 74,
+       "position": 75,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 152,
+       "position": 153,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -2123,7 +2123,7 @@
         "02246627",
         "08108731"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2246610/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/2246596/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
       },
       "03897166": {
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
@@ -3848,7 +3848,7 @@
        "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten",
        "pack": "50 St",
        "form": "Filmtabletten",
-       "price": 790,
+       "price": 800,
        "strike": 1189,
        "base_price": "0,16 € / 1 St",
        "seller": "aponeo",
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-20T09:01:03Z"
+ "updated_at": "2026-12-20T09:30:58Z"
 }
