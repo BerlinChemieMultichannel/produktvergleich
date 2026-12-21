@@ -1,5 +1,53 @@
 [
  {
+  "ts": "2026-12-21T10:01:08Z",
+  "shop": "aponeo",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "ADGC",
+  "pzn": "18082949",
+  "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 50 St",
+  "old": 800,
+  "new": 790,
+  "text": "VK 8,00 € → 7,90 €"
+ },
+ {
+  "ts": "2026-12-21T10:01:08Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 18,
+  "new": 17,
+  "text": "Platz 18 → 17"
+ },
+ {
+  "ts": "2026-12-21T10:01:08Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 15,
+  "new": 14,
+  "text": "Platz 15 → 14"
+ },
+ {
+  "ts": "2026-12-21T10:01:08Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 13,
+  "new": 12,
+  "text": "Platz 13 → 12"
+ },
+ {
   "ts": "2026-12-21T09:30:55Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11950,53 +11998,5 @@
   "old": 55,
   "new": 53,
   "text": "Platz 55 → 53"
- },
- {
-  "ts": "2026-12-20T02:01:06Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "16610025",
-  "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-  "old": 46,
-  "new": 44,
-  "text": "Platz 46 → 44"
- },
- {
-  "ts": "2026-12-20T02:01:06Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02246596",
-  "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-  "old": 44,
-  "new": 42,
-  "text": "Platz 44 → 42"
- },
- {
-  "ts": "2026-12-20T02:01:06Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890520",
-  "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
-  "old": 41,
-  "new": 39,
-  "text": "Platz 41 → 39"
- },
- {
-  "ts": "2026-12-20T02:01:06Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "19240043",
-  "name": "Bilastin STADA® 20 mg Tabletten",
-  "old": 39,
-  "new": 37,
-  "text": "Platz 39 → 37"
  }
 ]
