@@ -82,7 +82,7 @@
    },
    "shops": {
     "shop-apotheke": {
-     "total": 161,
+     "total": 160,
      "families": {
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-21T20:30:57Z"
+ "updated_at": "2026-12-21T21:30:53Z"
 }
