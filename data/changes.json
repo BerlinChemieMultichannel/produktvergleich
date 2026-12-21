@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-21T02:01:09Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 19,
+  "new": 18,
+  "text": "Platz 19 → 18"
+ },
+ {
+  "ts": "2026-12-21T02:01:09Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 16,
+  "new": 15,
+  "text": "Platz 16 → 15"
+ },
+ {
+  "ts": "2026-12-21T02:01:09Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 14,
+  "new": 13,
+  "text": "Platz 14 → 13"
+ },
+ {
   "ts": "2026-12-21T01:30:57Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11962,41 +11998,5 @@
   "old": 7,
   "new": 8,
   "text": "Platz 7 → 8"
- },
- {
-  "ts": "2026-12-19T17:30:54Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "10537847",
-  "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-  "old": 6,
-  "new": 7,
-  "text": "Platz 6 → 7"
- },
- {
-  "ts": "2026-12-19T17:30:54Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "02563813",
-  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
-  "old": 5,
-  "new": 6,
-  "text": "Platz 5 → 6"
- },
- {
-  "ts": "2026-12-19T17:01:22Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08109597",
-  "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
-  "old": 105,
-  "new": 106,
-  "text": "Platz 105 → 106"
  }
 ]
