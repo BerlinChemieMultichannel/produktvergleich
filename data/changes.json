@@ -1,5 +1,53 @@
 [
  {
+  "ts": "2026-12-21T16:30:56Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "18181918",
+  "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+  "old": 5,
+  "new": null,
+  "text": "Platz 5 → –"
+ },
+ {
+  "ts": "2026-12-21T16:30:56Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 19,
+  "new": 18,
+  "text": "Platz 19 → 18"
+ },
+ {
+  "ts": "2026-12-21T16:30:56Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 16,
+  "new": 15,
+  "text": "Platz 16 → 15"
+ },
+ {
+  "ts": "2026-12-21T16:30:56Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 14,
+  "new": 13,
+  "text": "Platz 14 → 13"
+ },
+ {
   "ts": "2026-12-21T16:01:01Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11950,53 +11998,5 @@
   "old": 49,
   "new": 50,
   "text": "Platz 49 → 50"
- },
- {
-  "ts": "2026-12-20T07:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "09013180",
-  "name": "Lefax® extra Lemon Fresh",
-  "old": 45,
-  "new": 46,
-  "text": "Platz 45 → 46"
- },
- {
-  "ts": "2026-12-20T07:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "00614943",
-  "name": "Lefax® extra Flüssigkapseln",
-  "old": 32,
-  "new": 33,
-  "text": "Platz 32 → 33"
- },
- {
-  "ts": "2026-12-20T07:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Espumisan",
-  "family": "05703858",
-  "name": "Espumisan® Gold Perlen gegen Blähungen",
-  "old": 28,
-  "new": 29,
-  "text": "Platz 28 → 29"
- },
- {
-  "ts": "2026-12-20T07:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "18823245",
-  "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
-  "old": 25,
-  "new": 26,
-  "text": "Platz 25 → 26"
  }
 ]
