@@ -1,5 +1,77 @@
 [
  {
+  "ts": "2026-12-22T01:31:01Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "08109597",
+  "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
+  "old": 105,
+  "new": 104,
+  "text": "Platz 105 → 104"
+ },
+ {
+  "ts": "2026-12-22T01:31:01Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Stada",
+  "family": "08106937",
+  "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
+  "old": 101,
+  "new": 100,
+  "text": "Platz 101 → 100"
+ },
+ {
+  "ts": "2026-12-22T01:31:01Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "Allegra",
+  "pzn": "08149272",
+  "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum 2x100 St",
+  "old": 8759,
+  "new": 8039,
+  "text": "VK 87,59 € → 80,39 €"
+ },
+ {
+  "ts": "2026-12-22T01:31:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Velgastin",
+  "family": "16261257",
+  "name": "Velgastin® Blähungen Suspension",
+  "old": 66,
+  "new": 67,
+  "text": "Platz 66 → 67"
+ },
+ {
+  "ts": "2026-12-22T01:31:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "01320451",
+  "name": "Espumisan® Perlen",
+  "old": 65,
+  "new": 66,
+  "text": "Platz 65 → 66"
+ },
+ {
+  "ts": "2026-12-22T01:31:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "01874681",
+  "name": "Espumisan® Emulsion",
+  "old": 60,
+  "new": 61,
+  "text": "Platz 60 → 61"
+ },
+ {
   "ts": "2026-12-22T01:01:07Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11926,77 +11998,5 @@
   "old": 55,
   "new": 54,
   "text": "Platz 55 → 54"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "16610025",
-  "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-  "old": 46,
-  "new": 45,
-  "text": "Platz 46 → 45"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02246596",
-  "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-  "old": 44,
-  "new": 43,
-  "text": "Platz 44 → 43"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890520",
-  "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
-  "old": 41,
-  "new": 40,
-  "text": "Platz 41 → 40"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "19240043",
-  "name": "Bilastin STADA® 20 mg Tabletten",
-  "old": 39,
-  "new": 38,
-  "text": "Platz 39 → 38"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18878890",
-  "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-  "old": 38,
-  "new": 37,
-  "text": "Platz 38 → 37"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "01592439",
-  "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-  "old": 36,
-  "new": 35,
-  "text": "Platz 36 → 35"
  }
 ]
