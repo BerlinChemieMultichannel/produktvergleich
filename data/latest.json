@@ -143,7 +143,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 13,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -157,7 +157,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 15,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -171,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 18,
+       "position": 19,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 21,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 22,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 25,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +222,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 28,
+       "position": 29,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -235,7 +235,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 32,
+       "position": 33,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -248,7 +248,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 45,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -260,7 +260,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -274,7 +274,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 60,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -286,7 +286,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 65,
+       "position": 66,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -299,7 +299,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 66,
+       "position": 67,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 152,
+       "position": 153,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -2106,6 +2106,21 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
+      "15745622": {
+       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "brand": "Stada",
+       "own": false,
+       "position": 54,
+       "ad_slots": [
+        5
+       ],
+       "pzns": [
+        "15745622",
+        "15745639",
+        "15745645"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
+      },
       "18181918": {
        "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
        "brand": "Allegra",
@@ -2126,7 +2141,7 @@
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 7,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -2140,7 +2155,7 @@
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
        "own": false,
-       "position": 9,
+       "position": 10,
        "ad_slots": [],
        "pzns": [
         "03897166",
@@ -2154,7 +2169,7 @@
        "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
        "brand": "ADGC",
        "own": false,
-       "position": 16,
+       "position": 17,
        "ad_slots": [],
        "pzns": [
         "08111187",
@@ -2168,7 +2183,7 @@
        "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
        "brand": "ADGC",
        "own": false,
-       "position": 17,
+       "position": 18,
        "ad_slots": [],
        "pzns": [
         "19427468",
@@ -2266,26 +2281,13 @@
        "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 56,
+       "position": 57,
        "ad_slots": [],
        "pzns": [
         "02418212",
         "08140804"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
-      },
-      "15745622": {
-       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-       "brand": "Stada",
-       "own": false,
-       "position": 68,
-       "ad_slots": [],
-       "pzns": [
-        "15745622",
-        "15745639",
-        "15745645"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/15745645/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
       },
       "08115973": {
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
@@ -2534,6 +2536,45 @@
        "price": 1119,
        "strike": 1499,
        "base_price": "0,56 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "15745622": {
+       "pzn": "15745622",
+       "family": "15745622",
+       "brand": "Stada",
+       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 649,
+       "strike": 1078,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "15745639": {
+       "pzn": "15745639",
+       "family": "15745622",
+       "brand": "Stada",
+       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1659,
+       "strike": 2497,
+       "base_price": "0,33 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "15745645": {
+       "pzn": "15745645",
+       "family": "15745622",
+       "brand": "Stada",
+       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 2939,
+       "strike": 4498,
+       "base_price": "0,29 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3090,9 +3131,9 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "pack": "20 St",
        "form": "Filmtabletten",
-       "price": 649,
+       "price": 599,
        "strike": 984,
-       "base_price": "0,32 € / 1 St",
+       "base_price": "0,30 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3158,45 +3199,6 @@
        "price": 1619,
        "strike": 2790,
        "base_price": "53,97 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "15745622": {
-       "pzn": "15745622",
-       "family": "15745622",
-       "brand": "Stada",
-       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 649,
-       "strike": 1078,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "15745639": {
-       "pzn": "15745639",
-       "family": "15745622",
-       "brand": "Stada",
-       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1659,
-       "strike": 2497,
-       "base_price": "0,33 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "15745645": {
-       "pzn": "15745645",
-       "family": "15745622",
-       "brand": "Stada",
-       "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 2939,
-       "strike": 4498,
-       "base_price": "0,29 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T02:01:08Z"
+ "updated_at": "2026-12-22T02:31:16Z"
 }
