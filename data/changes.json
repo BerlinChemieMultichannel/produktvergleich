@@ -1,5 +1,77 @@
 [
  {
+  "ts": "2026-12-22T01:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "08109597",
+  "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
+  "old": 106,
+  "new": 105,
+  "text": "Platz 106 → 105"
+ },
+ {
+  "ts": "2026-12-22T01:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Stada",
+  "family": "08106937",
+  "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
+  "old": 102,
+  "new": 101,
+  "text": "Platz 102 → 101"
+ },
+ {
+  "ts": "2026-12-22T01:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "ADGC",
+  "family": "08106942",
+  "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
+  "old": 100,
+  "new": 99,
+  "text": "Platz 100 → 99"
+ },
+ {
+  "ts": "2026-12-22T01:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "ADGC",
+  "family": "08106943",
+  "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
+  "old": 99,
+  "new": 98,
+  "text": "Platz 99 → 98"
+ },
+ {
+  "ts": "2026-12-22T01:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Stada",
+  "family": "15745622",
+  "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
+  "old": 69,
+  "new": 68,
+  "text": "Platz 69 → 68"
+ },
+ {
+  "ts": "2026-12-22T01:01:07Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Espumisan",
+  "pzn": "08140820",
+  "name": "Espumisan® Emulsion 2x250 ml",
+  "old": 6989,
+  "new": 6519,
+  "text": "VK 69,89 € → 65,19 €"
+ },
+ {
   "ts": "2026-12-22T00:30:57Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11926,77 +11998,5 @@
   "old": 36,
   "new": 35,
   "text": "Platz 36 → 35"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Bitosen",
-  "family": "18890483",
-  "name": "Bitosen®* 20 mg Tabletten bei Allergien",
-  "old": 34,
-  "new": 33,
-  "text": "Platz 34 → 33"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "19427451",
-  "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
-  "old": 17,
-  "new": 16,
-  "text": "Platz 17 → 16"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "18082932",
-  "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
-  "old": 16,
-  "new": 15,
-  "text": "Platz 16 → 15"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "17145932",
-  "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
-  "old": 9,
-  "new": 8,
-  "text": "Platz 9 → 8"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "03897166",
-  "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
-  "old": 8,
-  "new": 7,
-  "text": "Platz 8 → 7"
- },
- {
-  "ts": "2026-12-20T17:41:04Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18181918",
-  "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-  "old": 5,
-  "new": null,
-  "text": "Platz 5 → –"
  }
 ]
