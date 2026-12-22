@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-22T05:30:59Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "08115973",
+  "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
+  "old": 90,
+  "new": 91,
+  "text": "Platz 90 → 91"
+ },
+ {
+  "ts": "2026-12-22T05:30:59Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "08115974",
+  "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
+  "old": 89,
+  "new": 90,
+  "text": "Platz 89 → 90"
+ },
+ {
   "ts": "2026-12-22T05:01:06Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 91,
   "new": 92,
   "text": "Platz 91 → 92"
- },
- {
-  "ts": "2026-12-20T22:31:05Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08115973",
-  "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
-  "old": 82,
-  "new": 83,
-  "text": "Platz 82 → 83"
- },
- {
-  "ts": "2026-12-20T22:31:05Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02418212",
-  "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-  "old": 56,
-  "new": 57,
-  "text": "Platz 56 → 57"
  }
 ]
