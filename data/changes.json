@@ -1,5 +1,65 @@
 [
  {
+  "ts": "2026-12-23T01:01:09Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537876",
+  "name": "Lefax® intens Mikro Granulat",
+  "old": 10,
+  "new": 9,
+  "text": "Platz 10 → 9"
+ },
+ {
+  "ts": "2026-12-23T01:01:09Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "00893334",
+  "name": "Sab simplex®",
+  "old": 9,
+  "new": 8,
+  "text": "Platz 9 → 8"
+ },
+ {
+  "ts": "2026-12-23T01:01:09Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563842",
+  "name": "Lefax® Pump-Liquid gegen Blähungen",
+  "old": 8,
+  "new": 7,
+  "text": "Platz 8 → 7"
+ },
+ {
+  "ts": "2026-12-23T01:01:09Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "10537847",
+  "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+  "old": 7,
+  "new": 6,
+  "text": "Platz 7 → 6"
+ },
+ {
+  "ts": "2026-12-23T01:01:09Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02563813",
+  "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
+  "old": 6,
+  "new": 5,
+  "text": "Platz 6 → 5"
+ },
+ {
   "ts": "2026-12-23T00:42:27Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11938,65 +11998,5 @@
   "old": 5,
   "new": null,
   "text": "Platz 5 → –"
- },
- {
-  "ts": "2026-12-22T00:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "price",
-  "brand": "Allegra",
-  "pzn": "08115974",
-  "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen 1 St",
-  "old": 3349,
-  "new": 3389,
-  "text": "VK 33,49 € → 33,89 €"
- },
- {
-  "ts": "2026-12-22T00:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "price",
-  "brand": "Allegra",
-  "pzn": "08115973",
-  "name": "Allegra Allergietabletten + NasAllegra® Heuschnupfenspray 1 St",
-  "old": 3819,
-  "new": 3859,
-  "text": "VK 38,19 € → 38,59 €"
- },
- {
-  "ts": "2026-12-22T00:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "price",
-  "brand": "Stada",
-  "pzn": "19240072",
-  "name": "Bilastin STADA® 20 mg Tabletten 50 St",
-  "old": 1739,
-  "new": 1629,
-  "text": "VK 17,39 € → 16,29 €"
- },
- {
-  "ts": "2026-12-22T00:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "price",
-  "brand": "Stada",
-  "pzn": "19240066",
-  "name": "Bilastin STADA® 20 mg Tabletten 20 St",
-  "old": 819,
-  "new": 589,
-  "text": "VK 8,19 € → 5,89 €"
- },
- {
-  "ts": "2026-12-22T00:30:57Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "price",
-  "brand": "ADGC",
-  "pzn": "19427451",
-  "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen 6 St",
-  "old": 259,
-  "new": 249,
-  "text": "VK 2,59 € → 2,49 €"
  }
 ]
