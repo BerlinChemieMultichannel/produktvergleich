@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-23T08:01:08Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 17,
+  "new": 18,
+  "text": "Platz 17 → 18"
+ },
+ {
+  "ts": "2026-12-23T08:01:08Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 13,
+  "new": 14,
+  "text": "Platz 13 → 14"
+ },
+ {
   "ts": "2026-12-23T07:31:04Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 32,
   "new": 33,
   "text": "Platz 32 → 33"
- },
- {
-  "ts": "2026-12-22T07:30:56Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Espumisan",
-  "family": "05703858",
-  "name": "Espumisan® Gold Perlen gegen Blähungen",
-  "old": 28,
-  "new": 29,
-  "text": "Platz 28 → 29"
- },
- {
-  "ts": "2026-12-22T07:30:56Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "18823245",
-  "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
-  "old": 25,
-  "new": 26,
-  "text": "Platz 25 → 26"
  }
 ]
