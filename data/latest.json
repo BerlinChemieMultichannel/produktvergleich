@@ -157,7 +157,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 13,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -171,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 17,
+       "position": 18,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 21,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 22,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 25,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +222,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 28,
+       "position": 29,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -235,7 +235,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 32,
+       "position": 33,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -248,7 +248,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 45,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -260,7 +260,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -274,7 +274,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 61,
+       "position": 62,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -286,7 +286,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 66,
+       "position": 67,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -299,7 +299,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 67,
+       "position": 68,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 152,
+       "position": 153,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -1693,9 +1693,9 @@
        "name": "Lefaxan protect Hartkapseln",
        "pack": "30 St",
        "form": "Hartkapseln",
-       "price": 2089,
+       "price": 2079,
        "strike": 2249,
-       "base_price": "0,70 € / 1 St",
+       "base_price": "0,69 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -1706,9 +1706,9 @@
        "name": "Sab Simplex Suspension",
        "pack": "30 ml",
        "form": "Suspension zum Einnehmen",
-       "price": 845,
-       "strike": null,
-       "base_price": "281,67 € / 1 l",
+       "price": 825,
+       "strike": 889,
+       "base_price": "275,00 € / 1 l",
        "seller": "aponeo",
        "available": true
       },
@@ -1758,7 +1758,7 @@
        "name": "Lefaxan protect Hartkapseln",
        "pack": "2x30 St",
        "form": "Hartkapseln",
-       "price": 3843,
+       "price": 3825,
        "strike": 4498,
        "base_price": "0,64 € / 1 St",
        "seller": "aponeo",
@@ -1823,9 +1823,9 @@
        "name": "Lefax extra Lemon Fresh Granulat",
        "pack": "16 St",
        "form": "Granulat",
-       "price": 799,
+       "price": 749,
        "strike": null,
-       "base_price": "0,50 € / 1 St",
+       "base_price": "0,47 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -1914,7 +1914,7 @@
        "name": "Lefax extra Flüssig Kapseln",
        "pack": "20 St",
        "form": "Kapseln",
-       "price": 745,
+       "price": 735,
        "strike": 849,
        "base_price": "0,37 € / 1 St",
        "seller": "aponeo",
@@ -2060,21 +2060,23 @@
     "shop-apotheke": {
      "total": 126,
      "families": {
-      "16610025": {
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "brand": "Stada",
+      "18181918": {
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "brand": "Allegra",
        "own": false,
-       "position": 46,
+       "position": null,
        "ad_slots": [
         1
        ],
        "pzns": [
-        "08108729",
-        "16610025",
-        "16610031",
-        "16610048"
+        "08109148",
+        "18113489",
+        "18113578",
+        "18181918",
+        "19904247",
+        "08149272"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/16610048/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
       },
       "02662745": {
        "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
@@ -2106,62 +2108,11 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "02246596": {
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "brand": "Stada",
-       "own": false,
-       "position": 45,
-       "ad_slots": [
-        5
-       ],
-       "pzns": [
-        "02246596",
-        "02246604",
-        "02246610",
-        "02246627",
-        "08108731"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2246627/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
-      },
-      "18878890": {
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "brand": "Allegra",
-       "own": false,
-       "position": 39,
-       "ad_slots": [
-        7
-       ],
-       "pzns": [
-        "08111563",
-        "08111564",
-        "08111565",
-        "08111566",
-        "18878890",
-        "18878909"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
-      },
-      "18181918": {
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "brand": "Allegra",
-       "own": false,
-       "position": 6,
-       "ad_slots": [],
-       "pzns": [
-        "08109148",
-        "18113489",
-        "18113578",
-        "18181918",
-        "19904247",
-        "08149272"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
-      },
       "17145932": {
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 10,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -2175,7 +2126,7 @@
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
        "own": false,
-       "position": 12,
+       "position": 10,
        "ad_slots": [],
        "pzns": [
         "03897166",
@@ -2189,7 +2140,7 @@
        "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
        "brand": "ADGC",
        "own": false,
-       "position": 18,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "08111187",
@@ -2203,7 +2154,7 @@
        "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
        "brand": "ADGC",
        "own": false,
-       "position": 19,
+       "position": 17,
        "ad_slots": [],
        "pzns": [
         "19427468",
@@ -2217,7 +2168,7 @@
        "name": "Bitosen®* 20 mg Tabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 35,
+       "position": 33,
        "ad_slots": [],
        "pzns": [
         "18890483",
@@ -2230,7 +2181,7 @@
        "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 37,
+       "position": 35,
        "ad_slots": [],
        "pzns": [
         "01592439",
@@ -2240,11 +2191,27 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
       },
+      "18878890": {
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "brand": "Allegra",
+       "own": false,
+       "position": 37,
+       "ad_slots": [],
+       "pzns": [
+        "08111563",
+        "08111564",
+        "08111565",
+        "08111566",
+        "18878890",
+        "18878909"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
+      },
       "19240043": {
        "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
        "own": false,
-       "position": 40,
+       "position": 38,
        "ad_slots": [],
        "pzns": [
         "19240043",
@@ -2257,7 +2224,7 @@
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 42,
+       "position": 40,
        "ad_slots": [],
        "pzns": [
         "18890520",
@@ -2266,11 +2233,40 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18890543/bitosen-20-mg-schmelztabletten.htm"
       },
+      "02246596": {
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "brand": "Stada",
+       "own": false,
+       "position": 43,
+       "ad_slots": [],
+       "pzns": [
+        "02246596",
+        "02246604",
+        "02246610",
+        "02246627",
+        "08108731"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2246604/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
+      },
+      "16610025": {
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "brand": "Stada",
+       "own": false,
+       "position": 44,
+       "ad_slots": [],
+       "pzns": [
+        "08108729",
+        "16610025",
+        "16610031",
+        "16610048"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/16610025/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
+      },
       "15745622": {
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 54,
+       "position": 52,
        "ad_slots": [],
        "pzns": [
         "15745622",
@@ -2283,7 +2279,7 @@
        "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 58,
+       "position": 56,
        "ad_slots": [],
        "pzns": [
         "02418212",
@@ -2295,7 +2291,7 @@
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
        "brand": "Allegra",
        "own": false,
-       "position": 91,
+       "position": 89,
        "ad_slots": [],
        "pzns": [
         "08115974"
@@ -2306,7 +2302,7 @@
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
        "own": false,
-       "position": 92,
+       "position": 90,
        "ad_slots": [],
        "pzns": [
         "08115973"
@@ -2317,7 +2313,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 100,
+       "position": 98,
        "ad_slots": [],
        "pzns": [
         "08106943"
@@ -2328,7 +2324,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 101,
+       "position": 99,
        "ad_slots": [],
        "pzns": [
         "08106942"
@@ -2339,7 +2335,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
        "brand": "Stada",
        "own": false,
-       "position": 102,
+       "position": 100,
        "ad_slots": [],
        "pzns": [
         "08106937"
@@ -2350,7 +2346,7 @@
        "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
        "brand": "Allegra",
        "own": false,
-       "position": 105,
+       "position": 103,
        "ad_slots": [],
        "pzns": [
         "08109597"
@@ -2359,55 +2355,81 @@
       }
      },
      "items": {
-      "08108729": {
-       "pzn": "08108729",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 6189,
-       "strike": 9168,
-       "base_price": "0,31 € / 1 St",
+      "08109148": {
+       "pzn": "08109148",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x20 St",
+       "form": "Tabletten",
+       "price": 1799,
+       "strike": 2798,
+       "base_price": "0,45 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "16610025": {
-       "pzn": "16610025",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+      "18113489": {
+       "pzn": "18113489",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
        "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 699,
-       "strike": 1132,
-       "base_price": "0,35 € / 1 St",
+       "form": "Tabletten",
+       "price": 999,
+       "strike": 1399,
+       "base_price": "0,50 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "16610031": {
-       "pzn": "16610031",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+      "18113578": {
+       "pzn": "18113578",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
        "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1719,
-       "strike": 2489,
-       "base_price": "0,34 € / 1 St",
+       "form": "Tabletten",
+       "price": 2159,
+       "strike": 3149,
+       "base_price": "0,43 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "16610048": {
-       "pzn": "16610048",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+      "18181918": {
+       "pzn": "18181918",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "6 St",
+       "form": "Tabletten",
+       "price": 349,
+       "strike": 569,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19904247": {
+       "pzn": "19904247",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
        "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 3219,
-       "strike": 4584,
-       "base_price": "0,32 € / 1 St",
+       "form": "Tabletten",
+       "price": 4169,
+       "strike": 5968,
+       "base_price": "0,42 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08149272": {
+       "pzn": "08149272",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x100 St",
+       "form": "Tabletten",
+       "price": 8039,
+       "strike": 11936,
+       "base_price": "0,40 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2538,227 +2560,6 @@
        "price": 1129,
        "strike": 1499,
        "base_price": "0,56 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246596": {
-       "pzn": "02246596",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "7 St",
-       "form": "Filmtabletten",
-       "price": 239,
-       "strike": 419,
-       "base_price": "0,34 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246604": {
-       "pzn": "02246604",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 599,
-       "strike": 984,
-       "base_price": "0,30 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246610": {
-       "pzn": "02246610",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1559,
-       "strike": 2218,
-       "base_price": "0,31 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02246627": {
-       "pzn": "02246627",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 1959,
-       "strike": 4077,
-       "base_price": "0,20 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108731": {
-       "pzn": "08108731",
-       "family": "02246596",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 3849,
-       "strike": 8154,
-       "base_price": "0,19 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111563": {
-       "pzn": "08111563",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "2x20 St",
-       "form": "Schmelztabletten",
-       "price": 2379,
-       "strike": 3098,
-       "base_price": "0,59 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111564": {
-       "pzn": "08111564",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "3x20 St",
-       "form": "Schmelztabletten",
-       "price": 3499,
-       "strike": 4647,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111565": {
-       "pzn": "08111565",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "4x20 St",
-       "form": "Schmelztabletten",
-       "price": 4579,
-       "strike": 6196,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111566": {
-       "pzn": "08111566",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "5x20 St",
-       "form": "Schmelztabletten",
-       "price": 5659,
-       "strike": 7745,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878890": {
-       "pzn": "18878890",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "6 St",
-       "form": "Schmelztabletten",
-       "price": 449,
-       "strike": 631,
-       "base_price": "0,75 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878909": {
-       "pzn": "18878909",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "20 St",
-       "form": "Schmelztabletten",
-       "price": 1229,
-       "strike": 1549,
-       "base_price": "0,61 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08109148": {
-       "pzn": "08109148",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "2x20 St",
-       "form": "Tabletten",
-       "price": 1799,
-       "strike": 2798,
-       "base_price": "0,45 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18113489": {
-       "pzn": "18113489",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 999,
-       "strike": 1399,
-       "base_price": "0,50 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18113578": {
-       "pzn": "18113578",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 2159,
-       "strike": 3149,
-       "base_price": "0,43 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18181918": {
-       "pzn": "18181918",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "6 St",
-       "form": "Tabletten",
-       "price": 349,
-       "strike": 569,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19904247": {
-       "pzn": "19904247",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "100 St",
-       "form": "Tabletten",
-       "price": 4169,
-       "strike": 5968,
-       "base_price": "0,42 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08149272": {
-       "pzn": "08149272",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "2x100 St",
-       "form": "Tabletten",
-       "price": 8039,
-       "strike": 11936,
-       "base_price": "0,40 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3061,6 +2862,84 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "08111563": {
+       "pzn": "08111563",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "2x20 St",
+       "form": "Schmelztabletten",
+       "price": 2379,
+       "strike": 3098,
+       "base_price": "0,59 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111564": {
+       "pzn": "08111564",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "3x20 St",
+       "form": "Schmelztabletten",
+       "price": 3499,
+       "strike": 4647,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111565": {
+       "pzn": "08111565",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "4x20 St",
+       "form": "Schmelztabletten",
+       "price": 4579,
+       "strike": 6196,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111566": {
+       "pzn": "08111566",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "5x20 St",
+       "form": "Schmelztabletten",
+       "price": 5659,
+       "strike": 7745,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878890": {
+       "pzn": "18878890",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "6 St",
+       "form": "Schmelztabletten",
+       "price": 449,
+       "strike": 631,
+       "base_price": "0,75 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878909": {
+       "pzn": "18878909",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "20 St",
+       "form": "Schmelztabletten",
+       "price": 1229,
+       "strike": 1549,
+       "base_price": "0,61 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "19240043": {
        "pzn": "19240043",
        "family": "19240043",
@@ -3136,6 +3015,123 @@
        "price": 1379,
        "strike": 1750,
        "base_price": "0,46 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246596": {
+       "pzn": "02246596",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "7 St",
+       "form": "Filmtabletten",
+       "price": 239,
+       "strike": 419,
+       "base_price": "0,34 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246604": {
+       "pzn": "02246604",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 599,
+       "strike": 984,
+       "base_price": "0,30 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246610": {
+       "pzn": "02246610",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1559,
+       "strike": 2218,
+       "base_price": "0,31 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02246627": {
+       "pzn": "02246627",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 1959,
+       "strike": 4077,
+       "base_price": "0,20 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108731": {
+       "pzn": "08108731",
+       "family": "02246596",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": 3849,
+       "strike": 8154,
+       "base_price": "0,19 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108729": {
+       "pzn": "08108729",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": 6189,
+       "strike": 9168,
+       "base_price": "0,31 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610025": {
+       "pzn": "16610025",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 699,
+       "strike": 1132,
+       "base_price": "0,35 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610031": {
+       "pzn": "16610031",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1719,
+       "strike": 2489,
+       "base_price": "0,34 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610048": {
+       "pzn": "16610048",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 3219,
+       "strike": 4584,
+       "base_price": "0,32 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3850,9 +3846,9 @@
        "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten",
        "pack": "50 St",
        "form": "Filmtabletten",
-       "price": 984,
+       "price": 890,
        "strike": 1189,
-       "base_price": "0,20 € / 1 St",
+       "base_price": "0,18 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -3902,9 +3898,9 @@
        "name": "CETIRIZIN ADGC Filmtabletten",
        "pack": "50 St",
        "form": "Filmtabletten",
-       "price": 586,
+       "price": 626,
        "strike": 799,
-       "base_price": "0,12 € / 1 St",
+       "base_price": "0,13 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -4006,9 +4002,9 @@
        "name": "Desloratadin-ADGC 5 mg Filmtabletten",
        "pack": "50 St",
        "form": "Filmtabletten",
-       "price": 1233,
+       "price": 1223,
        "strike": 1766,
-       "base_price": "0,25 € / 1 St",
+       "base_price": "0,24 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -4162,9 +4158,9 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten",
        "pack": "20 St",
        "form": "Filmtabletten",
-       "price": 699,
+       "price": 649,
        "strike": 1015,
-       "base_price": "0,35 € / 1 St",
+       "base_price": "0,32 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -4175,9 +4171,9 @@
        "name": "Bitosen 20 mg Schmelztabletten",
        "pack": "20 St",
        "form": "Schmelztabletten",
-       "price": 999,
+       "price": 949,
        "strike": 1166,
-       "base_price": "0,50 € / 1 St",
+       "base_price": "0,47 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -4292,7 +4288,7 @@
        "name": "Cetirizin STADA 10 mg Filmtabletten",
        "pack": "7 St",
        "form": "Filmtabletten",
-       "price": 249,
+       "price": 252,
        "strike": 419,
        "base_price": "0,36 € / 1 St",
        "seller": "aponeo",
@@ -4396,9 +4392,9 @@
        "name": "Cetirizin STADA 10 mg Filmtabletten",
        "pack": "20 St",
        "form": "Filmtabletten",
-       "price": 599,
+       "price": 617,
        "strike": 883,
-       "base_price": "0,30 € / 1 St",
+       "base_price": "0,31 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -4446,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-24T09:01:04Z"
+ "updated_at": "2026-12-24T09:31:06Z"
 }
