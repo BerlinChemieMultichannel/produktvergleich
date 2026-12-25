@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-25T11:31:10Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "18878878",
+  "name": "Allegra Allergietabletten für Kinder | Kinderleichte Einnahme | Zergehen auf der Zunge | Leckerer Erdbeergeschmack",
+  "old": null,
+  "new": 3,
+  "text": "Platz – → 3"
+ },
+ {
+  "ts": "2026-12-25T11:31:10Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "18181918",
+  "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+  "old": 5,
+  "new": null,
+  "text": "Platz 5 → –"
+ },
+ {
   "ts": "2026-12-25T11:01:15Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 17,
   "new": 16,
   "text": "Platz 17 → 16"
- },
- {
-  "ts": "2026-12-24T14:01:09Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "03897166",
-  "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
-  "old": 11,
-  "new": 10,
-  "text": "Platz 11 → 10"
- },
- {
-  "ts": "2026-12-24T14:01:09Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "17145932",
-  "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
-  "old": 9,
-  "new": 8,
-  "text": "Platz 9 → 8"
  }
 ]
