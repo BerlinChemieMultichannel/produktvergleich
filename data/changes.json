@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-25T19:31:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 17,
+  "new": 18,
+  "text": "Platz 17 → 18"
+ },
+ {
+  "ts": "2026-12-25T19:31:01Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 13,
+  "new": 14,
+  "text": "Platz 13 → 14"
+ },
+ {
   "ts": "2026-12-25T19:01:08Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 38,
   "new": 40,
   "text": "Platz 38 → 40"
- },
- {
-  "ts": "2026-12-24T19:31:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18878890",
-  "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-  "old": 37,
-  "new": 39,
-  "text": "Platz 37 → 39"
- },
- {
-  "ts": "2026-12-24T19:31:18Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "01592439",
-  "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-  "old": 35,
-  "new": 37,
-  "text": "Platz 35 → 37"
  }
 ]
