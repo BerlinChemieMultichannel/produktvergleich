@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-26T00:30:57Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 17,
+  "new": 18,
+  "text": "Platz 17 → 18"
+ },
+ {
+  "ts": "2026-12-26T00:30:57Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 13,
+  "new": 14,
+  "text": "Platz 13 → 14"
+ },
+ {
   "ts": "2026-12-25T23:30:57Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 52,
   "new": 53,
   "text": "Platz 52 → 53"
- },
- {
-  "ts": "2026-12-25T00:01:08Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Sab simplex",
-  "family": "03519458",
-  "name": "Sab simplex®",
-  "old": 153,
-  "new": 154,
-  "text": "Platz 153 → 154"
- },
- {
-  "ts": "2026-12-25T00:01:08Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Velgastin",
-  "family": "16261257",
-  "name": "Velgastin® Blähungen Suspension",
-  "old": 68,
-  "new": 69,
-  "text": "Platz 68 → 69"
  }
 ]
