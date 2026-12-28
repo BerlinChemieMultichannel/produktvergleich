@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-28T07:30:59Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 17,
+  "new": 18,
+  "text": "Platz 17 → 18"
+ },
+ {
+  "ts": "2026-12-28T07:30:59Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 13,
+  "new": 14,
+  "text": "Platz 13 → 14"
+ },
+ {
   "ts": "2026-12-28T05:01:12Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 9,
   "new": 8,
   "text": "Platz 9 → 8"
- },
- {
-  "ts": "2026-12-26T21:01:23Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "08109597",
-  "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
-  "old": 103,
-  "new": 104,
-  "text": "Platz 103 → 104"
- },
- {
-  "ts": "2026-12-26T21:01:23Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "08106937",
-  "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
-  "old": 100,
-  "new": 101,
-  "text": "Platz 100 → 101"
  }
 ]
