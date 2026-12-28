@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 21,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 22,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -209,7 +209,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 25,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +222,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 28,
+       "position": 29,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -235,7 +235,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 32,
+       "position": 33,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -248,7 +248,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 45,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -260,7 +260,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -274,7 +274,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 61,
+       "position": 62,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -286,7 +286,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 66,
+       "position": 67,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -299,7 +299,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 67,
+       "position": 68,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 151,
+       "position": 152,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -2108,6 +2108,36 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
+      "01592439": {
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "brand": "Stada",
+       "own": false,
+       "position": 36,
+       "ad_slots": [
+        7
+       ],
+       "pzns": [
+        "01592439",
+        "01592451",
+        "01592474",
+        "08108718"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/1592474/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
+      },
+      "02418212": {
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "brand": "Stada",
+       "own": false,
+       "position": 57,
+       "ad_slots": [
+        9
+       ],
+       "pzns": [
+        "02418212",
+        "08140804"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
+      },
       "17145932": {
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
@@ -2176,20 +2206,6 @@
         "18890514"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18890514/bitosen-20-mg-tabletten.htm"
-      },
-      "01592439": {
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "brand": "Stada",
-       "own": false,
-       "position": 36,
-       "ad_slots": [],
-       "pzns": [
-        "01592439",
-        "01592451",
-        "01592474",
-        "08108718"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
       },
       "18878890": {
        "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
@@ -2274,18 +2290,6 @@
         "15745645"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/15745622/levocetirizin-stada-5-mg-zur-symptomatischen-behandlung-allergischer-erkrankungen.htm"
-      },
-      "02418212": {
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "brand": "Stada",
-       "own": false,
-       "position": 57,
-       "ad_slots": [],
-       "pzns": [
-        "02418212",
-        "08140804"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2418212/cetirizin-stada-saft-10mg-10ml-loesung-zum-einnehmen-bei-allergien.htm"
       },
       "08115974": {
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
@@ -2563,6 +2567,84 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "01592439": {
+       "pzn": "01592439",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 539,
+       "strike": 997,
+       "base_price": "0,27 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01592451": {
+       "pzn": "01592451",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1399,
+       "strike": 2211,
+       "base_price": "0,28 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01592474": {
+       "pzn": "01592474",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 2479,
+       "strike": 3997,
+       "base_price": "0,25 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108718": {
+       "pzn": "08108718",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "2x100 St",
+       "form": "Tabletten",
+       "price": 4779,
+       "strike": 7994,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02418212": {
+       "pzn": "02418212",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 829,
+       "strike": 1395,
+       "base_price": "55,27 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08140804": {
+       "pzn": "08140804",
+       "family": "02418212",
+       "brand": "Stada",
+       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
+       "pack": "2x150 ml",
+       "form": "Lösung zum Einnehmen",
+       "price": 1619,
+       "strike": 2790,
+       "base_price": "53,97 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "08109770": {
        "pzn": "08109770",
        "family": "17145932",
@@ -2807,58 +2889,6 @@
        "price": 1739,
        "strike": 2497,
        "base_price": "0,35 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01592439": {
-       "pzn": "01592439",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 539,
-       "strike": 997,
-       "base_price": "0,27 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01592451": {
-       "pzn": "01592451",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 1399,
-       "strike": 2211,
-       "base_price": "0,28 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01592474": {
-       "pzn": "01592474",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "100 St",
-       "form": "Tabletten",
-       "price": 2479,
-       "strike": 3997,
-       "base_price": "0,25 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108718": {
-       "pzn": "08108718",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "2x100 St",
-       "form": "Tabletten",
-       "price": 4779,
-       "strike": 7994,
-       "base_price": "0,24 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3171,32 +3201,6 @@
        "price": 2939,
        "strike": 4498,
        "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02418212": {
-       "pzn": "02418212",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 829,
-       "strike": 1395,
-       "base_price": "55,27 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08140804": {
-       "pzn": "08140804",
-       "family": "02418212",
-       "brand": "Stada",
-       "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-       "pack": "2x150 ml",
-       "form": "Lösung zum Einnehmen",
-       "price": 1619,
-       "strike": 2790,
-       "base_price": "53,97 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4446,5 @@
    }
   }
  },
- "updated_at": "2026-12-28T08:31:15Z"
+ "updated_at": "2026-12-28T09:01:11Z"
 }
