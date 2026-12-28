@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-28T05:01:12Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 18,
+  "new": 17,
+  "text": "Platz 18 → 17"
+ },
+ {
+  "ts": "2026-12-28T05:01:12Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 14,
+  "new": 13,
+  "text": "Platz 14 → 13"
+ },
+ {
   "ts": "2026-12-28T04:31:01Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 100,
   "new": 101,
   "text": "Platz 100 → 101"
- },
- {
-  "ts": "2026-12-26T21:01:23Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "08106942",
-  "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
-  "old": 99,
-  "new": 100,
-  "text": "Platz 99 → 100"
- },
- {
-  "ts": "2026-12-26T21:01:23Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "08106943",
-  "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
-  "old": 98,
-  "new": 99,
-  "text": "Platz 98 → 99"
  }
 ]
