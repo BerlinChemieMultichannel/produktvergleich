@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-28T07:57:53Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Espumisan",
+  "family": "06890466",
+  "name": "Espumisan® Emulsion",
+  "old": 18,
+  "new": 17,
+  "text": "Platz 18 → 17"
+ },
+ {
+  "ts": "2026-12-28T07:57:53Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Lefax",
+  "family": "02487940",
+  "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+  "old": 14,
+  "new": 13,
+  "text": "Platz 14 → 13"
+ },
+ {
   "ts": "2026-12-28T07:30:59Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 17,
   "new": 16,
   "text": "Platz 17 → 16"
- },
- {
-  "ts": "2026-12-26T21:30:56Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "03897166",
-  "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
-  "old": 11,
-  "new": 10,
-  "text": "Platz 11 → 10"
- },
- {
-  "ts": "2026-12-26T21:30:56Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "17145932",
-  "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
-  "old": 9,
-  "new": 8,
-  "text": "Platz 9 → 8"
  }
 ]
