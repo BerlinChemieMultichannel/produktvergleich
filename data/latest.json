@@ -2114,7 +2114,7 @@
        "own": false,
        "position": 36,
        "ad_slots": [
-        7
+        5
        ],
        "pzns": [
         "08111563",
@@ -2124,7 +2124,7 @@
         "18878890",
         "18878909"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/8111563/allegra-allergietabletten.htm"
       },
       "17145932": {
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T11:31:01Z"
+ "updated_at": "2026-12-29T12:01:06Z"
 }
