@@ -171,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 16,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 22,
+       "position": 21,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 25,
+       "position": 24,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -210,7 +210,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 28,
+       "position": 27,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -223,7 +223,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 32,
+       "position": 31,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -236,7 +236,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 39,
+       "position": 38,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -248,7 +248,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 46,
+       "position": 45,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -260,7 +260,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 50,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -274,7 +274,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 51,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -287,7 +287,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 61,
+       "position": 60,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -299,7 +299,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 66,
+       "position": 65,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 152,
+       "position": 151,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T10:01:12Z"
+ "updated_at": "2026-12-29T10:32:01Z"
 }
