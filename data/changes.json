@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-29T08:01:09Z",
+  "shop": "aponeo",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "Allegra",
+  "pzn": "18181918",
+  "name": "Allegra Allergietabletten 20 mg Tabletten 6 St",
+  "old": 374,
+  "new": 347,
+  "text": "VK 3,74 € → 3,47 €"
+ },
+ {
+  "ts": "2026-12-29T08:01:09Z",
+  "shop": "aponeo",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "Allegra",
+  "pzn": "18113578",
+  "name": "Allegra Allergietabletten 20 mg Tabletten 50 St",
+  "old": 2326,
+  "new": 2118,
+  "text": "VK 23,26 € → 21,18 €"
+ },
+ {
   "ts": "2026-12-29T07:30:57Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 89,
   "new": 90,
   "text": "Platz 89 → 90"
- },
- {
-  "ts": "2026-12-27T11:30:54Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "02418212",
-  "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
-  "old": 56,
-  "new": 57,
-  "text": "Platz 56 → 57"
- },
- {
-  "ts": "2026-12-27T11:30:54Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "15745622",
-  "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-  "old": 52,
-  "new": 53,
-  "text": "Platz 52 → 53"
  }
 ]
