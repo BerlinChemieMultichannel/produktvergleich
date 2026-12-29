@@ -193,23 +193,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/14329991/enzym-lefax-kautabletten.htm"
       },
-      "09422553": {
-       "name": "sab simplex® 240mg",
-       "brand": "Sab simplex",
-       "own": false,
-       "position": 23,
-       "ad_slots": [],
-       "pzns": [
-        "09422553",
-        "09422576"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/9422576/sab-simplex-240mg.htm"
-      },
       "18823245": {
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 26,
+       "position": 25,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -222,7 +210,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 29,
+       "position": 28,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -235,7 +223,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 33,
+       "position": 32,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -243,6 +231,18 @@
         "08116391"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/620843/lefax-extra-fluessigkapseln.htm"
+      },
+      "09422553": {
+       "name": "sab simplex® 240mg",
+       "brand": "Sab simplex",
+       "own": false,
+       "position": 39,
+       "ad_slots": [],
+       "pzns": [
+        "09422553",
+        "09422576"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/9422576/sab-simplex-240mg.htm"
       },
       "09013180": {
        "name": "Lefax® extra Lemon Fresh",
@@ -268,7 +268,20 @@
         "06882053",
         "07108924"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/6882053/espumisan.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/6882047/espumisan.htm"
+      },
+      "01320451": {
+       "name": "Espumisan® Perlen",
+       "brand": "Espumisan",
+       "own": true,
+       "position": 51,
+       "ad_slots": [],
+       "pzns": [
+        "01320439",
+        "01320445",
+        "01320451"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/1320451/espumisan-perlen.htm"
       },
       "01874681": {
        "name": "Espumisan® Emulsion",
@@ -282,24 +295,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/1874681/espumisan-emulsion.htm"
       },
-      "01320451": {
-       "name": "Espumisan® Perlen",
-       "brand": "Espumisan",
-       "own": true,
-       "position": 67,
-       "ad_slots": [],
-       "pzns": [
-        "01320439",
-        "01320445",
-        "01320451"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/1320451/espumisan-perlen.htm"
-      },
       "16261257": {
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 68,
+       "position": 67,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -702,32 +702,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "09422553": {
-       "pzn": "09422553",
-       "family": "09422553",
-       "brand": "Sab simplex",
-       "name": "sab simplex® 240mg",
-       "pack": "20 St",
-       "form": "Weichkapseln",
-       "price": 639,
-       "strike": 642,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "09422576": {
-       "pzn": "09422576",
-       "family": "09422553",
-       "brand": "Sab simplex",
-       "name": "sab simplex® 240mg",
-       "pack": "60 St",
-       "form": "Weichkapseln",
-       "price": 1719,
-       "strike": 1765,
-       "base_price": "0,29 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "08116186": {
        "pzn": "08116186",
        "family": "18823245",
@@ -845,6 +819,32 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "09422553": {
+       "pzn": "09422553",
+       "family": "09422553",
+       "brand": "Sab simplex",
+       "name": "sab simplex® 240mg",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 639,
+       "strike": 642,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "09422576": {
+       "pzn": "09422576",
+       "family": "09422553",
+       "brand": "Sab simplex",
+       "name": "sab simplex® 240mg",
+       "pack": "60 St",
+       "form": "Weichkapseln",
+       "price": 1719,
+       "strike": 1765,
+       "base_price": "0,29 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "08116697": {
        "pzn": "08116697",
        "family": "09013180",
@@ -923,32 +923,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "01874681": {
-       "pzn": "01874681",
-       "family": "01874681",
-       "brand": "Espumisan",
-       "name": "Espumisan® Emulsion",
-       "pack": "250 ml",
-       "form": "Emulsion",
-       "price": 3369,
-       "strike": 4295,
-       "base_price": "134,76 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08140820": {
-       "pzn": "08140820",
-       "family": "01874681",
-       "brand": "Espumisan",
-       "name": "Espumisan® Emulsion",
-       "pack": "2x250 ml",
-       "form": "Emulsion",
-       "price": 6519,
-       "strike": 8590,
-       "base_price": "130,38 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "01320439": {
        "pzn": "01320439",
        "family": "01320451",
@@ -985,6 +959,32 @@
        "price": 499,
        "strike": 690,
        "base_price": "0,20 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01874681": {
+       "pzn": "01874681",
+       "family": "01874681",
+       "brand": "Espumisan",
+       "name": "Espumisan® Emulsion",
+       "pack": "250 ml",
+       "form": "Emulsion",
+       "price": 3369,
+       "strike": 4295,
+       "base_price": "134,76 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08140820": {
+       "pzn": "08140820",
+       "family": "01874681",
+       "brand": "Espumisan",
+       "name": "Espumisan® Emulsion",
+       "pack": "2x250 ml",
+       "form": "Emulsion",
+       "price": 6519,
+       "strike": 8590,
+       "base_price": "130,38 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2108,24 +2108,6 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "18878890": {
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "brand": "Allegra",
-       "own": false,
-       "position": 38,
-       "ad_slots": [
-        5
-       ],
-       "pzns": [
-        "08111563",
-        "08111564",
-        "08111565",
-        "08111566",
-        "18878890",
-        "18878909"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
-      },
       "17145932": {
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
@@ -2182,24 +2164,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/19520104/bilastin-adgc-allergietablette-fuer-schnelle-linderung-bei-heuschnupfen.htm"
       },
-      "18890483": {
-       "name": "Bitosen®* 20 mg Tabletten bei Allergien",
-       "brand": "Bitosen",
-       "own": true,
-       "position": 34,
-       "ad_slots": [],
-       "pzns": [
-        "18890483",
-        "18890508",
-        "18890514"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18890514/bitosen-20-mg-tabletten.htm"
-      },
       "01592439": {
        "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 36,
+       "position": 35,
        "ad_slots": [],
        "pzns": [
         "01592439",
@@ -2209,11 +2178,27 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
       },
+      "18878890": {
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "brand": "Allegra",
+       "own": false,
+       "position": 37,
+       "ad_slots": [],
+       "pzns": [
+        "08111563",
+        "08111564",
+        "08111565",
+        "08111566",
+        "18878890",
+        "18878909"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
+      },
       "19240043": {
        "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
        "own": false,
-       "position": 39,
+       "position": 38,
        "ad_slots": [],
        "pzns": [
         "19240043",
@@ -2226,7 +2211,7 @@
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 41,
+       "position": 40,
        "ad_slots": [],
        "pzns": [
         "18890520",
@@ -2239,7 +2224,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 44,
+       "position": 43,
        "ad_slots": [],
        "pzns": [
         "02246596",
@@ -2254,7 +2239,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
        "brand": "Stada",
        "own": false,
-       "position": 45,
+       "position": 44,
        "ad_slots": [],
        "pzns": [
         "08108729",
@@ -2263,6 +2248,19 @@
         "16610048"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/16610025/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
+      },
+      "18890483": {
+       "name": "Bitosen®* 20 mg Tabletten bei Allergien",
+       "brand": "Bitosen",
+       "own": true,
+       "position": 47,
+       "ad_slots": [],
+       "pzns": [
+        "18890483",
+        "18890508",
+        "18890514"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/18890514/bitosen-20-mg-tabletten.htm"
       },
       "15745622": {
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
@@ -2565,84 +2563,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "08111563": {
-       "pzn": "08111563",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "2x20 St",
-       "form": "Schmelztabletten",
-       "price": 2379,
-       "strike": 3098,
-       "base_price": "0,59 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111564": {
-       "pzn": "08111564",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "3x20 St",
-       "form": "Schmelztabletten",
-       "price": 3499,
-       "strike": 4647,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111565": {
-       "pzn": "08111565",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "4x20 St",
-       "form": "Schmelztabletten",
-       "price": 4579,
-       "strike": 6196,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111566": {
-       "pzn": "08111566",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "5x20 St",
-       "form": "Schmelztabletten",
-       "price": 5659,
-       "strike": 7745,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878890": {
-       "pzn": "18878890",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "6 St",
-       "form": "Schmelztabletten",
-       "price": 449,
-       "strike": 631,
-       "base_price": "0,75 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878909": {
-       "pzn": "18878909",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "20 St",
-       "form": "Schmelztabletten",
-       "price": 1229,
-       "strike": 1549,
-       "base_price": "0,61 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "08109770": {
        "pzn": "08109770",
        "family": "17145932",
@@ -2851,45 +2771,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "18890483": {
-       "pzn": "18890483",
-       "family": "18890483",
-       "brand": "Bitosen",
-       "name": "Bitosen®* 20 mg Tabletten bei Allergien",
-       "pack": "10 St",
-       "form": "Tabletten",
-       "price": 439,
-       "strike": 650,
-       "base_price": "0,44 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18890508": {
-       "pzn": "18890508",
-       "family": "18890483",
-       "brand": "Bitosen",
-       "name": "Bitosen®* 20 mg Tabletten bei Allergien",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 819,
-       "strike": 1097,
-       "base_price": "0,41 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18890514": {
-       "pzn": "18890514",
-       "family": "18890483",
-       "brand": "Bitosen",
-       "name": "Bitosen®* 20 mg Tabletten bei Allergien",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 1739,
-       "strike": 2497,
-       "base_price": "0,35 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "01592439": {
        "pzn": "01592439",
        "family": "01592439",
@@ -2939,6 +2820,84 @@
        "price": 4779,
        "strike": 7994,
        "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111563": {
+       "pzn": "08111563",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "2x20 St",
+       "form": "Schmelztabletten",
+       "price": 2379,
+       "strike": 3098,
+       "base_price": "0,59 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111564": {
+       "pzn": "08111564",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "3x20 St",
+       "form": "Schmelztabletten",
+       "price": 3499,
+       "strike": 4647,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111565": {
+       "pzn": "08111565",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "4x20 St",
+       "form": "Schmelztabletten",
+       "price": 4579,
+       "strike": 6196,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111566": {
+       "pzn": "08111566",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "5x20 St",
+       "form": "Schmelztabletten",
+       "price": 5659,
+       "strike": 7745,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878890": {
+       "pzn": "18878890",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "6 St",
+       "form": "Schmelztabletten",
+       "price": 449,
+       "strike": 631,
+       "base_price": "0,75 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878909": {
+       "pzn": "18878909",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "20 St",
+       "form": "Schmelztabletten",
+       "price": 1229,
+       "strike": 1549,
+       "base_price": "0,61 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3134,6 +3093,45 @@
        "price": 3219,
        "strike": 4584,
        "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18890483": {
+       "pzn": "18890483",
+       "family": "18890483",
+       "brand": "Bitosen",
+       "name": "Bitosen®* 20 mg Tabletten bei Allergien",
+       "pack": "10 St",
+       "form": "Tabletten",
+       "price": 439,
+       "strike": 650,
+       "base_price": "0,44 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18890508": {
+       "pzn": "18890508",
+       "family": "18890483",
+       "brand": "Bitosen",
+       "name": "Bitosen®* 20 mg Tabletten bei Allergien",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 819,
+       "strike": 1097,
+       "base_price": "0,41 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18890514": {
+       "pzn": "18890514",
+       "family": "18890483",
+       "brand": "Bitosen",
+       "name": "Bitosen®* 20 mg Tabletten bei Allergien",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1739,
+       "strike": 2497,
+       "base_price": "0,35 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T00:01:13Z"
+ "updated_at": "2026-12-29T00:31:03Z"
 }
