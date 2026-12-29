@@ -1,5 +1,41 @@
 [
  {
+  "ts": "2026-12-29T02:19:14Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "08115973",
+  "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
+  "old": 91,
+  "new": 90,
+  "text": "Platz 91 → 90"
+ },
+ {
+  "ts": "2026-12-29T02:19:14Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "08115974",
+  "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
+  "old": 90,
+  "new": 89,
+  "text": "Platz 90 → 89"
+ },
+ {
+  "ts": "2026-12-29T02:19:14Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "ADGC",
+  "family": "18082932",
+  "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
+  "old": 17,
+  "new": 16,
+  "text": "Platz 17 → 16"
+ },
+ {
   "ts": "2026-12-29T02:01:08Z",
   "shop": "aponeo",
   "product": "bitosen",
@@ -11962,41 +11998,5 @@
   "old": 41,
   "new": 40,
   "text": "Platz 41 → 40"
- },
- {
-  "ts": "2026-12-27T08:30:56Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "19240043",
-  "name": "Bilastin STADA® 20 mg Tabletten",
-  "old": 39,
-  "new": 38,
-  "text": "Platz 39 → 38"
- },
- {
-  "ts": "2026-12-27T08:30:56Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Allegra",
-  "family": "18878890",
-  "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-  "old": 38,
-  "new": 37,
-  "text": "Platz 38 → 37"
- },
- {
-  "ts": "2026-12-27T08:30:56Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "01592439",
-  "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-  "old": 36,
-  "new": 35,
-  "text": "Platz 36 → 35"
  }
 ]

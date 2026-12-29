@@ -2140,7 +2140,7 @@
        "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
        "brand": "ADGC",
        "own": false,
-       "position": 17,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "08111187",
@@ -2291,7 +2291,7 @@
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
        "brand": "Allegra",
        "own": false,
-       "position": 90,
+       "position": 89,
        "ad_slots": [],
        "pzns": [
         "08115974"
@@ -2302,7 +2302,7 @@
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
        "own": false,
-       "position": 91,
+       "position": 90,
        "ad_slots": [],
        "pzns": [
         "08115973"
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T02:01:08Z"
+ "updated_at": "2026-12-29T02:19:14Z"
 }
