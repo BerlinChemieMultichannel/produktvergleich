@@ -88,7 +88,7 @@
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 5,
        "ad_slots": [],
        "pzns": [
         "02563813",
@@ -102,7 +102,7 @@
        "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
        "own": false,
-       "position": 7,
+       "position": 6,
        "ad_slots": [],
        "pzns": [
         "08106427",
@@ -116,7 +116,7 @@
        "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "02563842",
@@ -129,7 +129,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 9,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -143,7 +143,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 11,
+       "position": 10,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -157,7 +157,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 13,
+       "position": 12,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -171,7 +171,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 17,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -183,7 +183,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -197,7 +197,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 26,
+       "position": 25,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -210,7 +210,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 29,
+       "position": 28,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -223,7 +223,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 33,
+       "position": 32,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -236,7 +236,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 40,
+       "position": 39,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -248,7 +248,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -260,7 +260,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 51,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -274,7 +274,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 52,
+       "position": 51,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -287,7 +287,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -299,7 +299,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 67,
+       "position": 66,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -314,7 +314,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 153,
+       "position": 152,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -2060,24 +2060,6 @@
     "shop-apotheke": {
      "total": 126,
      "families": {
-      "18181918": {
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "brand": "Allegra",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        1
-       ],
-       "pzns": [
-        "08109148",
-        "18113489",
-        "18113578",
-        "18181918",
-        "19904247",
-        "08149272"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/19904247/allegra-allergietabletten-schnell-bei-heuschnupfen-und-ganzjaehrigen-allergien-macht-nicht-muede-antihistaminikum.htm"
-      },
       "18878878": {
        "name": "Allegra Allergietabletten für Kinder | Kinderleichte Einnahme | Zergehen auf der Zunge | Leckerer Erdbeergeschmack",
        "brand": "Allegra",
@@ -2094,19 +2076,21 @@
        ],
        "url": "https://www.shop-apotheke.com/baby/18878884/allegra-allergietabletten-fuer-kinder-schmelztabletten-20-st.htm"
       },
-      "02662745": {
-       "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
-       "brand": "ADGC",
+      "18181918": {
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "brand": "Allegra",
        "own": false,
-       "position": 3,
+       "position": 4,
        "ad_slots": [],
        "pzns": [
-        "02662745",
-        "02662780",
-        "02663704",
-        "08107534"
+        "08109148",
+        "18113489",
+        "18113578",
+        "18181918",
+        "19904247",
+        "08149272"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/2663704/cetirizin-adgc-filmtabletten.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
       },
       "17145932": {
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
@@ -2136,11 +2120,25 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/3897189/lora-adgc.htm"
       },
+      "02662745": {
+       "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
+       "brand": "ADGC",
+       "own": false,
+       "position": 13,
+       "ad_slots": [],
+       "pzns": [
+        "02662745",
+        "02662780",
+        "02663704",
+        "08107534"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2662780/cetirizin-adgc-filmtabletten.htm"
+      },
       "18082932": {
        "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
        "brand": "ADGC",
        "own": false,
-       "position": 15,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "08111187",
@@ -2154,7 +2152,7 @@
        "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
        "brand": "ADGC",
        "own": false,
-       "position": 25,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "19427468",
@@ -2168,7 +2166,7 @@
        "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 34,
+       "position": 35,
        "ad_slots": [],
        "pzns": [
         "01592439",
@@ -2182,7 +2180,7 @@
        "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
        "brand": "Allegra",
        "own": false,
-       "position": 36,
+       "position": 37,
        "ad_slots": [],
        "pzns": [
         "08111563",
@@ -2198,7 +2196,7 @@
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 38,
+       "position": 39,
        "ad_slots": [],
        "pzns": [
         "18890520",
@@ -2211,7 +2209,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 40,
+       "position": 41,
        "ad_slots": [],
        "pzns": [
         "02246596",
@@ -2226,7 +2224,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
        "brand": "Stada",
        "own": false,
-       "position": 42,
+       "position": 43,
        "ad_slots": [],
        "pzns": [
         "08108729",
@@ -2240,7 +2238,7 @@
        "name": "Bitosen®* 20 mg Tabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 45,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "18890483",
@@ -2253,7 +2251,7 @@
        "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
        "own": false,
-       "position": 48,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "19240043",
@@ -2266,7 +2264,7 @@
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 52,
+       "position": 53,
        "ad_slots": [],
        "pzns": [
         "15745622",
@@ -2279,7 +2277,7 @@
        "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 57,
+       "position": 58,
        "ad_slots": [],
        "pzns": [
         "02418212",
@@ -2291,7 +2289,7 @@
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
        "brand": "Allegra",
        "own": false,
-       "position": 89,
+       "position": 90,
        "ad_slots": [],
        "pzns": [
         "08115974"
@@ -2302,40 +2300,18 @@
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
        "own": false,
-       "position": 90,
+       "position": 91,
        "ad_slots": [],
        "pzns": [
         "08115973"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/8115973/allegra-allergietabletten-nasallegra-heuschnupfenspray.htm"
       },
-      "08106943": {
-       "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
-       "brand": "ADGC",
-       "own": false,
-       "position": 97,
-       "ad_slots": [],
-       "pzns": [
-        "08106943"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/8106943/nasenspray-ratiopharm-erwachsene-cetirizin-adgc-filmtabletten.htm"
-      },
-      "08106942": {
-       "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
-       "brand": "ADGC",
-       "own": false,
-       "position": 98,
-       "ad_slots": [],
-       "pzns": [
-        "08106942"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/8106942/nasenspray-ratiopharm-erwachsene-cetirizin-adgc-filmtabletten.htm"
-      },
       "08106937": {
        "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
        "brand": "Stada",
        "own": false,
-       "position": 99,
+       "position": 98,
        "ad_slots": [],
        "pzns": [
         "08106937"
@@ -2346,93 +2322,37 @@
        "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
        "brand": "Allegra",
        "own": false,
-       "position": 101,
+       "position": 100,
        "ad_slots": [],
        "pzns": [
         "08109597"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/8109597/rhinospray-plus-nasenspray-allegra.htm"
+      },
+      "08106943": {
+       "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
+       "brand": "ADGC",
+       "own": false,
+       "position": 122,
+       "ad_slots": [],
+       "pzns": [
+        "08106943"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/8106943/nasenspray-ratiopharm-erwachsene-cetirizin-adgc-filmtabletten.htm"
+      },
+      "08106942": {
+       "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
+       "brand": "ADGC",
+       "own": false,
+       "position": 123,
+       "ad_slots": [],
+       "pzns": [
+        "08106942"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/8106942/nasenspray-ratiopharm-erwachsene-cetirizin-adgc-filmtabletten.htm"
       }
      },
      "items": {
-      "08109148": {
-       "pzn": "08109148",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "2x20 St",
-       "form": "Tabletten",
-       "price": 1799,
-       "strike": 2798,
-       "base_price": "0,45 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18113489": {
-       "pzn": "18113489",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 999,
-       "strike": 1399,
-       "base_price": "0,50 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18113578": {
-       "pzn": "18113578",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 2159,
-       "strike": 3149,
-       "base_price": "0,43 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18181918": {
-       "pzn": "18181918",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "6 St",
-       "form": "Tabletten",
-       "price": 349,
-       "strike": 569,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19904247": {
-       "pzn": "19904247",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "100 St",
-       "form": "Tabletten",
-       "price": 4169,
-       "strike": 5968,
-       "base_price": "0,42 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08149272": {
-       "pzn": "08149272",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "2x100 St",
-       "form": "Tabletten",
-       "price": 8039,
-       "strike": 11936,
-       "base_price": "0,40 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "08111567": {
        "pzn": "08111567",
        "family": "18878878",
@@ -2511,55 +2431,81 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "02662745": {
-       "pzn": "02662745",
-       "family": "02662745",
-       "brand": "ADGC",
-       "name": "Cetirizin-ADGC® schnelle und langanhaltende Wirkung gegen Allergien",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 289,
-       "strike": 361,
-       "base_price": "0,14 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02662780": {
-       "pzn": "02662780",
-       "family": "02662745",
-       "brand": "ADGC",
-       "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 639,
-       "strike": 785,
-       "base_price": "0,13 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02663704": {
-       "pzn": "02663704",
-       "family": "02662745",
-       "brand": "ADGC",
-       "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 1129,
-       "strike": 1399,
-       "base_price": "0,11 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08107534": {
-       "pzn": "08107534",
-       "family": "02662745",
-       "brand": "ADGC",
-       "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 2179,
+      "08109148": {
+       "pzn": "08109148",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x20 St",
+       "form": "Tabletten",
+       "price": 1799,
        "strike": 2798,
-       "base_price": "0,11 € / 1 St",
+       "base_price": "0,45 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18113489": {
+       "pzn": "18113489",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 999,
+       "strike": 1399,
+       "base_price": "0,50 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18113578": {
+       "pzn": "18113578",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 2159,
+       "strike": 3149,
+       "base_price": "0,43 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18181918": {
+       "pzn": "18181918",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "6 St",
+       "form": "Tabletten",
+       "price": 349,
+       "strike": 569,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19904247": {
+       "pzn": "19904247",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 4169,
+       "strike": 5968,
+       "base_price": "0,42 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08149272": {
+       "pzn": "08149272",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x100 St",
+       "form": "Tabletten",
+       "price": 8039,
+       "strike": 11936,
+       "base_price": "0,40 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2666,6 +2612,58 @@
        "base_price": "0,17 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
+      },
+      "02662745": {
+       "pzn": "02662745",
+       "family": "02662745",
+       "brand": "ADGC",
+       "name": "Cetirizin-ADGC® schnelle und langanhaltende Wirkung gegen Allergien",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 289,
+       "strike": 361,
+       "base_price": "0,14 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02662780": {
+       "pzn": "02662780",
+       "family": "02662745",
+       "brand": "ADGC",
+       "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 639,
+       "strike": 785,
+       "base_price": "0,13 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02663704": {
+       "pzn": "02663704",
+       "family": "02662745",
+       "brand": "ADGC",
+       "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
+      },
+      "08107534": {
+       "pzn": "08107534",
+       "family": "02662745",
+       "brand": "ADGC",
+       "name": "Cetirizin-ADGC® Allergie-Tablette mit schneller Wirkung gegen Heuschnupfen",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
       },
       "08111187": {
        "pzn": "08111187",
@@ -3226,32 +3224,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "08106943": {
-       "pzn": "08106943",
-       "family": "08106943",
-       "brand": "ADGC",
-       "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
-       "pack": "1 St",
-       "form": "Set",
-       "price": 1499,
-       "strike": 2178,
-       "base_price": "14,99 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08106942": {
-       "pzn": "08106942",
-       "family": "08106942",
-       "brand": "ADGC",
-       "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
-       "pack": "1 St",
-       "form": "Set",
-       "price": 1939,
-       "strike": 2957,
-       "base_price": "19,39 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "08106937": {
        "pzn": "08106937",
        "family": "08106937",
@@ -3277,6 +3249,32 @@
        "base_price": "27,19 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
+      },
+      "08106943": {
+       "pzn": "08106943",
+       "family": "08106943",
+       "brand": "ADGC",
+       "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
+       "pack": "1 St",
+       "form": "Set",
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
+      },
+      "08106942": {
+       "pzn": "08106942",
+       "family": "08106942",
+       "brand": "ADGC",
+       "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
+       "pack": "1 St",
+       "form": "Set",
+       "price": null,
+       "strike": null,
+       "base_price": null,
+       "seller": null,
+       "available": false
       }
      }
     },
@@ -4442,5 +4440,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T13:31:00Z"
+ "updated_at": "2026-12-29T14:01:10Z"
 }
