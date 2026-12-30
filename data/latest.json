@@ -1966,7 +1966,7 @@
        "name": "Espumisan Perlen Weichkapseln",
        "pack": "100 St",
        "form": "Weichkapseln",
-       "price": 1304,
+       "price": 1303,
        "strike": 1738,
        "base_price": "0,13 € / 1 St",
        "seller": "aponeo",
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-30T03:42:09Z"
+ "updated_at": "2026-12-30T04:01:08Z"
 }

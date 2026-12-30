@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-30T04:01:08Z",
+  "shop": "aponeo",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Espumisan",
+  "pzn": "01320445",
+  "name": "Espumisan Perlen Weichkapseln 100 St",
+  "old": 1304,
+  "new": 1303,
+  "text": "VK 13,04 € → 13,03 €"
+ },
+ {
   "ts": "2026-12-30T03:42:09Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 145,
   "new": 146,
   "text": "Platz 145 → 146"
- },
- {
-  "ts": "2026-12-28T13:01:19Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Velgastin",
-  "family": "16261257",
-  "name": "Velgastin® Blähungen Suspension",
-  "old": 67,
-  "new": 68,
-  "text": "Platz 67 → 68"
  }
 ]
