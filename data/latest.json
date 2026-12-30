@@ -2060,6 +2060,24 @@
     "shop-apotheke": {
      "total": 126,
      "families": {
+      "18878890": {
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "brand": "Allegra",
+       "own": false,
+       "position": 36,
+       "ad_slots": [
+        1
+       ],
+       "pzns": [
+        "08111563",
+        "08111564",
+        "08111565",
+        "08111566",
+        "18878890",
+        "18878909"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/18878909/allegra-allergietabletten.htm"
+      },
       "18878878": {
        "name": "Allegra Allergietabletten für Kinder | Kinderleichte Einnahme | Zergehen auf der Zunge | Leckerer Erdbeergeschmack",
        "brand": "Allegra",
@@ -2089,24 +2107,6 @@
         "08107534"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2663704/cetirizin-adgc-filmtabletten.htm"
-      },
-      "18878890": {
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "brand": "Allegra",
-       "own": false,
-       "position": 36,
-       "ad_slots": [
-        5
-       ],
-       "pzns": [
-        "08111563",
-        "08111564",
-        "08111565",
-        "08111566",
-        "18878890",
-        "18878909"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/8111563/allegra-allergietabletten.htm"
       },
       "18181918": {
        "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
@@ -2355,6 +2355,84 @@
       }
      },
      "items": {
+      "08111563": {
+       "pzn": "08111563",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "2x20 St",
+       "form": "Schmelztabletten",
+       "price": 2379,
+       "strike": 3098,
+       "base_price": "0,59 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111564": {
+       "pzn": "08111564",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "3x20 St",
+       "form": "Schmelztabletten",
+       "price": 3499,
+       "strike": 4647,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111565": {
+       "pzn": "08111565",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "4x20 St",
+       "form": "Schmelztabletten",
+       "price": 4579,
+       "strike": 6196,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111566": {
+       "pzn": "08111566",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "5x20 St",
+       "form": "Schmelztabletten",
+       "price": 5659,
+       "strike": 7745,
+       "base_price": "0,57 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878890": {
+       "pzn": "18878890",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "6 St",
+       "form": "Schmelztabletten",
+       "price": 449,
+       "strike": 631,
+       "base_price": "0,75 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18878909": {
+       "pzn": "18878909",
+       "family": "18878890",
+       "brand": "Allegra",
+       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
+       "pack": "20 St",
+       "form": "Schmelztabletten",
+       "price": 1229,
+       "strike": 1549,
+       "base_price": "0,61 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "08111567": {
        "pzn": "08111567",
        "family": "18878878",
@@ -2482,84 +2560,6 @@
        "price": 2179,
        "strike": 2798,
        "base_price": "0,11 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111563": {
-       "pzn": "08111563",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "2x20 St",
-       "form": "Schmelztabletten",
-       "price": 2379,
-       "strike": 3098,
-       "base_price": "0,59 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111564": {
-       "pzn": "08111564",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "3x20 St",
-       "form": "Schmelztabletten",
-       "price": 3499,
-       "strike": 4647,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111565": {
-       "pzn": "08111565",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "4x20 St",
-       "form": "Schmelztabletten",
-       "price": 4579,
-       "strike": 6196,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111566": {
-       "pzn": "08111566",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "5x20 St",
-       "form": "Schmelztabletten",
-       "price": 5659,
-       "strike": 7745,
-       "base_price": "0,57 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878890": {
-       "pzn": "18878890",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "6 St",
-       "form": "Schmelztabletten",
-       "price": 449,
-       "strike": 631,
-       "base_price": "0,75 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18878909": {
-       "pzn": "18878909",
-       "family": "18878890",
-       "brand": "Allegra",
-       "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
-       "pack": "20 St",
-       "form": "Schmelztabletten",
-       "price": 1229,
-       "strike": 1549,
-       "base_price": "0,61 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -3375,7 +3375,7 @@
        "name": "CETIRIZIN ADGC Filmtabletten 20 St",
        "brand": "ADGC",
        "own": false,
-       "position": 36,
+       "position": 35,
        "ad_slots": [],
        "pzns": [
         "02662745"
@@ -3386,7 +3386,7 @@
        "name": "Allegra Allergietabletten 20 mg Tabletten 100 St",
        "brand": "Allegra",
        "own": false,
-       "position": 40,
+       "position": 39,
        "ad_slots": [],
        "pzns": [
         "19904247"
@@ -3397,7 +3397,7 @@
        "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 2x100 St",
        "brand": "ADGC",
        "own": false,
-       "position": 48,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "08032827"
@@ -3408,7 +3408,7 @@
        "name": "Bilastin ADGC 20 mg Tabletten bei Allergie 100 St",
        "brand": "ADGC",
        "own": false,
-       "position": 50,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "19520104"
@@ -3419,7 +3419,7 @@
        "name": "Bilastin ADGC 20 mg Tabletten bei Allergie 50 St",
        "brand": "ADGC",
        "own": false,
-       "position": 56,
+       "position": 55,
        "ad_slots": [],
        "pzns": [
         "19427474"
@@ -3430,7 +3430,7 @@
        "name": "LORA-ADGC Tabletten 20 St",
        "brand": "ADGC",
        "own": false,
-       "position": 60,
+       "position": 59,
        "ad_slots": [],
        "pzns": [
         "03897166"
@@ -3441,7 +3441,7 @@
        "name": "Bilastin STADA 20 mg Tabletten 50 St",
        "brand": "Stada",
        "own": false,
-       "position": 62,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "19240072"
@@ -3452,7 +3452,7 @@
        "name": "LORA-ADGC Tabletten 50 St",
        "brand": "ADGC",
        "own": false,
-       "position": 63,
+       "position": 62,
        "ad_slots": [],
        "pzns": [
         "03897172"
@@ -3463,7 +3463,7 @@
        "name": "Desloratadin-ADGC 5 mg Filmtabletten 50 St",
        "brand": "ADGC",
        "own": false,
-       "position": 65,
+       "position": 64,
        "ad_slots": [],
        "pzns": [
         "17145949"
@@ -3474,7 +3474,7 @@
        "name": "Allegra Allergietabletten Kinder 10 mg Schmelztabletten 20 St",
        "brand": "Allegra",
        "own": false,
-       "position": 66,
+       "position": 65,
        "ad_slots": [],
        "pzns": [
         "18878884"
@@ -3485,7 +3485,7 @@
        "name": "Bitosen 20 mg Tabletten 50 St",
        "brand": "Bitosen",
        "own": true,
-       "position": 70,
+       "position": 69,
        "ad_slots": [],
        "pzns": [
         "18890514"
@@ -3496,7 +3496,7 @@
        "name": "Allegra Allergietabletten 20 mg Schmelztabletten 20 St",
        "brand": "Allegra",
        "own": false,
-       "position": 73,
+       "position": 72,
        "ad_slots": [],
        "pzns": [
         "18878909"
@@ -3507,7 +3507,7 @@
        "name": "Cetirizin STADA 10 mg Filmtabletten 50 St",
        "brand": "Stada",
        "own": false,
-       "position": 74,
+       "position": 73,
        "ad_slots": [],
        "pzns": [
         "02246610"
@@ -3518,7 +3518,7 @@
        "name": "Bilastin ADGC 20 mg Tabletten bei Allergie 20 St",
        "brand": "ADGC",
        "own": false,
-       "position": 78,
+       "position": 77,
        "ad_slots": [],
        "pzns": [
         "19427468"
@@ -3529,7 +3529,7 @@
        "name": "Allegra Allergietabletten 20 mg Tabletten 6 St",
        "brand": "Allegra",
        "own": false,
-       "position": 81,
+       "position": 80,
        "ad_slots": [],
        "pzns": [
         "18181918"
@@ -3540,7 +3540,7 @@
        "name": "Desloratadin-ADGC 5 mg Filmtabletten 20 St",
        "brand": "ADGC",
        "own": false,
-       "position": 83,
+       "position": 82,
        "ad_slots": [],
        "pzns": [
         "17145932"
@@ -3551,7 +3551,7 @@
        "name": "Levocetirizin STADA 5 mg Filmtabletten 50 St",
        "brand": "Stada",
        "own": false,
-       "position": 86,
+       "position": 85,
        "ad_slots": [],
        "pzns": [
         "15745639"
@@ -3562,7 +3562,7 @@
        "name": "Loratadin STADA 10 mg Tabletten 50 St",
        "brand": "Stada",
        "own": false,
-       "position": 87,
+       "position": 86,
        "ad_slots": [],
        "pzns": [
         "01592451"
@@ -3573,7 +3573,7 @@
        "name": "Bilastin STADA 20 mg Tabletten 2x50 St",
        "brand": "Stada",
        "own": false,
-       "position": 97,
+       "position": 96,
        "ad_slots": [],
        "pzns": [
         "08032804"
@@ -3584,7 +3584,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten 20 St",
        "brand": "Stada",
        "own": false,
-       "position": 99,
+       "position": 98,
        "ad_slots": [],
        "pzns": [
         "16610025"
@@ -3595,7 +3595,7 @@
        "name": "Cetirizin STADA 10 mg Filmtabletten 100 St",
        "brand": "Stada",
        "own": false,
-       "position": 108,
+       "position": 107,
        "ad_slots": [],
        "pzns": [
         "02246627"
@@ -3606,7 +3606,7 @@
        "name": "Allegra Allergietabletten 20 mg Schmelztabletten 6 St",
        "brand": "Allegra",
        "own": false,
-       "position": 109,
+       "position": 108,
        "ad_slots": [],
        "pzns": [
         "18878890"
@@ -3617,7 +3617,7 @@
        "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 20 St",
        "brand": "ADGC",
        "own": false,
-       "position": 116,
+       "position": 115,
        "ad_slots": [],
        "pzns": [
         "18082932"
@@ -3628,7 +3628,7 @@
        "name": "Loratadin STADA 10 mg Tabletten 100 St",
        "brand": "Stada",
        "own": false,
-       "position": 118,
+       "position": 117,
        "ad_slots": [],
        "pzns": [
         "01592474"
@@ -3639,7 +3639,7 @@
        "name": "Bilastin ADGC 20 mg Tabletten bei Allergie 6 St",
        "brand": "ADGC",
        "own": false,
-       "position": 127,
+       "position": 126,
        "ad_slots": [],
        "pzns": [
         "19427451"
@@ -3650,7 +3650,7 @@
        "name": "Bitosen 20 mg Schmelztabletten 20 St",
        "brand": "Bitosen",
        "own": true,
-       "position": 135,
+       "position": 134,
        "ad_slots": [],
        "pzns": [
         "18890537"
@@ -3661,7 +3661,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten 50 St",
        "brand": "Stada",
        "own": false,
-       "position": 144,
+       "position": 143,
        "ad_slots": [],
        "pzns": [
         "16610031"
@@ -3672,7 +3672,7 @@
        "name": "Cetirizin STADA 10 mg Filmtabletten 7 St",
        "brand": "Stada",
        "own": false,
-       "position": 147,
+       "position": 146,
        "ad_slots": [],
        "pzns": [
         "02246596"
@@ -3683,7 +3683,7 @@
        "name": "Allegra Allergietabletten Kinder 10 mg Schmelztabletten 6 St",
        "brand": "Allegra",
        "own": false,
-       "position": 149,
+       "position": 148,
        "ad_slots": [],
        "pzns": [
         "18878878"
@@ -3694,7 +3694,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten 100 St",
        "brand": "Stada",
        "own": false,
-       "position": 153,
+       "position": 152,
        "ad_slots": [],
        "pzns": [
         "16610048"
@@ -3705,7 +3705,7 @@
        "name": "Levocetirizin STADA 5 mg Filmtabletten 100 St",
        "brand": "Stada",
        "own": false,
-       "position": 154,
+       "position": 153,
        "ad_slots": [],
        "pzns": [
         "15745645"
@@ -3716,7 +3716,7 @@
        "name": "Bitosen 20 mg Schmelztabletten 30 St",
        "brand": "Bitosen",
        "own": true,
-       "position": 164,
+       "position": 163,
        "ad_slots": [],
        "pzns": [
         "18890543"
@@ -3727,7 +3727,7 @@
        "name": "Bitosen 20 mg Tabletten 20 St",
        "brand": "Bitosen",
        "own": true,
-       "position": 175,
+       "position": 174,
        "ad_slots": [],
        "pzns": [
         "18890508"
@@ -3738,7 +3738,7 @@
        "name": "Bilastin STADA 20 mg Tabletten 20 St",
        "brand": "Stada",
        "own": false,
-       "position": 178,
+       "position": 177,
        "ad_slots": [],
        "pzns": [
         "19240066"
@@ -3749,7 +3749,7 @@
        "name": "Bilastin STADA 20 mg Tabletten 10 St",
        "brand": "Stada",
        "own": false,
-       "position": 179,
+       "position": 178,
        "ad_slots": [],
        "pzns": [
         "19240043"
@@ -3760,7 +3760,7 @@
        "name": "Cetirizin STADA 10 mg Filmtabletten 20 St",
        "brand": "Stada",
        "own": false,
-       "position": 181,
+       "position": 180,
        "ad_slots": [],
        "pzns": [
         "02246604"
@@ -3771,7 +3771,7 @@
        "name": "Loratadin STADA 10 mg Tabletten 20 St",
        "brand": "Stada",
        "own": false,
-       "position": 182,
+       "position": 181,
        "ad_slots": [],
        "pzns": [
         "01592439"
@@ -3782,7 +3782,7 @@
        "name": "Levocetirizin STADA 5 mg Filmtabletten 20 St",
        "brand": "Stada",
        "own": false,
-       "position": 184,
+       "position": 183,
        "ad_slots": [],
        "pzns": [
         "15745622"
@@ -3793,7 +3793,7 @@
        "name": "Bitosen 20 mg Schmelztabletten 10 St",
        "brand": "Bitosen",
        "own": true,
-       "position": 188,
+       "position": 187,
        "ad_slots": [],
        "pzns": [
         "18890520"
@@ -3804,7 +3804,7 @@
        "name": "Bitosen 20 mg Tabletten 10 St",
        "brand": "Bitosen",
        "own": true,
-       "position": 192,
+       "position": 191,
        "ad_slots": [],
        "pzns": [
         "18890483"
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2026-12-30T09:31:01Z"
+ "updated_at": "2026-12-30T10:01:20Z"
 }
