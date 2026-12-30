@@ -1398,7 +1398,7 @@
        "name": "Velgastin® Suspension zum Einnehmen bei Blähungen 50 ml",
        "brand": "Velgastin",
        "own": false,
-       "position": 102,
+       "position": 101,
        "ad_slots": [],
        "pzns": [
         "17824136"
@@ -1409,7 +1409,7 @@
        "name": "Velgastin® Suspension zum Einnehmen bei Blähungen 30 ml",
        "brand": "Velgastin",
        "own": false,
-       "position": 103,
+       "position": 102,
        "ad_slots": [],
        "pzns": [
         "16261257"
@@ -1420,7 +1420,7 @@
        "name": "Espumisan Perlen Weichkapseln 50 St",
        "brand": "Espumisan",
        "own": true,
-       "position": 112,
+       "position": 111,
        "ad_slots": [],
        "pzns": [
         "01320439"
@@ -1431,7 +1431,7 @@
        "name": "Lefaxan protect Hartkapseln 15 St",
        "brand": "Lefax",
        "own": false,
-       "position": 116,
+       "position": 115,
        "ad_slots": [],
        "pzns": [
         "18823245"
@@ -1442,7 +1442,7 @@
        "name": "Espumisan Kautabletten 20 St",
        "brand": "Espumisan",
        "own": true,
-       "position": 122,
+       "position": 121,
        "ad_slots": [],
        "pzns": [
         "06882030"
@@ -1453,7 +1453,7 @@
        "name": "Espumisan Perlen Weichkapseln 25 St",
        "brand": "Espumisan",
        "own": true,
-       "position": 124,
+       "position": 123,
        "ad_slots": [],
        "pzns": [
         "01320451"
@@ -1464,7 +1464,7 @@
        "name": "Espumisan Kautabletten für bildgebende Diagnostik 50X10 St",
        "brand": "Espumisan",
        "own": true,
-       "position": 127,
+       "position": 126,
        "ad_slots": [],
        "pzns": [
         "07108924"
@@ -1475,7 +1475,7 @@
        "name": "Espumisan Perlen Weichkapseln 100 St",
        "brand": "Espumisan",
        "own": true,
-       "position": 135,
+       "position": 134,
        "ad_slots": [],
        "pzns": [
         "01320445"
@@ -3987,9 +3987,9 @@
        "name": "LORA-ADGC Tabletten",
        "pack": "20 St",
        "form": "Tabletten",
-       "price": 503,
+       "price": 543,
        "strike": 797,
-       "base_price": "0,25 € / 1 St",
+       "base_price": "0,27 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -4440,5 +4440,5 @@
    }
   }
  },
- "updated_at": "2026-12-30T16:01:08Z"
+ "updated_at": "2026-12-30T17:31:18Z"
 }
