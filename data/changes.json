@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-30T13:01:21Z",
+  "shop": "aponeo",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "ADGC",
+  "pzn": "18082949",
+  "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 50 St",
+  "old": 970,
+  "new": 984,
+  "text": "VK 9,70 € → 9,84 €"
+ },
+ {
   "ts": "2026-12-30T12:01:30Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 61,
   "new": 62,
   "text": "Platz 61 → 62"
- },
- {
-  "ts": "2026-12-28T22:01:07Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Espumisan",
-  "family": "06882030",
-  "name": "Espumisan® Kautabletten",
-  "old": 49,
-  "new": 50,
-  "text": "Platz 49 → 50"
  }
 ]
