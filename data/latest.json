@@ -4325,9 +4325,9 @@
        "name": "Bitosen 20 mg Schmelztabletten",
        "pack": "30 St",
        "form": "Schmelztabletten",
-       "price": 1404,
-       "strike": 1575,
-       "base_price": "0,47 € / 1 St",
+       "price": 1499,
+       "strike": null,
+       "base_price": "0,50 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -4429,9 +4429,9 @@
        "name": "Bitosen 20 mg Tabletten",
        "pack": "10 St",
        "form": "Tabletten",
-       "price": 449,
+       "price": 499,
        "strike": 585,
-       "base_price": "0,45 € / 1 St",
+       "base_price": "0,50 € / 1 St",
        "seller": "aponeo",
        "available": true
       }
@@ -4440,5 +4440,5 @@
    }
   }
  },
- "updated_at": "2026-12-31T12:01:10Z"
+ "updated_at": "2026-12-31T19:01:03Z"
 }

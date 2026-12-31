@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-31T19:01:03Z",
+  "shop": "aponeo",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "Bitosen",
+  "pzn": "18890483",
+  "name": "Bitosen 20 mg Tabletten 10 St",
+  "old": 449,
+  "new": 499,
+  "text": "VK 4,49 € → 4,99 €"
+ },
+ {
+  "ts": "2026-12-31T19:01:03Z",
+  "shop": "aponeo",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "Bitosen",
+  "pzn": "18890543",
+  "name": "Bitosen 20 mg Schmelztabletten 30 St",
+  "old": 1404,
+  "new": 1499,
+  "text": "VK 14,04 € → 14,99 €"
+ },
+ {
   "ts": "2026-12-31T12:01:10Z",
   "shop": "aponeo",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 23,
   "new": 22,
   "text": "Platz 23 → 22"
- },
- {
-  "ts": "2026-12-29T01:01:10Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "ADGC",
-  "family": "19427451",
-  "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
-  "old": 18,
-  "new": 27,
-  "text": "Platz 18 → 27"
- },
- {
-  "ts": "2026-12-29T01:01:10Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Sab simplex",
-  "family": "03519458",
-  "name": "Sab simplex®",
-  "old": 152,
-  "new": 153,
-  "text": "Platz 152 → 153"
  }
 ]
