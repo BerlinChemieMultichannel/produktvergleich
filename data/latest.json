@@ -1902,7 +1902,7 @@
        "pack": "50 St",
        "form": "Weichkapseln",
        "price": 840,
-       "strike": 1012,
+       "strike": 1000,
        "base_price": "0,17 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -4440,5 +4440,5 @@
    }
   }
  },
- "updated_at": "2026-12-31T06:01:09Z"
+ "updated_at": "2026-12-31T06:31:19Z"
 }
