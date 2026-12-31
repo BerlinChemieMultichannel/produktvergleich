@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2026-12-31T01:31:13Z",
+  "shop": "shop-apotheke",
+  "product": "espumisan",
+  "type": "position",
+  "brand": "Sab simplex",
+  "family": "03519458",
+  "name": "Sab simplex®",
+  "old": 153,
+  "new": 152,
+  "text": "Platz 153 → 152"
+ },
+ {
   "ts": "2026-12-30T22:01:09Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 62,
   "new": 63,
   "text": "Platz 62 → 63"
- },
- {
-  "ts": "2026-12-29T01:01:10Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Espumisan",
-  "family": "01320451",
-  "name": "Espumisan® Perlen",
-  "old": 51,
-  "new": 52,
-  "text": "Platz 51 → 52"
  }
 ]
