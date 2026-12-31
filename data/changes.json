@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2026-12-31T12:01:10Z",
+  "shop": "aponeo",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "Allegra",
+  "pzn": "18113578",
+  "name": "Allegra Allergietabletten 20 mg Tabletten 50 St",
+  "old": 2118,
+  "new": 2203,
+  "text": "VK 21,18 € → 22,03 €"
+ },
+ {
+  "ts": "2026-12-31T12:01:10Z",
+  "shop": "aponeo",
+  "product": "espumisan",
+  "type": "price",
+  "brand": "Lefax",
+  "pzn": "13248486",
+  "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon 50 St",
+  "old": 1648,
+  "new": 1571,
+  "text": "VK 16,48 € → 15,71 €"
+ },
+ {
   "ts": "2026-12-31T01:31:13Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11974,29 +11998,5 @@
   "old": 152,
   "new": 153,
   "text": "Platz 152 → 153"
- },
- {
-  "ts": "2026-12-29T01:01:10Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Velgastin",
-  "family": "16261257",
-  "name": "Velgastin® Blähungen Suspension",
-  "old": 67,
-  "new": 68,
-  "text": "Platz 67 → 68"
- },
- {
-  "ts": "2026-12-29T01:01:10Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Espumisan",
-  "family": "01874681",
-  "name": "Espumisan® Emulsion",
-  "old": 62,
-  "new": 63,
-  "text": "Platz 62 → 63"
  }
 ]

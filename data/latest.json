@@ -1563,9 +1563,9 @@
        "name": "Lefax intens Lemon Fresh Mikro Granulat 250 mg Simeticon",
        "pack": "50 St",
        "form": "Granulat",
-       "price": 1648,
+       "price": 1571,
        "strike": 1999,
-       "base_price": "0,33 € / 1 St",
+       "base_price": "0,31 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -3883,9 +3883,9 @@
        "name": "Allegra Allergietabletten 20 mg Tabletten",
        "pack": "50 St",
        "form": "Tabletten",
-       "price": 2118,
+       "price": 2203,
        "strike": 2992,
-       "base_price": "0,42 € / 1 St",
+       "base_price": "0,44 € / 1 St",
        "seller": "aponeo",
        "available": true
       },
@@ -4440,5 +4440,5 @@
    }
   }
  },
- "updated_at": "2026-12-31T06:31:19Z"
+ "updated_at": "2026-12-31T12:01:10Z"
 }
