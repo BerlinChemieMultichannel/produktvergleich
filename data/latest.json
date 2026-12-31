@@ -3819,7 +3819,7 @@
        "pack": "100 St",
        "form": "Filmtabletten",
        "price": 1094,
-       "strike": 1499,
+       "strike": 1399,
        "base_price": "0,11 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -4040,7 +4040,7 @@
        "pack": "20 St",
        "form": "Schmelztabletten",
        "price": 1099,
-       "strike": 1430,
+       "strike": 1424,
        "base_price": "0,55 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -4440,5 +4440,5 @@
    }
   }
  },
- "updated_at": "2026-12-31T01:31:13Z"
+ "updated_at": "2026-12-31T06:01:09Z"
 }
