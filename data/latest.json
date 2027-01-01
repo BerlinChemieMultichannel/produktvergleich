@@ -84,24 +84,8 @@
     "shop-apotheke": {
      "total": 160,
      "families": {
-      "10537847": {
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "brand": "Lefax",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        5
-       ],
-       "pzns": [
-        "08106427",
-        "08113000",
-        "10537847",
-        "10537853"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
-      },
-      "02487940": {
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+      "02563842": {
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
        "brand": "Lefax",
        "own": false,
        "position": null,
@@ -109,12 +93,11 @@
         7
        ],
        "pzns": [
-        "00622109",
-        "02487928",
-        "02487940",
-        "08111772"
+        "02563842",
+        "02563865",
+        "08109605"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/622109/lefax-kautabletten-gegen-blaehungen.htm"
+       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
       },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
@@ -130,18 +113,19 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2563836/lefax-extra-kautabletten.htm"
       },
-      "02563842": {
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
+      "10537847": {
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
        "own": false,
        "position": 6,
        "ad_slots": [],
        "pzns": [
-        "02563842",
-        "02563865",
-        "08109605"
+        "08106427",
+        "08113000",
+        "10537847",
+        "10537853"
        ],
-       "url": "https://www.shop-apotheke.com/baby/2563842/lefax-pump-liquid-gegen-blaehungen.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
       },
       "00893334": {
        "name": "Sab simplex®",
@@ -157,11 +141,25 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/893334/sab-simplex.htm"
       },
+      "02487940": {
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "brand": "Lefax",
+       "own": false,
+       "position": 9,
+       "ad_slots": [],
+       "pzns": [
+        "00622109",
+        "02487928",
+        "02487940",
+        "08111772"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/2487940/lefax-kautabletten-gegen-blaehungen.htm"
+      },
       "10537876": {
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 10,
+       "position": 11,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -175,7 +173,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 14,
+       "position": 15,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -187,7 +185,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 21,
+       "position": 22,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -201,7 +199,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 24,
+       "position": 25,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -214,7 +212,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 27,
+       "position": 28,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -227,7 +225,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 31,
+       "position": 32,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -240,7 +238,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 38,
+       "position": 39,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -252,7 +250,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 45,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -264,7 +262,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 49,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -278,7 +276,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 50,
+       "position": 51,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -291,7 +289,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 60,
+       "position": 61,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -303,7 +301,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 65,
+       "position": 66,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -318,7 +316,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 150,
+       "position": 151,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -329,107 +327,42 @@
       }
      },
      "items": {
-      "08106427": {
-       "pzn": "08106427",
-       "family": "10537847",
+      "02563842": {
+       "pzn": "02563842",
+       "family": "02563842",
        "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "2x50 St",
-       "form": "Weichkapseln",
-       "price": 3249,
-       "strike": 3698,
-       "base_price": "0,32 € / 1 St",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "50 ml",
+       "form": "Pumplösung",
+       "price": 869,
+       "strike": 1098,
+       "base_price": "173,80 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "08113000": {
-       "pzn": "08113000",
-       "family": "10537847",
+      "02563865": {
+       "pzn": "02563865",
+       "family": "02563842",
        "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "3x50 St",
-       "form": "Weichkapseln",
-       "price": 4769,
-       "strike": 5547,
-       "base_price": "0,32 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537847": {
-       "pzn": "10537847",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "20 St",
-       "form": "Weichkapseln",
-       "price": 769,
-       "strike": 919,
-       "base_price": "0,38 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "10537853": {
-       "pzn": "10537853",
-       "family": "10537847",
-       "brand": "Lefax",
-       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
-       "pack": "50 St",
-       "form": "Weichkapseln",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "100 ml",
+       "form": "Pumplösung",
        "price": 1679,
-       "strike": 1849,
-       "base_price": "0,34 € / 1 St",
+       "strike": 1999,
+       "base_price": "167,90 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "00622109": {
-       "pzn": "00622109",
-       "family": "02487940",
+      "08109605": {
+       "pzn": "08109605",
+       "family": "02563842",
        "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "100 St",
-       "form": "Kautabletten",
-       "price": 2199,
-       "strike": 2599,
-       "base_price": "0,22 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02487928": {
-       "pzn": "02487928",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "50 St",
-       "form": "Kautabletten",
-       "price": 1219,
-       "strike": 1549,
-       "base_price": "0,24 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02487940": {
-       "pzn": "02487940",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "20 St",
-       "form": "Kautabletten",
-       "price": 489,
-       "strike": 769,
-       "base_price": "0,24 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08111772": {
-       "pzn": "08111772",
-       "family": "02487940",
-       "brand": "Lefax",
-       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
-       "pack": "2x100 St",
-       "form": "Kautabletten",
-       "price": 4179,
-       "strike": 5198,
-       "base_price": "0,21 € / 1 St",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "2x100 ml",
+       "form": "Pumplösung",
+       "price": 3239,
+       "strike": 3998,
+       "base_price": "161,95 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -485,42 +418,55 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "02563842": {
-       "pzn": "02563842",
-       "family": "02563842",
+      "08106427": {
+       "pzn": "08106427",
+       "family": "10537847",
        "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "50 ml",
-       "form": "Pumplösung",
-       "price": 869,
-       "strike": 1098,
-       "base_price": "173,80 € / 1 l",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "2x50 St",
+       "form": "Weichkapseln",
+       "price": 3249,
+       "strike": 3698,
+       "base_price": "0,32 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
-      "02563865": {
-       "pzn": "02563865",
-       "family": "02563842",
+      "08113000": {
+       "pzn": "08113000",
+       "family": "10537847",
        "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "100 ml",
-       "form": "Pumplösung",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "3x50 St",
+       "form": "Weichkapseln",
+       "price": 4769,
+       "strike": 5547,
+       "base_price": "0,32 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537847": {
+       "pzn": "10537847",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "20 St",
+       "form": "Weichkapseln",
+       "price": 769,
+       "strike": 919,
+       "base_price": "0,38 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "10537853": {
+       "pzn": "10537853",
+       "family": "10537847",
+       "brand": "Lefax",
+       "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
+       "pack": "50 St",
+       "form": "Weichkapseln",
        "price": 1679,
-       "strike": 1999,
-       "base_price": "167,90 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08109605": {
-       "pzn": "08109605",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "2x100 ml",
-       "form": "Pumplösung",
-       "price": 3239,
-       "strike": 3998,
-       "base_price": "161,95 € / 1 l",
+       "strike": 1849,
+       "base_price": "0,34 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -573,6 +519,58 @@
        "price": 2659,
        "strike": 2906,
        "base_price": "265,90 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "00622109": {
+       "pzn": "00622109",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "100 St",
+       "form": "Kautabletten",
+       "price": 2199,
+       "strike": 2599,
+       "base_price": "0,22 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02487928": {
+       "pzn": "02487928",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "50 St",
+       "form": "Kautabletten",
+       "price": 1219,
+       "strike": 1549,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02487940": {
+       "pzn": "02487940",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "20 St",
+       "form": "Kautabletten",
+       "price": 489,
+       "strike": 769,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08111772": {
+       "pzn": "08111772",
+       "family": "02487940",
+       "brand": "Lefax",
+       "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
+       "pack": "2x100 St",
+       "form": "Kautabletten",
+       "price": 4179,
+       "strike": 5198,
+       "base_price": "0,21 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2094,6 +2092,22 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2663704/cetirizin-adgc-filmtabletten.htm"
       },
+      "01592439": {
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "brand": "Stada",
+       "own": false,
+       "position": 32,
+       "ad_slots": [
+        7
+       ],
+       "pzns": [
+        "01592439",
+        "01592451",
+        "01592474",
+        "08108718"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
+      },
       "18181918": {
        "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
        "brand": "Allegra",
@@ -2165,20 +2179,6 @@
         "19427451"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/19520104/bilastin-adgc-allergietablette-fuer-schnelle-linderung-bei-heuschnupfen.htm"
-      },
-      "01592439": {
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "brand": "Stada",
-       "own": false,
-       "position": 32,
-       "ad_slots": [],
-       "pzns": [
-        "01592439",
-        "01592451",
-        "01592474",
-        "08108718"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
       },
       "18878890": {
        "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
@@ -2487,6 +2487,58 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "01592439": {
+       "pzn": "01592439",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 539,
+       "strike": 997,
+       "base_price": "0,27 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01592451": {
+       "pzn": "01592451",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1399,
+       "strike": 2211,
+       "base_price": "0,28 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01592474": {
+       "pzn": "01592474",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 2479,
+       "strike": 3997,
+       "base_price": "0,25 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108718": {
+       "pzn": "08108718",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "2x100 St",
+       "form": "Tabletten",
+       "price": 4779,
+       "strike": 7994,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "08109148": {
        "pzn": "08109148",
        "family": "18181918",
@@ -2770,58 +2822,6 @@
        "price": 249,
        "strike": 299,
        "base_price": "0,42 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01592439": {
-       "pzn": "01592439",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 539,
-       "strike": 997,
-       "base_price": "0,27 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01592451": {
-       "pzn": "01592451",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 1399,
-       "strike": 2211,
-       "base_price": "0,28 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01592474": {
-       "pzn": "01592474",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "100 St",
-       "form": "Tabletten",
-       "price": 2479,
-       "strike": 3997,
-       "base_price": "0,25 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108718": {
-       "pzn": "08108718",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "2x100 St",
-       "form": "Tabletten",
-       "price": 4779,
-       "strike": 7994,
-       "base_price": "0,24 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2027-01-01T05:01:25Z"
+ "updated_at": "2027-01-01T05:30:53Z"
 }
