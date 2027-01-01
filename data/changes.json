@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2027-01-01T21:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "ADGC",
+  "family": "17145932",
+  "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
+  "old": 8,
+  "new": 7,
+  "text": "Platz 8 → 7"
+ },
+ {
+  "ts": "2027-01-01T21:01:01Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "Allegra",
+  "family": "18181918",
+  "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+  "old": 5,
+  "new": null,
+  "text": "Platz 5 → –"
+ },
+ {
   "ts": "2027-01-01T20:30:55Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 51,
   "new": 50,
   "text": "Platz 51 → 50"
- },
- {
-  "ts": "2026-12-30T03:42:09Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "09013180",
-  "name": "Lefax® extra Lemon Fresh",
-  "old": 47,
-  "new": 46,
-  "text": "Platz 47 → 46"
- },
- {
-  "ts": "2026-12-30T03:42:09Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Sab simplex",
-  "family": "09422553",
-  "name": "sab simplex® 240mg",
-  "old": 40,
-  "new": 39,
-  "text": "Platz 40 → 39"
  }
 ]

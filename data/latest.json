@@ -2096,8 +2096,10 @@
        "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
        "brand": "Allegra",
        "own": false,
-       "position": 5,
-       "ad_slots": [],
+       "position": null,
+       "ad_slots": [
+        5
+       ],
        "pzns": [
         "08109148",
         "18113489",
@@ -2106,13 +2108,13 @@
         "19904247",
         "08149272"
        ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
+       "url": "https://www.shop-apotheke.com/arzneimittel/18113489/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
       },
       "17145932": {
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -4442,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2027-01-01T20:30:55Z"
+ "updated_at": "2027-01-01T21:01:01Z"
 }
