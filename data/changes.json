@@ -1,5 +1,17 @@
 [
  {
+  "ts": "2027-01-01T20:01:03Z",
+  "shop": "shop-apotheke",
+  "product": "bitosen",
+  "type": "position",
+  "brand": "ADGC",
+  "family": "17145932",
+  "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
+  "old": 8,
+  "new": 7,
+  "text": "Platz 8 → 7"
+ },
+ {
   "ts": "2027-01-01T19:01:15Z",
   "shop": "shop-apotheke",
   "product": "espumisan",
@@ -11986,17 +11998,5 @@
   "old": 30,
   "new": 29,
   "text": "Platz 30 → 29"
- },
- {
-  "ts": "2026-12-30T02:31:00Z",
-  "shop": "shop-apotheke",
-  "product": "espumisan",
-  "type": "position",
-  "brand": "Lefax",
-  "family": "18823245",
-  "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
-  "old": 27,
-  "new": 26,
-  "text": "Platz 27 → 26"
  }
 ]
