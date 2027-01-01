@@ -84,21 +84,6 @@
     "shop-apotheke": {
      "total": 160,
      "families": {
-      "02563842": {
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "brand": "Lefax",
-       "own": false,
-       "position": null,
-       "ad_slots": [
-        7
-       ],
-       "pzns": [
-        "02563842",
-        "02563865",
-        "08109605"
-       ],
-       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
-      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
@@ -117,8 +102,10 @@
        "name": "Lefax intens Flüssigkapseln – bei gasbedingten Beschwerden wie Blähungen, Völlegefühl und krampfartigen Bauchschmerzen",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
-       "ad_slots": [],
+       "position": null,
+       "ad_slots": [
+        7
+       ],
        "pzns": [
         "08106427",
         "08113000",
@@ -126,6 +113,19 @@
         "10537853"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
+      },
+      "02563842": {
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "brand": "Lefax",
+       "own": false,
+       "position": 6,
+       "ad_slots": [],
+       "pzns": [
+        "02563842",
+        "02563865",
+        "08109605"
+       ],
+       "url": "https://www.shop-apotheke.com/baby/2563842/lefax-pump-liquid-gegen-blaehungen.htm"
       },
       "00893334": {
        "name": "Sab simplex®",
@@ -327,45 +327,6 @@
       }
      },
      "items": {
-      "02563842": {
-       "pzn": "02563842",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "50 ml",
-       "form": "Pumplösung",
-       "price": 869,
-       "strike": 1098,
-       "base_price": "173,80 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563865": {
-       "pzn": "02563865",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "100 ml",
-       "form": "Pumplösung",
-       "price": 1679,
-       "strike": 1999,
-       "base_price": "167,90 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08109605": {
-       "pzn": "08109605",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "2x100 ml",
-       "form": "Pumplösung",
-       "price": 3239,
-       "strike": 3998,
-       "base_price": "161,95 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -467,6 +428,45 @@
        "price": 1679,
        "strike": 1849,
        "base_price": "0,34 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563842": {
+       "pzn": "02563842",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "50 ml",
+       "form": "Pumplösung",
+       "price": 869,
+       "strike": 1098,
+       "base_price": "173,80 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563865": {
+       "pzn": "02563865",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "100 ml",
+       "form": "Pumplösung",
+       "price": 1679,
+       "strike": 1999,
+       "base_price": "167,90 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08109605": {
+       "pzn": "08109605",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "2x100 ml",
+       "form": "Pumplösung",
+       "price": 3239,
+       "strike": 3998,
+       "base_price": "161,95 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -1839,7 +1839,7 @@
        "pack": "50 St",
        "form": "Kautabletten",
        "price": 899,
-       "strike": 1012,
+       "strike": 1120,
        "base_price": "0,18 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -1930,7 +1930,7 @@
        "pack": "20 St",
        "form": "Kautabletten",
        "price": 449,
-       "strike": 525,
+       "strike": 570,
        "base_price": "0,22 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -1956,7 +1956,7 @@
        "pack": "50X10 St",
        "form": "Kautabletten",
        "price": 6349,
-       "strike": 6844,
+       "strike": 7954,
        "base_price": "0,13 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -4252,7 +4252,7 @@
        "pack": "20 St",
        "form": "Schmelztabletten",
        "price": 949,
-       "strike": 1166,
+       "strike": 1256,
        "base_price": "0,47 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -4343,7 +4343,7 @@
        "pack": "20 St",
        "form": "Tabletten",
        "price": 799,
-       "strike": 1042,
+       "strike": 1137,
        "base_price": "0,40 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -4421,7 +4421,7 @@
        "pack": "10 St",
        "form": "Schmelztabletten",
        "price": 549,
-       "strike": 699,
+       "strike": 717,
        "base_price": "0,55 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -4434,7 +4434,7 @@
        "pack": "10 St",
        "form": "Tabletten",
        "price": 499,
-       "strike": 585,
+       "strike": 627,
        "base_price": "0,50 € / 1 St",
        "seller": "aponeo",
        "available": true
@@ -4444,5 +4444,5 @@
    }
   }
  },
- "updated_at": "2027-01-01T05:30:53Z"
+ "updated_at": "2027-01-01T06:01:06Z"
 }
