@@ -2124,7 +2124,7 @@
        "name": "Lora ADGC® zur Linderung von Allergien, Heuschnupfen, Juckreiz und Hautrötung",
        "brand": "ADGC",
        "own": false,
-       "position": 10,
+       "position": 9,
        "ad_slots": [],
        "pzns": [
         "03897166",
@@ -2138,7 +2138,7 @@
        "name": "LEVOCETIRIZIN-ADGC® 5mg vergleichbare Wirkung wie Cetirizin b. halber Dosierung",
        "brand": "ADGC",
        "own": false,
-       "position": 16,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "08111187",
@@ -2152,7 +2152,7 @@
        "name": "Bilastin ADGC® Allergietablette für schnelle Linderung bei Heuschnupfen",
        "brand": "ADGC",
        "own": false,
-       "position": 25,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "19427468",
@@ -2166,7 +2166,7 @@
        "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 34,
+       "position": 32,
        "ad_slots": [],
        "pzns": [
         "01592439",
@@ -2180,7 +2180,7 @@
        "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
        "brand": "Allegra",
        "own": false,
-       "position": 36,
+       "position": 34,
        "ad_slots": [],
        "pzns": [
         "08111563",
@@ -2196,7 +2196,7 @@
        "name": "Bitosen® 20 mg Schmelztabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 38,
+       "position": 36,
        "ad_slots": [],
        "pzns": [
         "18890520",
@@ -2209,7 +2209,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 40,
+       "position": 38,
        "ad_slots": [],
        "pzns": [
         "02246596",
@@ -2224,7 +2224,7 @@
        "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
        "brand": "Stada",
        "own": false,
-       "position": 42,
+       "position": 40,
        "ad_slots": [],
        "pzns": [
         "08108729",
@@ -2238,7 +2238,7 @@
        "name": "Bitosen®* 20 mg Tabletten bei Allergien",
        "brand": "Bitosen",
        "own": true,
-       "position": 45,
+       "position": 43,
        "ad_slots": [],
        "pzns": [
         "18890483",
@@ -2251,7 +2251,7 @@
        "name": "Bilastin STADA® 20 mg Tabletten",
        "brand": "Stada",
        "own": false,
-       "position": 48,
+       "position": 46,
        "ad_slots": [],
        "pzns": [
         "19240043",
@@ -2264,7 +2264,7 @@
        "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
        "brand": "Stada",
        "own": false,
-       "position": 52,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "15745622",
@@ -2277,7 +2277,7 @@
        "name": "Cetirizin STADA® Saft 10mg/10ml Lösung zum Einnehmen bei Allergien",
        "brand": "Stada",
        "own": false,
-       "position": 57,
+       "position": 55,
        "ad_slots": [],
        "pzns": [
         "02418212",
@@ -2289,7 +2289,7 @@
        "name": "Allegra Allergietabletten + Optilegra® Augentropfen bei Heuschnupfen",
        "brand": "Allegra",
        "own": false,
-       "position": 89,
+       "position": 87,
        "ad_slots": [],
        "pzns": [
         "08115974"
@@ -2300,7 +2300,7 @@
        "name": " Allegra Allergietabletten + NasAllegra® Heuschnupfenspray",
        "brand": "Allegra",
        "own": false,
-       "position": 90,
+       "position": 88,
        "ad_slots": [],
        "pzns": [
         "08115973"
@@ -2311,7 +2311,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 98,
+       "position": 96,
        "ad_slots": [],
        "pzns": [
         "08106943"
@@ -2322,7 +2322,7 @@
        "name": "Nasenspray-ratiopharm® Erwachsene + Cetirizin-ADGC® Filmtabletten",
        "brand": "ADGC",
        "own": false,
-       "position": 99,
+       "position": 97,
        "ad_slots": [],
        "pzns": [
         "08106942"
@@ -2333,7 +2333,7 @@
        "name": "Cetirizin STADA® 10 mg Filmtabletten + Curazink® 15 mg Hartkapseln",
        "brand": "Stada",
        "own": false,
-       "position": 100,
+       "position": 98,
        "ad_slots": [],
        "pzns": [
         "08106937"
@@ -2344,7 +2344,7 @@
        "name": "Rhinospray Plus & Allegra Set: schnelle Hilfe bei Schnupfen und allergischen Beschwerden",
        "brand": "Allegra",
        "own": false,
-       "position": 102,
+       "position": 100,
        "ad_slots": [],
        "pzns": [
         "08109597"
@@ -4440,5 +4440,5 @@
    }
   }
  },
- "updated_at": "2027-01-01T00:01:06Z"
+ "updated_at": "2027-01-01T00:30:59Z"
 }
