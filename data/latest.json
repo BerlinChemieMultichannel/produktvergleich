@@ -173,7 +173,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 15,
+       "position": 16,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -185,7 +185,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 22,
+       "position": 23,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -199,7 +199,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 25,
+       "position": 26,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -212,7 +212,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 28,
+       "position": 29,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -225,7 +225,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 32,
+       "position": 33,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -238,7 +238,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 39,
+       "position": 40,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -250,7 +250,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 46,
+       "position": 47,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -262,7 +262,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 50,
+       "position": 51,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -276,7 +276,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 51,
+       "position": 52,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -289,7 +289,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 61,
+       "position": 62,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -301,7 +301,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 66,
+       "position": 67,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -316,7 +316,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 151,
+       "position": 152,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -2092,28 +2092,14 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2663704/cetirizin-adgc-filmtabletten.htm"
       },
-      "01592439": {
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "brand": "Stada",
-       "own": false,
-       "position": 32,
-       "ad_slots": [
-        5
-       ],
-       "pzns": [
-        "01592439",
-        "01592451",
-        "01592474",
-        "08108718"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/1592474/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
-      },
       "18181918": {
        "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
        "brand": "Allegra",
        "own": false,
-       "position": 5,
-       "ad_slots": [],
+       "position": null,
+       "ad_slots": [
+        5
+       ],
        "pzns": [
         "08109148",
         "18113489",
@@ -2124,11 +2110,27 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
       },
+      "16610025": {
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "brand": "Stada",
+       "own": false,
+       "position": 40,
+       "ad_slots": [
+        7
+       ],
+       "pzns": [
+        "08108729",
+        "16610025",
+        "16610031",
+        "16610048"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/16610048/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
+      },
       "17145932": {
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -2180,6 +2182,20 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/19520104/bilastin-adgc-allergietablette-fuer-schnelle-linderung-bei-heuschnupfen.htm"
       },
+      "01592439": {
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "brand": "Stada",
+       "own": false,
+       "position": 32,
+       "ad_slots": [],
+       "pzns": [
+        "01592439",
+        "01592451",
+        "01592474",
+        "08108718"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/1592439/loratadin-stada-allerg-10-mg-tabletten-bei-allergien.htm"
+      },
       "18878890": {
        "name": "Allegra Schmelztabletten bei Heuschnupfen und ganzjährigen Allergien | Praktisch für unterwegs | Schmelzen auf der Zunge",
        "brand": "Allegra",
@@ -2223,20 +2239,6 @@
         "08108731"
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2246604/cetirizin-stada-10-mg-filmtabletten-bei-allergien.htm"
-      },
-      "16610025": {
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "brand": "Stada",
-       "own": false,
-       "position": 40,
-       "ad_slots": [],
-       "pzns": [
-        "08108729",
-        "16610025",
-        "16610031",
-        "16610048"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/16610025/desloratadin-stada-5-mg-filmtabletten-zur-symptomatischen-behandlung-allergischer-erkrankungen-wie-heuschnupfen.htm"
       },
       "18890483": {
        "name": "Bitosen®* 20 mg Tabletten bei Allergien",
@@ -2487,58 +2489,6 @@
        "seller": "Shop Apotheke",
        "available": true
       },
-      "01592439": {
-       "pzn": "01592439",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 539,
-       "strike": 997,
-       "base_price": "0,27 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01592451": {
-       "pzn": "01592451",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 1399,
-       "strike": 2211,
-       "base_price": "0,28 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "01592474": {
-       "pzn": "01592474",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "100 St",
-       "form": "Tabletten",
-       "price": 2479,
-       "strike": 3997,
-       "base_price": "0,25 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108718": {
-       "pzn": "08108718",
-       "family": "01592439",
-       "brand": "Stada",
-       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
-       "pack": "2x100 St",
-       "form": "Tabletten",
-       "price": 4779,
-       "strike": 7994,
-       "base_price": "0,24 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
       "08109148": {
        "pzn": "08109148",
        "family": "18181918",
@@ -2614,6 +2564,58 @@
        "price": 8039,
        "strike": 11936,
        "base_price": "0,40 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108729": {
+       "pzn": "08108729",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "2x100 St",
+       "form": "Filmtabletten",
+       "price": 6189,
+       "strike": 9168,
+       "base_price": "0,31 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610025": {
+       "pzn": "16610025",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "20 St",
+       "form": "Filmtabletten",
+       "price": 699,
+       "strike": 1132,
+       "base_price": "0,35 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610031": {
+       "pzn": "16610031",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "50 St",
+       "form": "Filmtabletten",
+       "price": 1679,
+       "strike": 2489,
+       "base_price": "0,34 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "16610048": {
+       "pzn": "16610048",
+       "family": "16610025",
+       "brand": "Stada",
+       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
+       "pack": "100 St",
+       "form": "Filmtabletten",
+       "price": 3219,
+       "strike": 4584,
+       "base_price": "0,32 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2825,6 +2827,58 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "01592439": {
+       "pzn": "01592439",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 539,
+       "strike": 997,
+       "base_price": "0,27 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01592451": {
+       "pzn": "01592451",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 1399,
+       "strike": 2211,
+       "base_price": "0,28 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "01592474": {
+       "pzn": "01592474",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 2479,
+       "strike": 3997,
+       "base_price": "0,25 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08108718": {
+       "pzn": "08108718",
+       "family": "01592439",
+       "brand": "Stada",
+       "name": "Loratadin STADA® 10 mg, bei allergischen Erkrankungen",
+       "pack": "2x100 St",
+       "form": "Tabletten",
+       "price": 4779,
+       "strike": 7994,
+       "base_price": "0,24 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "08111563": {
        "pzn": "08111563",
        "family": "18878890",
@@ -3004,58 +3058,6 @@
        "price": 3849,
        "strike": 8154,
        "base_price": "0,19 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08108729": {
-       "pzn": "08108729",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "2x100 St",
-       "form": "Filmtabletten",
-       "price": 6189,
-       "strike": 9168,
-       "base_price": "0,31 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610025": {
-       "pzn": "16610025",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "20 St",
-       "form": "Filmtabletten",
-       "price": 699,
-       "strike": 1132,
-       "base_price": "0,35 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610031": {
-       "pzn": "16610031",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "50 St",
-       "form": "Filmtabletten",
-       "price": 1679,
-       "strike": 2489,
-       "base_price": "0,34 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "16610048": {
-       "pzn": "16610048",
-       "family": "16610025",
-       "brand": "Stada",
-       "name": "Desloratadin STADA® 5 mg Filmtabletten, zur symptomatischen Behandlung allergischer Erkrankungen wie Heuschnupfen",
-       "pack": "100 St",
-       "form": "Filmtabletten",
-       "price": 3219,
-       "strike": 4584,
-       "base_price": "0,32 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4444,5 +4446,5 @@
    }
   }
  },
- "updated_at": "2027-01-01T14:30:53Z"
+ "updated_at": "2027-01-01T15:01:05Z"
 }
