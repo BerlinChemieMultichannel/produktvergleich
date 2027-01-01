@@ -90,7 +90,7 @@
        "own": false,
        "position": null,
        "ad_slots": [
-        7
+        5
        ],
        "pzns": [
         "08106427",
@@ -100,11 +100,26 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/10537853/lefax-intens-fluessigkapseln-bei-blaehungen-und-voellegefuehl.htm"
       },
+      "02563842": {
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "brand": "Lefax",
+       "own": false,
+       "position": null,
+       "ad_slots": [
+        7
+       ],
+       "pzns": [
+        "02563842",
+        "02563865",
+        "08109605"
+       ],
+       "url": "https://www.shop-apotheke.com/baby/2563865/lefax-pump-liquid-gegen-blaehungen.htm"
+      },
       "02563813": {
        "name": "Lefax extra Kautabletten – lindern gasbedingte Beschwerden wie mäßige Blähungen, Druck- und Völlegefühl",
        "brand": "Lefax",
        "own": false,
-       "position": 6,
+       "position": 5,
        "ad_slots": [],
        "pzns": [
         "02563813",
@@ -114,24 +129,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2563836/lefax-extra-kautabletten.htm"
       },
-      "02563842": {
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "brand": "Lefax",
-       "own": false,
-       "position": 7,
-       "ad_slots": [],
-       "pzns": [
-        "02563842",
-        "02563865",
-        "08109605"
-       ],
-       "url": "https://www.shop-apotheke.com/baby/2563842/lefax-pump-liquid-gegen-blaehungen.htm"
-      },
       "00893334": {
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 8,
+       "position": 6,
        "ad_slots": [],
        "pzns": [
         "00893334",
@@ -145,7 +147,7 @@
        "name": "Lefax Kautabletten – lindern gasbedingte Beschwerden wie leichte Blähungen sowie Druck- und Spannungsgefühl im Bauch",
        "brand": "Lefax",
        "own": false,
-       "position": 10,
+       "position": 8,
        "ad_slots": [],
        "pzns": [
         "00622109",
@@ -159,7 +161,7 @@
        "name": "Lefax® intens Mikro Granulat",
        "brand": "Lefax",
        "own": false,
-       "position": 12,
+       "position": 10,
        "ad_slots": [],
        "pzns": [
         "08112990",
@@ -173,7 +175,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 16,
+       "position": 14,
        "ad_slots": [],
        "pzns": [
         "06890466",
@@ -185,7 +187,7 @@
        "name": "Lefax® Enzym zur Unterstützung der körpereigenen Verdauung",
        "brand": "Lefax",
        "own": false,
-       "position": 23,
+       "position": 21,
        "ad_slots": [],
        "pzns": [
         "08112994",
@@ -199,7 +201,7 @@
        "name": "Lefaxan® protect bei wiederkehrenden, funktionellen Blähungen und Blähbauch",
        "brand": "Lefax",
        "own": false,
-       "position": 26,
+       "position": 24,
        "ad_slots": [],
        "pzns": [
         "08116186",
@@ -212,7 +214,7 @@
        "name": "Espumisan® Gold Perlen gegen Blähungen",
        "brand": "Espumisan",
        "own": true,
-       "position": 29,
+       "position": 27,
        "ad_slots": [],
        "pzns": [
         "05703858",
@@ -225,7 +227,7 @@
        "name": "Lefax® extra Flüssigkapseln",
        "brand": "Lefax",
        "own": false,
-       "position": 33,
+       "position": 31,
        "ad_slots": [],
        "pzns": [
         "00614943",
@@ -238,7 +240,7 @@
        "name": "sab simplex® 240mg",
        "brand": "Sab simplex",
        "own": false,
-       "position": 40,
+       "position": 38,
        "ad_slots": [],
        "pzns": [
         "09422553",
@@ -250,7 +252,7 @@
        "name": "Lefax® extra Lemon Fresh",
        "brand": "Lefax",
        "own": false,
-       "position": 47,
+       "position": 45,
        "ad_slots": [],
        "pzns": [
         "08116697",
@@ -262,7 +264,7 @@
        "name": "Espumisan® Kautabletten",
        "brand": "Espumisan",
        "own": true,
-       "position": 51,
+       "position": 49,
        "ad_slots": [],
        "pzns": [
         "06882030",
@@ -276,7 +278,7 @@
        "name": "Espumisan® Perlen",
        "brand": "Espumisan",
        "own": true,
-       "position": 52,
+       "position": 50,
        "ad_slots": [],
        "pzns": [
         "01320439",
@@ -289,7 +291,7 @@
        "name": "Espumisan® Emulsion",
        "brand": "Espumisan",
        "own": true,
-       "position": 62,
+       "position": 60,
        "ad_slots": [],
        "pzns": [
         "01874681",
@@ -301,7 +303,7 @@
        "name": "Velgastin® Blähungen Suspension",
        "brand": "Velgastin",
        "own": false,
-       "position": 67,
+       "position": 65,
        "ad_slots": [],
        "pzns": [
         "08109619",
@@ -316,7 +318,7 @@
        "name": "Sab simplex®",
        "brand": "Sab simplex",
        "own": false,
-       "position": 152,
+       "position": 150,
        "ad_slots": [],
        "pzns": [
         "03519458",
@@ -379,6 +381,45 @@
        "seller": "Shop Apotheke",
        "available": true
       },
+      "02563842": {
+       "pzn": "02563842",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "50 ml",
+       "form": "Pumplösung",
+       "price": 869,
+       "strike": 1098,
+       "base_price": "173,80 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "02563865": {
+       "pzn": "02563865",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "100 ml",
+       "form": "Pumplösung",
+       "price": 1679,
+       "strike": 1999,
+       "base_price": "167,90 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08109605": {
+       "pzn": "08109605",
+       "family": "02563842",
+       "brand": "Lefax",
+       "name": "Lefax® Pump-Liquid gegen Blähungen",
+       "pack": "2x100 ml",
+       "form": "Pumplösung",
+       "price": 3239,
+       "strike": 3998,
+       "base_price": "161,95 € / 1 l",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "02563813": {
        "pzn": "02563813",
        "family": "02563813",
@@ -428,45 +469,6 @@
        "price": 3949,
        "strike": 4944,
        "base_price": "0,26 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563842": {
-       "pzn": "02563842",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "50 ml",
-       "form": "Pumplösung",
-       "price": 869,
-       "strike": 1098,
-       "base_price": "173,80 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "02563865": {
-       "pzn": "02563865",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "100 ml",
-       "form": "Pumplösung",
-       "price": 1679,
-       "strike": 1999,
-       "base_price": "167,90 € / 1 l",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08109605": {
-       "pzn": "08109605",
-       "family": "02563842",
-       "brand": "Lefax",
-       "name": "Lefax® Pump-Liquid gegen Blähungen",
-       "pack": "2x100 ml",
-       "form": "Pumplösung",
-       "price": 3239,
-       "strike": 3998,
-       "base_price": "161,95 € / 1 l",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -2062,6 +2064,24 @@
     "shop-apotheke": {
      "total": 126,
      "families": {
+      "18181918": {
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "brand": "Allegra",
+       "own": false,
+       "position": null,
+       "ad_slots": [
+        1
+       ],
+       "pzns": [
+        "08109148",
+        "18113489",
+        "18113578",
+        "18181918",
+        "19904247",
+        "08149272"
+       ],
+       "url": "https://www.shop-apotheke.com/arzneimittel/18113489/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
+      },
       "18878878": {
        "name": "Allegra Allergietabletten für Kinder | Kinderleichte Einnahme | Zergehen auf der Zunge | Leckerer Erdbeergeschmack",
        "brand": "Allegra",
@@ -2092,27 +2112,11 @@
        ],
        "url": "https://www.shop-apotheke.com/arzneimittel/2663704/cetirizin-adgc-filmtabletten.htm"
       },
-      "18181918": {
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "brand": "Allegra",
-       "own": false,
-       "position": 5,
-       "ad_slots": [],
-       "pzns": [
-        "08109148",
-        "18113489",
-        "18113578",
-        "18181918",
-        "19904247",
-        "08149272"
-       ],
-       "url": "https://www.shop-apotheke.com/arzneimittel/18113578/allegra-schnell-bei-heuschnupfen-ganzjaehrigen-allergien.htm"
-      },
       "17145932": {
        "name": "Desloratadin-ADGC 5 mg schnelle Wirkung gegen Allergien ohne schläfrig zu machen",
        "brand": "ADGC",
        "own": false,
-       "position": 8,
+       "position": 7,
        "ad_slots": [],
        "pzns": [
         "08109770",
@@ -2355,6 +2359,84 @@
       }
      },
      "items": {
+      "08109148": {
+       "pzn": "08109148",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x20 St",
+       "form": "Tabletten",
+       "price": 1799,
+       "strike": 2798,
+       "base_price": "0,45 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18113489": {
+       "pzn": "18113489",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "20 St",
+       "form": "Tabletten",
+       "price": 999,
+       "strike": 1399,
+       "base_price": "0,50 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18113578": {
+       "pzn": "18113578",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "50 St",
+       "form": "Tabletten",
+       "price": 2159,
+       "strike": 3149,
+       "base_price": "0,43 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "18181918": {
+       "pzn": "18181918",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "6 St",
+       "form": "Tabletten",
+       "price": 349,
+       "strike": 569,
+       "base_price": "0,58 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "19904247": {
+       "pzn": "19904247",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "100 St",
+       "form": "Tabletten",
+       "price": 4169,
+       "strike": 5968,
+       "base_price": "0,42 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
+      "08149272": {
+       "pzn": "08149272",
+       "family": "18181918",
+       "brand": "Allegra",
+       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
+       "pack": "2x100 St",
+       "form": "Tabletten",
+       "price": 8039,
+       "strike": 11936,
+       "base_price": "0,40 € / 1 St",
+       "seller": "Shop Apotheke",
+       "available": true
+      },
       "08111567": {
        "pzn": "08111567",
        "family": "18878878",
@@ -2482,84 +2564,6 @@
        "price": 2179,
        "strike": 2798,
        "base_price": "0,11 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08109148": {
-       "pzn": "08109148",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "2x20 St",
-       "form": "Tabletten",
-       "price": 1799,
-       "strike": 2798,
-       "base_price": "0,45 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18113489": {
-       "pzn": "18113489",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "20 St",
-       "form": "Tabletten",
-       "price": 999,
-       "strike": 1399,
-       "base_price": "0,50 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18113578": {
-       "pzn": "18113578",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "50 St",
-       "form": "Tabletten",
-       "price": 2159,
-       "strike": 3149,
-       "base_price": "0,43 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "18181918": {
-       "pzn": "18181918",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "6 St",
-       "form": "Tabletten",
-       "price": 349,
-       "strike": 569,
-       "base_price": "0,58 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "19904247": {
-       "pzn": "19904247",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "100 St",
-       "form": "Tabletten",
-       "price": 4169,
-       "strike": 5968,
-       "base_price": "0,42 € / 1 St",
-       "seller": "Shop Apotheke",
-       "available": true
-      },
-      "08149272": {
-       "pzn": "08149272",
-       "family": "18181918",
-       "brand": "Allegra",
-       "name": "Allegra Allergietabletten | Schnell bei Heuschnupfen und ganzjährigen Allergien | Macht nicht müder* | Antihistaminikum",
-       "pack": "2x100 St",
-       "form": "Tabletten",
-       "price": 8039,
-       "strike": 11936,
-       "base_price": "0,40 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
       },
@@ -4442,5 +4446,5 @@
    }
   }
  },
- "updated_at": "2027-01-01T23:01:09Z"
+ "updated_at": "2027-01-01T23:31:01Z"
 }
