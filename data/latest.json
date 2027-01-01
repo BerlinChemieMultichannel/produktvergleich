@@ -879,7 +879,7 @@
        "pack": "20 St",
        "form": "Kautabletten",
        "price": 419,
-       "strike": 597,
+       "strike": 650,
        "base_price": "0,21 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
@@ -892,7 +892,7 @@
        "pack": "50 St",
        "form": "Kautabletten",
        "price": 899,
-       "strike": 1150,
+       "strike": 1285,
        "base_price": "0,18 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
@@ -905,7 +905,7 @@
        "pack": "100 St",
        "form": "Kautabletten",
        "price": 1599,
-       "strike": 1905,
+       "strike": 1997,
        "base_price": "0,16 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
@@ -918,7 +918,7 @@
        "pack": "50x10 St",
        "form": "Kautabletten",
        "price": 6589,
-       "strike": 6590,
+       "strike": 8617,
        "base_price": "0,13 € / 1 St",
        "seller": "Shop Apotheke",
        "available": true
@@ -4440,5 +4440,5 @@
    }
   }
  },
- "updated_at": "2026-12-31T22:01:26Z"
+ "updated_at": "2027-01-01T00:01:06Z"
 }
