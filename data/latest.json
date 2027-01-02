@@ -90,7 +90,7 @@
        "own": false,
        "position": null,
        "ad_slots": [
-        7
+        1
        ],
        "pzns": [
         "08106427",
@@ -4442,5 +4442,5 @@
    }
   }
  },
- "updated_at": "2027-01-02T09:01:01Z"
+ "updated_at": "2027-01-02T09:30:52Z"
 }
