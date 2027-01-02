@@ -1,5 +1,29 @@
 [
  {
+  "ts": "2027-01-02T12:01:27Z",
+  "shop": "aponeo",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "ADGC",
+  "pzn": "08032827",
+  "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 2x100 St",
+  "old": 3184,
+  "new": 3174,
+  "text": "VK 31,84 € → 31,74 €"
+ },
+ {
+  "ts": "2027-01-02T12:01:27Z",
+  "shop": "aponeo",
+  "product": "bitosen",
+  "type": "price",
+  "brand": "ADGC",
+  "pzn": "18082955",
+  "name": "LEVOCETIRIZIN ADGC 5 mg Filmtabletten 100 St",
+  "old": 1621,
+  "new": 1725,
+  "text": "VK 16,21 € → 17,25 €"
+ },
+ {
   "ts": "2027-01-02T11:30:54Z",
   "shop": "shop-apotheke",
   "product": "bitosen",
@@ -11974,29 +11998,5 @@
   "old": 55,
   "new": 56,
   "text": "Platz 55 → 56"
- },
- {
-  "ts": "2027-01-01T10:30:55Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "15745622",
-  "name": "Levocetirizin STADA® 5 mg, zur symptomatischen Behandlung allergischer Erkrankungen",
-  "old": 50,
-  "new": 51,
-  "text": "Platz 50 → 51"
- },
- {
-  "ts": "2027-01-01T10:30:55Z",
-  "shop": "shop-apotheke",
-  "product": "bitosen",
-  "type": "position",
-  "brand": "Stada",
-  "family": "19240043",
-  "name": "Bilastin STADA® 20 mg Tabletten",
-  "old": 46,
-  "new": 47,
-  "text": "Platz 46 → 47"
  }
 ]
